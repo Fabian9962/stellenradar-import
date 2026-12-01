@@ -822,6 +822,66 @@
     "arbeitgeber": ""
   },
   {
+    "id": "3257554965",
+    "p": 55,
+    "e": "lassen",
+    "plus": [
+      "Produktions- und Betriebsabläufe zu steuern sowie Qualität zu sichern, kennt er aus Operationsfunktionen bei Regent und als COO.",
+      "Die Zusammenarbeit mit der Geschäftsleitung und die Mitwirkung an betrieblichen Projekten sind aus GL- und Transformationsrollen belegt.",
+      "Kurze Entscheidungswege in einem produzierenden Umfeld passen grundsätzlich zu seinem industriellen Werdegang."
+    ],
+    "minus": [
+      "Obergrenze 55: zwingende Grundausbildung als Milchtechnologe bzw. Milchtechnologin fehlt.",
+      "Die Stelle ist operative Produktionsleitung eines kleinen Käserei-Standorts, nicht Gesamtverantwortung für Operations eines grösseren Betriebs."
+    ],
+    "ko": "Zwingend verlangt wird eine abgeschlossene Grundausbildung als Milchtechnologe oder Milchtechnologin; dieser Abschluss fehlt im Profil.",
+    "pensum": "100%",
+    "t": "2026-12-01",
+    "fu": "https://www.dorfkaeserei.ch/images/pdf-dokumente/Stelleninserat_Kserei_Koppigen_Februar_2027.pdf",
+    "fh": "Offizielle PDF-Ausschreibung auf dorfkaeserei.ch gefunden und vollständig gelesen (Produktionsleitung Koppigen, Start Februar 2027).",
+    "an": "du",
+    "ton": "Persönlich, per du, familiär und direkt, traditionsreicher Produktionsbetrieb.",
+    "sp": "de",
+    "kp": {
+      "name": "Beat Reber",
+      "funktion": "",
+      "tel": "078 824 80 35",
+      "mail": ""
+    },
+    "weg": "Bewerbung per E-Mail an info@dorfkaeserei.ch",
+    "arbeitgeber": ""
+  },
+  {
+    "id": "3257553136",
+    "p": 45,
+    "e": "lassen",
+    "plus": [
+      "Strategischer Einkauf, Lieferantensteuerung und Vertragsthemen sind aus der SCM-Leitung bei Helion mit Category Management belegt.",
+      "Zusammenarbeit mit IT- und Fachbereichen sowie strukturierte, verhandlungsstarke Arbeitsweise passen zu seinem Führungsprofil.",
+      "Deutsch C2 und Englisch C1 erfüllen die Sprachvorgaben; der Einsatzort Zürich ist gut erreichbar."
+    ],
+    "minus": [
+      "Obergrenze 45: Stufe unter Abteilungsleitung (temporäre Fachfunktion ohne Linienführung, rund 10 Monate).",
+      "Es fehlt ausgewiesene Erfahrung im strategischen IT-Einkauf, mit ARIBA sowie mit Lizenzmodellen im Bankenumfeld."
+    ],
+    "ko": "",
+    "pensum": "100%",
+    "t": "2026-12-01",
+    "fu": "https://www.kesslervogler.ch/kandidierende/jobs/strategic-procurement-it-temporaer/",
+    "fh": "Offizielle Stellenseite von kessler.vogler geprüft, Inserat Strategic Procurement IT (Temporär) gefunden. Der Arbeitgeber ist nicht namentlich genannt (Schweizer Bank, Zürich).",
+    "an": "sie",
+    "ton": "Förmlich, sachlich, vermittlertypisch, per Sie.",
+    "sp": "de",
+    "kp": {
+      "name": "Lars Brändle",
+      "funktion": "Senior Consultant",
+      "tel": "043 305 00 34",
+      "mail": "braendle@kesslervogler.ch"
+    },
+    "weg": "Bewerbung an Lars Brändle, braendle@kesslervogler.ch",
+    "arbeitgeber": ""
+  },
+  {
     "id": "3257546841",
     "p": 70,
     "e": "pruefen",
@@ -853,6 +913,36 @@
     "arbeitgeber": ""
   },
   {
+    "id": "3257544e53",
+    "p": 55,
+    "e": "lassen",
+    "plus": [
+      "Führung eines kleinen Projektteams sowie Kosten-, Termin- und Qualitätssteuerung kennt er aus Operations- und Bereichsleitungsfunktionen.",
+      "Prozessentwicklung, Stakeholder-Abstimmung und Entscheidungsgrundlagen für übergeordnete Gremien sind aus GL- und Transformationsrollen belegt.",
+      "Der Arbeitsort Lenzburg ist aus Schafisheim sehr gut erreichbar."
+    ],
+    "minus": [
+      "Obergrenze 55: zwingende höhere Fachausbildung in Architektur, Bauingenieurwesen, Bauleitung oder Baumanagement fehlt.",
+      "Hochbauprojekte, SIA-Normen und öffentliches Bauwesen sind nicht sein Kernfeld; das Umfeld ist die kommunale Verwaltung."
+    ],
+    "ko": "Zwingend verlangt wird eine höhere Fachausbildung in Architektur, Bauingenieurwesen, Bauleitung oder Baumanagement; dieser Abschluss fehlt im Profil.",
+    "pensum": "80-100%",
+    "t": "2026-12-01",
+    "fu": "https://www.lenzburg.ch/offenestellen/124609",
+    "fh": "Karriereseite der Stadt Lenzburg geprüft, gleiche Stelle Leitung Fachbereich Bau (80-100%) unter https://www.lenzburg.ch/offenestellen/124609 gefunden. Das Inserat unter Steinmann bzw. gemeindestellen.ch entspricht dieser offiziellen Ausschreibung.",
+    "an": "sie",
+    "ton": "Förmlich, sachlich, behördlich, per Sie.",
+    "sp": "de",
+    "kp": {
+      "name": "Andrea Kreis",
+      "funktion": "Verantwortliche Fachstelle Personal",
+      "tel": "062 886 44 27",
+      "mail": ""
+    },
+    "weg": "Online-Bewerbung über lenzburg.ch zuhanden von Andrea Kreis",
+    "arbeitgeber": "Stadt Lenzburg"
+  },
+  {
     "id": "3257544948",
     "p": 60,
     "e": "pruefen",
@@ -881,6 +971,36 @@
       "mail": "recruiting@agi.swiss"
     },
     "weg": "Bewerbung über die Karriereseite von AGI bzw. an recruiting@agi.swiss",
+    "arbeitgeber": ""
+  },
+  {
+    "id": "3257544161",
+    "p": 30,
+    "e": "lassen",
+    "plus": [
+      "Teamführung, Einsatzplanung und die Entwicklung von Mitarbeitenden kennt er aus bisherigen Leitungsfunktionen.",
+      "Kundenorientierung und operative Ablaufsteuerung sind aus Operations- und Auftragszentrumsrollen vorhanden.",
+      "Der Arbeitsort Pratteln liegt im angegebenen Punktebereich; Deutsch als Muttersprache ist vorhanden."
+    ],
+    "minus": [
+      "Obergrenze 30: Filial- bzw. Marktfunktion mit operativem Frischverkauf (Metzgerei, Molkerei, Früchte und Gemüse).",
+      "Die Rolle umfasst viel operative Verkaufs- und körperliche Arbeit, nicht Gesamtverantwortung für Operations oder Supply Chain."
+    ],
+    "ko": "",
+    "pensum": "100%",
+    "t": "2026-12-01",
+    "fu": "",
+    "fh": "Stelle auf der offiziellen Karriereseite aligro.ch/pages/de/offene-stellen als Sektorleiter/-in Frischmarkt 100% in Pratteln gelistet; der ausführliche Text war dort nur als Link auf jobup.ch hinterlegt. Volltext unter der Ursprungs-URL gelesen.",
+    "an": "sie",
+    "ton": "Sachlich, praxisnah, förmlich per Sie, familiengeführter Grosshandel.",
+    "sp": "de",
+    "kp": {
+      "name": "Tara Djurdjevic",
+      "funktion": "",
+      "tel": "",
+      "mail": ""
+    },
+    "weg": "Vollständige Bewerbung ausschliesslich über jobs.ch bzw. jobup.ch",
     "arbeitgeber": ""
   },
   {
@@ -971,6 +1091,37 @@
       "mail": "sharina.thuerig@ottos.ch"
     },
     "weg": "Online-Bewerbung über das Stellenportal von OTTO'S",
+    "arbeitgeber": ""
+  },
+  {
+    "id": "3257534457",
+    "p": 73,
+    "e": "pruefen",
+    "plus": [
+      "Abteilungsleitung mit personeller und betriebswirtschaftlicher Verantwortung entspricht seiner Erfahrung als COO und Bereichsleiter.",
+      "Prozess- und Methodenoptimierung sowie Teamentwicklung sind aus Operations- und Transformationsfunktionen belegt.",
+      "Eine technische Grundausbildung und der Bachelor in Wirtschaftsingenieurwesen sind eine verwandte Qualifikation zum verlangten FH-Abschluss.",
+      "Verhandlungssicheres Deutsch und unternehmerisches Denken sind vorhanden; das industrielle Umfeld passt."
+    ],
+    "minus": [
+      "Der tatsächliche Arbeitgeber ist nicht genannt.",
+      "Mehrjährige Leitungserfahrung im spezifischen Maschinen- oder Anlagenbau ist im Profil nicht als Kern ausgewiesen."
+    ],
+    "ko": "",
+    "pensum": "100%",
+    "t": "2026-12-01",
+    "fu": "",
+    "fh": "Der Arbeitgeber ist im Inserat nicht namentlich genannt. Inserat unter der Ursprungs-URL gelesen (Weiterleitung auf universaljob.ch, Vakanz VA-EXA-XVK).",
+    "an": "gemischt",
+    "ton": "Sachlich, vermittlertypisch, Anrede im Inserat eher neutral, Website per du.",
+    "sp": "de",
+    "kp": {
+      "name": "David Huber",
+      "funktion": "",
+      "tel": "+41 41 725 23 19",
+      "mail": ""
+    },
+    "weg": "Online-Bewerbung über universaljob.ch",
     "arbeitgeber": ""
   }
 ]
