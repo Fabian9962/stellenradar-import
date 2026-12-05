@@ -1,0 +1,707 @@
+#RUN|2026-12-05|04:54
+#scm1|D|page=1|headline=13 Jobs gefunden|count=7|next=NONE
+325764674a|Director of Supply Chain (m/w/d) 100 %|CH-2504 Biel/Bienne|CMSA Biel/Bienne SA
+3257505443|Head of Supply Chain|CH-8180 Bülach|TORMAX Schweiz AG
+325746424e|Senior Manager / Director - Technology Consulting - Supply Chain Planning|8005 Zürich|Ernst & Young AG
+3257455275|Head of Global Supply Chain|CH-9469 Haag (Rheintal)|medmix Switzerland AG
+325733784d|Leiter:in Supply Chain|CH-9442 Berneck|Oertli-Instrumente AG
+3256475a54|Global Head of Clinical Supply Chain Strategy and Business Operations Support|Kaiseraugst, Aargau|F. Hoffmann-La Roche AG
+3252536e56|Head of Finance Global Supply Chain|Zurich|Swarovski (Schweiz) AG
+#scm1|W|page=1|headline=6 Jobs in der Websuche gefunden|count=6|next=NONE
+3257597168|Leiter Supply Chain Management w/m/d|St. Galler Rheintal|Logjob AG
+32566d374d|Leiter Supply Chain Management (w/m)100%|Ostschweiz|asso jobs gmbh
+3256693370|Leiter Supply Management w/m/d|Schlieren (ZH)|Logjob AG
+325557534c|Supply Chain Manager|Zürich|Manpower
+3250324639|Head of SAP Supply Chain Management (w/m/d)|Deutschschweiz|Vangard AG
+315234664c|Leiter/in Lieferkette DP Entwicklungsdienstleistungen 80-100%|Region Basel|Aposto Personal GmbH
+#scm2|D|page=1|headline=60 Jobs gefunden|count=38|next=NONE
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+3257644978|Switzerland Senior Procurement & Supply Chain Specialist|Baar, ZG|Amplifon AG
+325764674a|Director of Supply Chain (m/w/d) 100 %|CH-2504 Biel/Bienne|CMSA Biel/Bienne SA
+3257615133|Supply Chain Manager SSC|Sarnen, Obwalden|Sika Schweiz AG
+325762616d|Supply Chain Manager SSC|6060 Sarnen|Sika Services AG
+3257596477|SCM Manager Traction Switzerland|Baden, Aargau|ABB Schweiz AG
+3257566d65|SCM External Regulatory Compliance Internship (f/m/d)|Zurich, Zurich|Hitachi Energy AG
+3257505443|Head of Supply Chain|CH-8180 Bülach|TORMAX Schweiz AG
+325750444e|Supply Chain Specialist|3011 Bern|Europavia (Suisse) SA
+3257485133|Supply Chain Manager (d/f/m) - Temporary 1 year contract|Rotkreuz (Office-Based) (Sandoz)|Sandoz AG
+3257485a76|Lead Supply Manager (Basel, unbefristet)|Basel, Basel-City|F. Hoffmann-La Roche AG
+3257464956|Supply Chain Officer Sales 80-100%|CH-9435 Heerbrugg|ESCATEC Switzerland AG
+325746424e|Senior Manager / Director - Technology Consulting - Supply Chain Planning|8005 Zürich|Ernst & Young AG
+3257415a50|Customer Supply Chain Specialist (100%) 100%|CH-8890 Flums|Bartholet Ropeways AG
+3257416e73|Internship - SCM Data Analysis - 6 months|Basel, BS, 4030|Jet Aviation AG
+3257415055|AVOR & Produktionsprozesse Spezialist - SCM (m/w/d) Vollzeit (100%)|CH-9015 St. Gallen|DGS Druckguss Systeme AG St. Gallen
+325733784d|Leiter:in Supply Chain|CH-9442 Berneck|Oertli-Instrumente AG
+3257305345|Semiconductor Supply Chain Manager 100%|CH-8952 Schlieren|Lightium AG
+3256797556|Senior Specialist Procurement & Supply Chain (w/m/d) 80%-100%|4702 Oensingen|Medifilm AG
+3256745a58|Team Lead (m/f/d) Project Management, Operations & Supply Chain|Heerbrugg|Leica Geosystems AG
+3256716530|Supply Chain Application Manager SAP Ariba (a), 80-100%|CH-4416 Bubendorf|Bachem AG
+3256596e37|Senior Manager, Supply Chain - CMO Management & Project Management|CH-4051 Basel|BeOne Medicines AG
+32564b3830|SUPPLIER MANAGEMENT & SCM SPECIALIST|CH-6034 Inwil|SQ Products AG
+32556a4b48|Global Product Lifecycle Supply Chain Manager - Electronics (f/m/d) - 100%|CH-8408 Winterthur|Kistler Instrumente AG
+325562684f|Customs and Supply Chain Specialist|6017 Ruswil|SIGA AG
+3255526951|Global Supply Chain Specialist 80-100% (m/w/d)|CH-9230 Flawil|Büchi Labortechnik AG
+3255453465|Senior Management Consultant (m/f/d) in Supply Chain Planning|CH-8002 Zürich|Implement Consulting Group AG
+32546f3061|Senior Associate / Manager in SAP Supply Chain Operations Consulting|Zürich|PwC
+3254535543|Management Consultants in Supply Chain Planning (m/f/d) - Graduates 2027|CH-8002 Zürich|Implement Consulting Group AG
+32526f5079|Procurement & Supply Chain Spec. 100% (w/m/d) Bubikon|Bubikon, Zurich|Acutronic Schweiz AG
+32524b3644|Customs and Supply Chain Specialist (80-100%)|Schachen LU|SIGA AG
+3250525461|Quality Specialist (m/f/d), (80-100%)|CH-5400 Baden|Accelleron Industries AG
+324f6f7634|Supply Chain Specialist|Schachen LU|SIGA AG
+324f334730|Management Consultant SAP Strategy - SCM Lead 80-100%(w/m/d)|3008 Bern, BE|NTT DATA Business Solutions AG
+3248775375|Praktikant Werkstudent|CH-8001 Zürich|Soltar AG
+3239627971|Manager - Supply Chain Transformation in Product Lifecycle Management|Zürich|Ernst & Young AG
+3239627a4d|Supply Chain Manager|Altstätten SG|Brav Switzerland AG
+#scm2|W|page=1|headline=23 Jobs in der Websuche gefunden|count=23|next=NONE
+3257597168|Leiter Supply Chain Management w/m/d|St. Galler Rheintal|Logjob AG
+3257527434|Spezialist Einkauf & Supply Chain 100% (m/w/d)|Bubikon|Universal-Job AG
+3257516242|SAP Supply Chain Business Analyst (100%)|Bubendorf|FFI Advisory GmbH
+325741694b|AVOR & Produktionsprozesse Spezialist - SCM (m/w/d) 80-100%|9015 St. Gallen (Winkeln)|DGS Druckguss Systeme AG St. Gallen
+3257376431|Customer Logistics Manager (m/w/d) - Global Supply Chain Operations|Basel|Manpower
+3256787474|Produktionsplaner / Supply Chain Specialist (a)|Bern|PRIMARIS Personalberatung AG
+32566f6a4c|INITIATIVBEWERBUNG (a) Einkauf / Supply Chain|8808 Pfäffikon SZ|Personal Knobel AG
+32566d374d|Leiter Supply Chain Management (w/m)100%|Ostschweiz|asso jobs gmbh
+325668656f|SAP Business Analyst - Handelsprozesse & Supply Chain (80-100%)|Basel|FFI Advisory GmbH
+3256693370|Leiter Supply Management w/m/d|Schlieren (ZH)|Logjob AG
+3256615739|Spezialist Stammdaten & Supply Chain 80-100 %|4313 Möhlin|KMU Jobs AG
+32564b4247|Supply Manager (m/w/d)|Stäfa|Hays (Schweiz) AG
+3256476834|Procurement & Supply Chain Specialist|Bubikon|Work4you AG
+325557534c|Supply Chain Manager|Zürich|Manpower
+3253794130|Network Supply Manager (m/f/d)|Basel Stadt|Hays (Schweiz) AG
+32536d6d31|Business Development Manager - New Client Acquisition / Logistics & Supply Chain 100% (m/w/d)|Zurich, Switzerland|The Adecco Group
+3252735539|Procurement & Supply Chain Specialist|Bubikon|Manpower
+32526d444e|Supply Chain Manager|Region: Solothurn|Barock Job AG
+3252646737|Spezialisten Industrie & Technik 80-100% (all gender) (M/W/D)|Nidau|Impirio AG
+3250324647|SAP Ariba Supply Chain Specialist|Mittelland AG & SO|Vangard AG
+324f375943|SAP Management Consultant / SAP SCM Lead (m/w) 80-100%|Bern, Zürich|Brom Solutions AG
+3239494761|Inhouse Entwickler/in Dynamics D365 FO&SC|Grossraum Zürich, Ostschweiz, St. Gallen, Zürich|Humentum AG
+315234664c|Leiter/in Lieferkette DP Entwicklungsdienstleistungen 80-100%|Region Basel|Aposto Personal GmbH
+#ops1|D|page=1|headline=266 Jobs gefunden|count=104|next=2
+3257584c42|Leiter Sales & Customer Operations 80 - 100% (m/w/d)|Langnau|Universal-Job AG
+32554d5739|Manager Industrial Engineering|Zürich|Mettler-Toledo (Schweiz) GmbH
+3254516b77|Polier als Betriebsleiter*in Baubetrieb (100%)|CH-8915 Hausen am Albis|Stiftung Albisbrunn
+32574e5a70|Leiter:in Operations Center 100 %|Zürich Flughafen|Atupri Gesundheitsversicherung AG
+3257584c42|Leiter Sales & Customer Operations 80 - 100% (m/w/d)|Langnau|Universal-Job AG
+32554d5739|Manager Industrial Engineering|Zürich|Mettler-Toledo (Schweiz) GmbH
+3254516b77|Polier als Betriebsleiter*in Baubetrieb (100%)|CH-8915 Hausen am Albis|Stiftung Albisbrunn
+32574e5a70|Leiter:in Operations Center 100 %|Zürich Flughafen|Atupri Gesundheitsversicherung AG
+3257416363|Betriebsleiter/in (m/w/d) 100 %|Aegerten (2558 Aegerten)|das team ag
+3257634166|Betriebsleiter:in Friedensapotheke 100%|3007 Bern|Domicil Bern AG
+325764754a|Operative/r Betriebsleiter/in Reifenhandel - Verkauf & Disposition 100%|8240 Thayngen|Micon Pneu AG
+3257635975|Leiter/in Hotellerie und Mitglied der Betriebsleitung / 60-80 %|CH-6003 Luzern|Viva Luzern AG
+3257644359|Leiter/in Hotellerie und Mitglied der Betriebsleitung 60-80%|6006 Luzern|Viva Luzern AG
+3257644743|Head of Operations Controlling|CH-9469 Haag (Rheintal)|VAT Vakuumventile AG
+325761436d|Fachperson Siedlungsentwässerung / Werkleitungen|Bern|Weber + Brönnimann Bauingenieure AG
+3257613857|Betriebsleiter:in Friedensapotheke 100%|CH-3012 Bern|Domicil Bern AG
+3257623855|Stv. Betriebsleitung (d/w/m) - Future Leadership|Take-Away Bahnhof Winterthur|Tenz GmbH
+3257616277|Responsable Opérations et assistant·e social·e|2608 Courtelary|Service d'action sociale Courtelary
+3257624759|Betriebsleiter 100%|CH-6003 Luzern|Peperoncini AG
+3257593557|Sozialdiakon/in - Betriebsleiter/in von Mittagstisch mit Lebensmittelabgabe - Heilsarmee Zürich 60%|8004 Zürich|Stiftung Heilsarmee Schweiz
+3257595362|Leiter/in Betriebe 100%|CH-6313 Menzingen|Justizvollzugsanstalt Bostadel
+32575a366a|Leiterin / Leiter Betriebe - Mitglied der Geschäftsleitung 100 %|6313 Menzingen|Justizvollzugsanstalt Bostadel
+32575a316e|Director of Operations (m/w/d) USA|CH-6034 Inwil|Obrist interior AG
+3257597241|Responsable Opérations (50%) et Assistant·e social·e (50%) - Taux d'activité 100%|CH-2608 Courtelary|Service d'action sociale Courtelary
+3257575730|Betriebsleiter Werkstatt & Administration - Stv. Geschäftsführer 100%|CH-2543 Lengnau BE|American Automobile GmbH
+3257585a46|Head of S&OP Business Operations|Basel, Basel-City|F. Hoffmann-La Roche AG
+3257574839|Business Operations Manager, Commercial (100%)|CH-8152 Glattpark (Opfikon)|Climeworks AG
+3257576631|Leitung Betriebe kids & co|Bern|profawo
+3257544f47|COO Facility Management (m/w/d) / Mitglied der Geschäftsleitung - 100%|Zurich|Vebego AG
+3257547842|Betriebsleiter (m/w) Gasthaus Derby Zweisimmen|Gstaad|Bergbahnen Destination Gstaad AG
+3257547773|Event Coordinator:in & Stv. Betriebsleiter:in Piers|Basel|Ryago AG
+3257547775|Betriebsleiter:in Wyssi Gass (m/w/d)|Basel|Confiserie Beschle
+325752546d|Betriebsleiterin / Betriebsleiter Schloss Rapperswil (100 %)|Rapperswil|Ortsgemeinde Rapperswil-Jona
+3257514150|Leitung Operations und Mitglied der Geschäftsleitung|CH-8405 Winterthur|WYLER AG, Neigungsmesssysteme
+32574f7168|Betriebsleiter / Leiter Operations|Zollikofen Bern|DINACO - digital native company AG
+3257504678|Betriebsleitung Hotel-Restaurant Chasseral|2518 Nods|Hôtel Chasseral Sàrl
+3257504677|Stellv. Betreibsleitung 50 % m/w/d|8046 Zürich|Hotel Kronenhof, Zürich
+3257505a61|Head of Product Operations|CH-6300 Zug|Redslim AG
+32574d7461|Leiter:in Operations|6072 Sachseln|bio-familia AG
+32574d4c54|Stellvertretende*r Betriebsleiter*in 100%|CH-8048 Zürich|Schul- und Sportdepartement der Stadt Zürich
+32574d7a65|Kochender Betriebsleiter (m/w/d) 100%|Zürich|Compass Group (Suisse) S.A.
+32574d4342|Betriebsleiter/in Metzgerei und Wurstproduktion (100 %)|CH-4132 Muttenz|AM Food GmbH
+32574e734c|Betriebsleiter/-in|Kriens|Emil Frey AG, Zweigniederlassung Kriens
+32574e6144|Betriebsleiter*in Cleaning Service (m/w/d) - 100%|Bern|Vebego AG
+32574c696c|Leiter Operations (m/w/d/) - Thun 100%|CH-3600 Thun|Securitas AG Schweizerische Bewachungsgesellschaft
+32574e4231|Betriebsleiter Fuhrpark und Betrieb (m/w/d) 100%|CH-3283 Kallnach|Marti Logistik AG
+32574f4d45|Leiter:in Gastronomie & Operation 80-100%|CH-8409 Winterthur|elPadel AG
+32574d6e59|Head of Lounge Operations (m/w/d) 100%|Cham|Racing Unleashed AG
+32574b3768|Teamleiter*in AVOR und Stellvertretung Betriebsleitung (100%)|CH-8355 Aadorf|GRESSEL AG
+32574a4170|Head of Maintenance & Technical Operations (w/m/d) 80 bis 100%|Gossau St. Gallen|Energie 360 Grad AG
+32574b6949|Leiter*in Technische Betriebe|CH-5102 Rupperswil|Gemeinde Rupperswil
+32574b6f59|Betriebsleiter Bern 100%|3008 Bern|Elis (Suisse) AG
+32574b6f6f|Anlagenmanager/-in Energie & Telematik|3007 Bern|BERNMOBIL AG
+32574a6a62|Betriebsleiter/in und Badmeister/in Badi Menziken (100 %)|CH-5737 Menziken|Gemeinde Menziken
+3257486a46|Stellvertretende*r Betriebsleiter*in|8048 Zürich|Schul- und Sportdepartement der Stadt Zürich
+325747494b|Anlagenmanager/-in Energie & Telematik 80-100%|Bern|BERNMOBIL AG
+3257484c34|Stellvertretende*r Betriebsleiter*in, 80 %|CH-8048 Zürich|Stadt Zürich
+3257477369|Leiter Operations (m/w/d) - Thun|Thun|Securitas AG Schweizerische Bewachungsgesellschaft
+3257487251|Head of Revenue & Commercial Operations|CH-8050 Zürich|ANYbotics AG
+3257464b68|Head of Maintenance & Technical Operations (w/m/d) 80 bis 100%|Gossau (SG)|Energie 360 Grad AG
+3257454d6b|Leiterin BÜHNE ODEON (60%)|CH-5200 Brugg AG|Kulturverein Odeon Brugg
+3257454e59|Kochender Betriebsleiter (m/w/d) 100%|Kanton St. Gallen|Compass Group (Suisse) S.A.
+3257457264|VP Operations|Zürich|Wingtra AG
+3257454d6a|Co-Betriebsleiterin ODEON BRUGG|CH-5200 Brugg AG|Kulturverein Odeon Brugg
+3257426f4c|Betriebsleiter Hochsicherheitslager & Edelmetalle|8108 Dällikon|Planzer Transport AG
+3257424648|Business Analyst/in (m/w/d) mit Stellvertreterfunktion für den Betriebsleiter Nesa 100%|CH-9000 St. Gallen|Kanton St.Gallen
+3257416a72|Betriebsleiter Hochsicherheitslager & Edelmetalle (m/w/d) 100%|CH-8953 Dietikon|Helveticor AG
+3257364334|Stellvertretende Betriebsleitung 80-100%|CH-4051 Basel|Gastro Basel AG
+3257376a75|Head of Operations (m/w/d)|Basel|upVolt GmbH
+3257357355|Betriebsleiter/-in kantonaler Strassenunterhalt 80-100%|CH-8492 Wila|Kanton Zürich Baudirektion, Generalsekretariat
+3257363050|COO / Leiter:in Projektumsetzung & Mitglied der Geschäftsleitung 80-100%|CH-6034 Inwil|Obrist interior AG
+3257384d35|Business Analyst/in mit Stellvertreterfunktion für den Betriebsleiter Nesa 50%|CH-9000 St. Gallen|Kanton St.Gallen
+3257384758|Betriebsleiter/-in kantonaler Strassenunterhalt 100%|CH-8492 Wila|Kanton Zürich Baudirektion, Generalsekretariat
+3257373333|COO / Leiter:in Projektumsetzung & Mitglied der Geschäftsleitung|CH-6034 Inwil|Obrist interior AG
+325735564b|Betriebsleiter/in Werkstatt und Biogasanlage (w/m/d)|CH-3618 Süderen|Gebr. Klaus und Urs Wittwer
+325735476a|Betriebsleiter/-in kantonaler Strassenunterhalt 80%-100%|Wila|Kanton Zürich
+3257354653|Betriebsleitung (m/w/d) für das Hotel Restaurant Baseltor100%|4500 Solothurn|Genossenschaft Baseltor
+3257355576|Leitung F&B Operations und Stellvertretende Betriebsleitung (m/w/d) im Hotel Restaurant La Couronne100%|4500 Solothurn|Genossenschaft Baseltor
+3257306972|Operative Leitung Eventküche 80-100%|CH-3011 Bern|Burgergemeinde Bern, Casino Bern
+3257303149|Betriebsleiter 100%|CH-2558 Aegerten|Estoppey-Reber SA
+32567a5563|Leiter:in Betrieb100%|9008 St.Gallen|Olma Messen St.Gallen AG
+32567a4f78|Head of Revenue Operations (Data Analytics & Operations)|Zürich, ZH|Pflegewegweiser GmbH
+3256767938|Concierge & Stv. Betriebsleitung (m/w/d) 80-100 %|Bern|b20 - serviced apartments bern ag
+3256745a58|Team Lead (m/f/d) Project Management, Operations & Supply Chain|Heerbrugg|Leica Geosystems AG
+3256745474|Betriebsleiter/in Bauamt (80 - 100 %-Pensum)|CH-5722 Gränichen|Gemeinde Gränichen
+3256747961|Fachspezialist Netzinformationssystem / Werkleitungen 80 - 100% 80%-100%|CH-8058 Zürich|Flughafen Zürich AG
+3256753058|Stv. Betriebsleitung Hort mit Führungserfahrung|Schöftland|Verein Erziehung und Bildung (VEB)
+325672726a|Head of CRM Operations and Loyalty|Zurich|Swarovski (Schweiz) AG
+3256725853|Business Manager - Investment Solutions COO (Wealth Management) (F/M/X)|Zurich|Deutsche Bank (Schweiz) AG
+3256715530|Stv. Betriebsleitung (80%-100%)|CH-3048 Worblaufen|Aarezyt AG
+3256715771|Betriebsleiter/in 100% Kanton SZ per sofort oder nach Vereinbarung|CH-8806 Bäch SZ|Spitex Sana GmbH
+3256725358|Leiter Logistik / Betriebsleiter (m/w/d) 100%|8105 Regensdorf|Planzer Transport AG
+32566f5549|Responsable Exploitation secteur Zurich - CDI|8604 Volketswil|CGC Energie SA
+325670476b|Superintendent|CH-8400 Winterthur|WinGD AG
+3256703443|Leiter:in Alarmzentrale und Betrieb (80%-100%)|CH-8003 Zürich|Certas AG
+32566f3566|Betriebsleiter/in 100%|CH-4938 Rohrbach|Fankhauser AG HUTTWIL, Rohrbach
+32566e596c|Chef-Bademeister/in und Betriebsverantwortliche/r Schwimmbad Büte (60%) - Saisonstelle - auch im Jobsharing möglich|CH-8240 Thayngen|Gemeinde Thayngen
+32566f786a|Responsable Exploitation secteur Zurich - CDI 80-100%|CH-8604 Volketswil|CGC Energie SA
+32566d6f72|Responsable d'exploitation 80-100%|Mittelland / Jura|Télésiège Buttes - La Robella et Téleskis Chasseron Nord (T.B.R.C.), Société coopérative
+32566d6f73|Betriebsleiter/in 80-100%|Mittelland / Jura|Télésiège Buttes - La Robella et Téleskis Chasseron Nord (T.B.R.C.), Société coopérative
+32566b684c|Site Manager|6034 Inwil|Volvo Group (Schweiz) AG
+32566d4d30|Betriebsleiter in Facility Management / Betriebsleiterin in Facility Management (80-100%)|CH-9548 Matzingen|Lorenzo Fop-Wirz
+32566c4930|Betriebsverantwortliche/r elektrische Anlagen 80-100%|CH-2504 Biel/Bienne|Energie Service Biel/Bienne (ESB)
+32566c6837|Einen Betriebsleiter ....|CH-2558 Aegerten|Akrom AG
+#ops1|D|page=2|headline=266 Jobs gefunden|count=101|next=NONE
+3257584c42|Leiter Sales & Customer Operations 80 - 100% (m/w/d)|Langnau|Universal-Job AG
+32554d5739|Manager Industrial Engineering|Zürich|Mettler-Toledo (Schweiz) GmbH
+3254516b77|Polier als Betriebsleiter*in Baubetrieb (100%)|CH-8915 Hausen am Albis|Stiftung Albisbrunn
+32574e5a70|Leiter:in Operations Center 100 %|Zürich Flughafen|Atupri Gesundheitsversicherung AG
+32566c6836|Einen Betriebsleiter ....|CH-2558 Aegerten|Estoppey-Reber SA
+32566c6839|Einen Betriebsleiter ....|CH-2558 Aegerten|Galvametal AG
+3256686558|Event Coordinator:in & Stv. Betriebsleiter:in Piers100%|4057 Basel|Ryago AG
+32566a3945|Betriebsleitung 100%|CH-8910 Affoltern am Albis|movecity ag
+3256683554|Anlagen Managerin / Anlagen Manager Netze|Aarau|AEW Energie AG
+3256687563|Betriebsleitung|8910 Affoltern am Albis|Pointbreak Events GmbH
+32566a474b|Head of Engineering & Operations / CTO 80-100%|CH-4052 Basel|cyon AG
+3256693444|Betriebsleitung Restaurant (d/w/m) - Hospitality Leadership|Zürich Langstrasse|Tenz GmbH
+3256695a68|Head of Engineering & Operations / CTO|4051 Basel|cyon AG
+3256636342|Head of Operations Elemente und Minirail (alle)|CH-4914 Roggwil BE|SCHNEEBERGER AG Lineartechnik
+325665574f|Retail Development & Operations manager|2610 St-Imier (Bern)|Compagnie des Montres Longines, Francillon S.A.
+3256654644|Leiter/in Betriebe Liegenschaften|3110 Münsingen|Gemeinde Münsingen
+3256643262|Head of HR Operations 100%|CH-2504 Biel/Bienne|The Swatch Group AG
+3256643335|Head of HR Operations 100%|CH-2502 Biel/Bienne|The Swatch Group AG
+3256636833|Stv. Betriebsleitung mit technischem Know-how 80 - 100 % (m/w)|CH-3367 Thörigen|Rewa Textilservice AG
+3256645732|Head of HR Operations 100%|CH-2504 Biel/Bienne|The Swatch Group AG
+3256653942|Stv. Betriebsleiter sowie Dachfenster Monteur|8478 Thalheim an der Thur|Dachfenster Keller GmbH
+3256653146|Betriebsleiter:in Wyssi Gass (m/w/d)|4051 Basel|Confiseries Beschle AG
+3256656154|Stv. Betriebsleiter sowie Dachfenster Monteur 90-100%|CH-8478 Thalheim an der Thur|Dachfenster Keller GmbH
+3256595232|Head of HR Operations & Payroll 100%|CH-8340 Hinwil|Audi Motorsport AG
+325659434d|Apotheker/in im Backoffice / Stv. Betriebsleitung / N'wangen 100%|CH-3172 Niederwangen b. Bern|Dr. Gurtner Gruppe AG
+325658504d|Betriebsleiter / Geschäftsführer für Heggidorn AG - 100%|3202 Frauenkappelen|Heggidorn AG
+3256575366|Betriebsverantwortliche/r elektrische Anlagen 80-100%|CH-2504 Biel/Bienne|Energie Service Biel/Bienne (ESB)
+3256587a6a|Senior Betriebsassistent / Stv. Betriebsleiter 100% (unbefristet)|CH-4133 Pratteln|CABB AG
+3256593357|Product Manager Industrial Wire+Cable|8330 Pfäffikon ZH|Huber+Suhner AG
+3256583245|Cloud Operations Lead (80-100 %)|Zug|Xelon AG
+3256545559|Betriebsleitung 60%|CH-8049 Zürich|Verein Waldchind Züri
+3256554446|HR Manager / People Operations Lead|CH-8003 Zürich|D ONE Value Creation AG
+32564c6a74|Forstwart-Vorarbeiter/in (70-100%)|CH-6073 Flüeli-Ranft|Korporation Sachseln
+32564c6a75|Revierförster/in / Betriebsleiter/in Forstbetrieb (70-100%)|CH-6073 Flüeli-Ranft|Korporation Sachseln
+3256475a54|Global Head of Clinical Supply Chain Strategy and Business Operations Support|Kaiseraugst, Aargau|F. Hoffmann-La Roche AG
+3256464e41|Dispatcher / Operations Engineer (m/w/d) mit Option: Deputy Head of Operations 100%|CH-8047 Zürich|Open Circle AG
+3256327572|Betriebsleitung tiergestützte Therapie|8708 Männedorf|Psychiatrische Universitätsklinik Zürich (PUK)
+3256303373|Team Lead Operations (m/w), 80 - 100%|Zürich, Zurich (Hybride)|CG24 Group AG
+3255753734|COO / Head of Marketing & Entertainment 100%|CH-8005 Zürich|MAAG Music & Arts AG
+3255753953|Head of IT & Security Operations / 80%-100%|Bülach|beltronic it ag
+3255736142|Betriebsleiter Bern (m/w/d) 100%|Bern|Elis (Suisse) AG
+3255735174|Stellvertretende/r Betriebsleiter/in|Bern|Leolea Stadt Bern GmbH
+3255716976|Head of IT & Security Operations 80% - 100%|8180 Bülach|beltronic it ag
+32556e4158|Betriebsleiter/in Holzbau mit AVOR und Kalkulation (Zimmermann/Zimmerin EFZ)|Kaltbrunn|eMDe Holzbau AG – in Gründung
+32556a4e41|Operativer Leiter Inbetriebsetzung Reparatur & Refitprojekte 80-100%|Frauenfeld|Stadler Rail Group
+3255666432|Gruppenleiter:in Kita 80 - 100% & Stv. Betriebsleiter:in|Niederlenz|KIMI Krippen AG
+3255623063|Leiter/in Betrieb 100%|Basel|Elektro-Material AG
+3255596f6b|Betriebsleiter*in - Wohnhaus Uster, 70-80%|CH-8616 Riedikon|Stiftung Noveos
+32554b7766|Betriebsleitung Campingplatz und Badebetrieb 100%|CH-5617 Tennwil|Arbeiterstrandbad Tennwil
+32554b524f|Betriebsleiter (ggf. mit Weiterentwicklung zum Technischen Leiter) (m/w/d) 80-100%|Ostschweiz|Braunwald-Standseilbahn AG
+3255477266|Stelle als Gemüsegärtner oder Landwirt|Laufenburg|Alois Baur Gemüsebau
+325545514f|Senior Management Consultant / Manager (m/f/d) Business and Operations Design|CH-8002 Zürich|Implement Consulting Group AG
+32566a3632|Operative Leitung Catering & Eventgastronomie 90-100%|CH-3000 Region Bern|Chiffre-Anzeige
+325541536c|Betriebsleiter / QMB (m/w/d)|CH-6022 Grosswangen|Bieri Tenta AG
+3256695974|Operative Leitung Catering & Eventgastronomie|3000 Region Bern|Chiffre-Anzeige
+32547a4634|Technology Manager - Industrial Networks & IIoT|4153 Reinach|Endress+Hauser
+3254764776|Betriebsleitung Bäder 80 - 100 % (Ganzjahresanstellung)|9320 Arbon|Stadt Arbon
+3254754a67|Head of Customer Services & Operations, Mitglied der Geschäftsleitung (w/m/d) 80-100%|Herisau / Winterthur / remote|clavis IT ag
+3254724767|Software Development Operations Lead (80 - 100%)|CH-8004 Zürich|CISTEC AG
+3254676e6f|Offene Stellen Projekt Thun|CH-3714 Frutigen|Autohaus von Känel AG
+3254656168|Betriebsleiter-in Spezialreinigung|Rothrist|Dosim SA
+3254655871|Betriebsleiter-in Spezialreinigung|Rothrist|UNS Services SA
+3254627268|Kieswerkmitarbeiter / Stv. Betriebsleiter (w/m) - 100%|6423 Seewen SZ|KIBAG Kies Seewen AG
+325462746c|Kieswerkmitarbeiter / Stv. Betriebsleiter (w/m) - 100%|6423 Seewen SZ|KIBAG Dienstleistungen AG
+32545a7276|Betriebsleiter:in Carrosserie 100%|CH-3053 Münchenbuchsee|Garage R. Grünig AG
+3254505472|Betriebsleiter / Standortleiter Kosmetikproduktion (m/w/d)|9642 Ebnat-Kappel|Frike Cosmetic AG
+3254514459|Leitung Interne Dienste 80 - 100%|CH-8002 Zürich|Reformiertes Alterswohnheim Enge
+32544d7432|Stv. Betriebsleiter/in Personalrestaurant (w/m/d)|Baden|Axpo Group
+32544d7639|Head of Human Resources (Operations & Payroll) (100%)|Zurich|Lenz & Staehelin Aktiengesellschaft
+32544a6553|Leiter/in Betrieb / Mitglied der Geschäftsleitung|CH-6403 Küssnacht am Rigi|BISANG Holzbau AG
+3254483444|Anlagenmanager:in 80-100%|CH-8045 Zürich|Sihltal Zürich Uetliberg Bahn SZU AG
+325449324a|Per Mitte Februar 2027 oder nach Vereinbarung eine:n Praktikant:in Arbeitsintegration 80-100 %, 6-9 Monate|CH-8800 Thalwil|Verein Horizonte
+3254337241|80% - 100% Betriebsleitung|CH-8404 Winterthur|herzhaft gastro AG
+3253775267|Junior / Senior Consultant / Partner (m/f/d) - Zurich, Switzerland|CH-6300 Zug|Arclif Group AG
+325377457a|Stv. Leiter:in Betrieb & Support - Fokus Ranger und Gebiete 70-100%|CH-3718 Kandersteg|Gondelbahn Kandersteg-Oeschinensee AG
+3253774639|Stv. Leiter:in Betrieb & Support - Fokus Ranger und Gebiete 70-100%|CH-3718 Kandersteg|Berghotel Oeschinensee AG
+3253745962|Betriebsleiter/in Strassen- und Tiefbau (100%)|CH-3098 Köniz|Adolf Künzi AG
+32534f6163|Betriebsleiter / Standortleiter Chemieproduktion (m/w/d)|8623 Wetzikon ZH|Frike Chemicals AG
+3253496d76|Stv. Betriebsleiter / Gastgeber (m/w) 80% - 100% Ristorante La Scala|CH-8640 Rapperswil SG|Ristorante La Scala AG
+325349566f|Stv. Betriebsleiter / Gastgeber (m/w) 80% - 100%|Ostschweiz|Berest AG
+3253494635|Leiter/in Produktion und Technik Betriebsleiter/in Stellvertreter|CH-8560 Märstetten|Pilgerhof Märstetten Thomas Wieland
+325348336a|Customer Operations Lead, Boostbar - Zürich (100%)|Zurich|boostbar ag
+32526a5359|Betriebsleiter (m/w/d) 100%|CH-5605 Dottikon|Dottikon Exclusive Synthesis AG
+3252573655|Betriebsleiter/in Bio-Metzgerei mit Perspektive auf die Geschäftsleitung (Nachfolgeplanung) / 100%|Ebikon|Ueli-Hof AG
+325249444d|Head of Finance Operations & Reporting|CH-8001 Zürich|Advestra AG
+3252496344|Operations Lead Sales&Trading - Endur|CH-6340 Baar|MET International AG
+3252367937|Stv. Betriebsleiter/in 100%|Zürich|Williams ButchersTable am Hegibachplatz
+3251766142|Head of Operations - Full time - CH|CH-3010 Bern|Ikerian AG
+32514b7033|GESCHÄFTSFÜHRUNG / DIRECTOR OF OPERATIONS & SERVICE 80-100%|CH-6300 Zug|Viva Gastro AG
+3251384d34|Betriebsleiter/in 100 %|Schlieren|Phytax GmbH
+325074525a|Holzbau-polier / Operative Leitung (m/w)|Nottwil|Fries & Partner Holzbau AG
+3250764f42|Betriebsleiter*in / Eidg. dipl. Elektroinstallateur*in Erlenbach|CH-8032 Zürich|Jakob Kowner AG
+3250764b33|Stellvertretender Betriebsleiter (m/w)|Zürich|Williams ButchersTable am Hegibachplatz
+3250467034|Stv. Betriebsleiter/in (80-100%) - Küche, Service & Hauswirtschaft|Morschach|Verein Pallottinergemeinschaft
+3250314d77|Ausbildung zum Betriebsleiter/in Fleischwirtschaft (BP)|CH-4144 Arlesheim|Jenzer Fleisch und Feinkost AG
+324e686d7a|Stv. Betriebsleiter/in|Niederuzwil|Schwob AG
+324b464c65|Anlagenchef:in|CH-8400 Winterthur|Maag Raum AG
+3246526b4e|Bauführer/-in / COO|CH-3862 Innertkirchen|Maurer & Raz AG Bauunternehmung
+324172386a|Operations Director m/w (100%)|CH-8005 Zürich|Soleal Unternehmerkapital AG
+317956414f|Betriebsleiter*in 80 - 100%|CH-9552 Bronschhofen|Spenger AG Elektrische Schalt- und Steueranlagen
+3172426462|BETRIEBSLEITER GARTENBAU|CH-3603 Thun|Hortussa AG
+#ops1|W|page=1|headline=69 Jobs in der Websuche gefunden|count=69|next=NONE
+3257636954|Operative Leitung (m/w/d) - Gadmer Lodge Gastgeber. Führungspersönlichkeit. Unternehmerisches Denken.|Lucerne / Kriens|KATAG & Partners AG
+3257646277|Leiter Technik & Operations (a)|St. Gallen|LHH Recruitment Solutions
+3257635a31|Betriebsleiter 100%|6053 Region Zentralschweiz|ABS Personalberatung AG
+325765356b|Betriebsleiter / QMB 100% (m/w/d)|Luzern|Universal-Job AG
+3257637768|Praktikant:in / Werkstudent:in Business Development & Operations (80-100 %)|Adliswil|UpGrid AG
+3257644e38|Betriebsleiter/in Technische Dienstleistungen 100%|CH-9245 Oberbüren|ASSO PERSONAL AG
+3257636a75|Betriebsleiter:in Wyssi Gass (m/w/d)|Basel City / Basel|Confiserie Beschle
+325762666a|Betriebsleiter 100% (m/w/d)|Brugg|Universal-Job AG
+3257617864|"Head of Software Engineering - Cloud, IoT & AI" (a)|Deutschschweiz|NWS Executive Search AG
+32575a5534|Betriebsleiter 80 - 100% (m/w/d)|Grossraum Wil SG|Universal-Job AG
+325759684e|Betriebsleiter CNC-Fertigung 100% (m/w/d)|Oberuzwil / Degersheim|Universal-Job AG
+3257596775|Operativer Leiter Warenaufbereitung & Logistik 100% (m/w/d)|Dällikon|FoodTechScout AG
+32575a6241|Responsable d'exploitation - Installations techniques du bâtiment|Canton de Berne|Sparkk SA
+325757356a|Betriebsleiter/in Heizung & Sanitär mit Erfolgsbeteiligung|Region Werdenberg|Müntener & Thomas AG
+325753376a|Betriebsleitung Schreinerei 100 % und Mitglied der Geschäftsleitung (a)|4055 Basel|Adecco
+3257547535|Stv. Betriebsleiter & Leiter AVOR (a)|8400 Winterthur|Personal Knobel AG
+32574f6663|Leitung Operations, Mitglied der Geschäftsleitung|8405 Winterthur-Seen|Wyler AG
+32574f546a|Polymechaniker/in - Teamleiter AVOR und Stv. Betriebsleitung 100%|CH-8355 Aadorf|Fachkraft.ch GmbH
+32574f4938|Polymechaniker/in - Teamleiter AVOR und Stv. Betriebsleitung 100%|CH-8355 Aadorf|Stellentreff Winterthur AG
+32574f356d|Betriebsleiter Schweinezucht100 %|Kanton St. Gallen|agriWork GmbH
+32574b6964|Betriebsleiter Erdbau, Rückbau, Tiefbau (GL Mitglied)|Zürich, Zürcher Oberland|Andreas Schraner Unternehmens- und Kaderberatung AG
+32574b326c|Betriebsleiter 100% (m/w/d)|Brügg|Universal-Job AG
+3257487350|Betriebsleiter (a) 100 %|BE-Bern|Opus Personal AG
+3257473752|Betriebsleiter/in Sicherheitsdienst - Region West (m/w/d)|5200 Brugg|Adecco
+325743695a|Betriebsleiter Autoservice|Luzern , Zug|Safeguard Global AG
+325744356c|Betriebsleiter Automotive 100%|CH-6344 Meierskappel|Safeguard Global AG
+3257424962|Betriebsleiter Automotive 100%|CH-6344 Meierskappel|Safeguard Global AG
+325739316d|Head of HR Operations & Services|Zürich|HODEL CAREER CONSULTING
+3257425671|Leiter Operations 100%|CH-8001 Zürich|Michael Page
+3257424f48|Leiter Operations 100%|CH-8001 Zürich|Michael Page
+3257355639|Head of IT Operations / Infrastructure (Hybrid/Remote)|8000 Zürich, Zürich|ALMAAS Personal Consulting GmbH
+32567a5358|Betriebsleiter/in Heizung & Sanitär mit Erfolgsbeteiligung|Werdenberg|Müntener & Thomas AG
+325672544b|Betriebsleiter/in Oberflächentechnik 100% (m/w/d)|Bâle|OK Job SA
+3256714f58|Operative Leitung mit Schwerpunkt Finanzen 80 - 100 %|CH-6343 Rotkreuz|Jörg Lienert AG
+3256724f58|Head of Operations Family Office|Ostschweiz|kessler.vogler gmbh human capital management
+32566f6833|Stellvertreter/in der Betriebsleitung Produktion (100%)|9016 St. Gallen|Turm Handels AG
+32566e576e|Operative Leitung mit Schwerpunkt Finanzen 80 - 100 %|6343 Rotkreuz|Jörg Lienert AG
+32566f4b63|Betriebsleiter (w/m) 80-100%|Büron|Futuro Personal AG
+32566b4937|Geschäftsführer / betriebsleiter im holzgewerbe|Rheineck|progress personal ag
+32566b4930|Geschäftsführer / betriebsleiter im holzgewerbe|Rheineck|progress personal ag
+3256696e6a|Office Manager / COO - Schlüsselrolle in Zürich|Zürich|Mercuri Urval AG
+325667694c|Betriebsleiter (a) 100 %|3012 Bern|Adecco
+3256664e51|Manager Industrial Engineering 100%|8606 Greifensee (ZH)|avec compétence (avecco) GmbH
+3256655856|Betriebsleiter Strassen- und Tiefbau (a) 100%|BE-Bern|Opus Personal AG
+3256653277|Operativer Leiter - Tagesdienst|Region Zürich|Active Gastro Eng GmbH
+325661424a|Leiter IT Operations & Service Management (m/w) 100%|Basel-Stadt|myitjob GmbH
+3256566676|Betriebsleiter Spritzwerk / Bern 100%|CH-3004 Bern|TOMCO-PERSONAL AG
+3256564131|Betriebsleiter Spritzwerk / Bern|3000 Bern|TOMCO-PERSONAL AG
+3256387670|Betriebsleiter (m/w/d)|Bodensee - St|Nietlispach Unternehmensberatung AG
+3256393457|Operative Leitung 80-100%|Lyss|Südkurve Job GmbH
+3256303368|Stellvertretender Betriebsleiter100 %|Kanton Aargau|agriWork GmbH
+3255664657|Leiter Operations Deutschschweiz|8001 Zürich, Zurich|Hotelis SA
+325549716b|IT Security & Operations Lead (m/w) 80-100%|Zürich|myitjob GmbH
+3255365159|Betriebsleitung Bäder 80 - 100 % (Ganzjahresanstellung)|Arbon|salessolution.ch GmbH
+3255367435|Betriebsleiter (m/w/d)|Obwalden|Persigo AG
+3254773055|Head of Global Operations|Zürich|Benetics AG
+32546d316e|Betriebsleiter Maschinenbau (a)|6418 Rothenthurm|Personal Knobel AG
+32544c4b30|Betriebsleiter|Zentralschweiz|Foodjob AG
+3254484569|Leiter/-in Operations (100%)|Zürich|myitjob GmbH
+3253646f30|Betriebsleiter Gastronomie (m/w/d)|3000 Bern|Adecco
+325237544e|Betriebsleiter Gemüseproduktion100 %|Kanton Thurgau|agriWork GmbH
+3251507951|Betriebsleiter/in Restauration (a)|4500 Solothurn|Adecco
+3250664752|Betriebsleiter100 %|Ostschweiz|agriWork GmbH
+325064584c|Anlagenführer Stv. Betriebsleiter (m/w/d)|Nidwalden|Persigo AG
+324f6c3536|Betriebsleiter:in EVU|9245 Oberbüren, Winterthur|IBG Engineering AG
+324e457a30|Leiter/-in ICT Operations (100%)|Basel-Stadt|myitjob GmbH
+3246304434|BETRIEBSLEITER(IN)|Oberbüren|W4D Management AG
+316e4d4544|Head Operations and Service Management (w/m/d/)|Zürich|IESF AG
+315341515a|Leitung Pflege und Betreuung, Mitglied der Betriebsleitung 80-100%|Nordschweiz|Aposto Personal GmbH
+#prod1|D|page=1|headline=187 Jobs gefunden|count=100|next=2
+3257476e58|Produktionsleitung-Avor / Schreiner/in 100%|Biel/Bienne (2503 Biel/Bienne)|das team ag
+3257555344|Mechaniker Produktionstechnik / Stv. Produktionsleitung (m/w/d)|8953 Dietikon|Adecco
+3257626b31|Responsable de production - Maintenance légère|Biel/Bienne|Schweizerische Bundesbahnen SBB
+3257616567|Bereichsleiter Produktion 100%|6285 Hitzkirch|REFCO Manufacturing Ltd.
+325759694a|PRODUKTIONSLEITER/IN 80-100% (4-Tage Woche Mo-Do)|CH-2534 Orvin|Usimedur S.A.
+32575a4535|Produktionsleiter (m/w) 80-100 % - Hartmetall / Schleifen / 4-Tage-Woche|CH-2534 Orvin|Usimedur S.A.
+32575a4532|Leitung Produktion (100%)|CH-4852 Rothrist|Wimo AG
+3257594343|Production Leader|Villeret|Straumann Villeret SA
+3257597461|Produktionsleiter/in Aluminium-Veredlung|CH-9032 Engelburg|Stalder AG
+3257554965|Produktionsleitung Koppigen|Koppigen|Emmentaler Dorfkäserei AG
+325757506c|Zimmermann Leiter Produktion Holzsystembau 60-100%|CH-6264 Pfaffnau|Karl Rölli Holzbau, Bedachung & Spenglerei AG
+3257534d73|Betriebsmechaniker (m/w), 70 - 100 %|CH-9630 Wattwil|Lindner Suisse GmbH
+3257534571|Stellvertretender Produktionsleiter (m/w/d)|Schaffhausen|Eichenberger Obst
+325750376c|Leiter:in Produktion|CH-6343 Rotkreuz|Stuber Team AG
+32574f5756|Manufacturing Supervisor (m/w/d) - Zweischichtbetrieb|Schaffhausen|Johnson & Johnson AG
+32574f4245|Schreiner/-in mit Zusatzfunktion Berufsbildner und Stv. Produktionsleiter|9200 Gossau SG|hr rechsteiner ag
+32574e4756|Propellant Production Lead|Lucerne|Destinus SA
+32574f6278|Head Manufacturing Technical Services 80-100%|4416 Bubendorf|Bachem AG
+32574b756f|Produktionsbereichseiter*in Kakaomassenherstellung|4600 Olten|Lindt & Sprüngli (Schweiz) AG
+32574b6967|Produktionsleiter 100% (m/w/d)|Grenchen|Glas Trösch AG
+32574c6361|Plant Manager - Trelleborg Medical Solutions|Stein am Rhein|Trelleborg Sealing Solutions Switzerland AG
+3257455a4d|Mitarbeiter/in Technischer Verkaufsinnendienst / Projektsuppport 80-100% (a)|CH-9533 Kirchberg SG|Promet AG
+3257467451|Director Production Logistics (a)|Stans|Pilatus Flugzeugwerke AG
+3257436846|Head of Manufacturing|Biel/Bienne|United Machining AG
+3257443938|Head of Manufacturing 100%|CH-2504 Biel/Bienne|United Machining Mill AG
+3257437266|Produktionsleiter/in Metzgerei (80-100 %)|CH-8803 Rüschlikon|Kraus Metzgerei AG
+3257415939|Produktionsleiter (m/w/d)|Dübendorf|Givaudan SA
+3257395876|Head of Manufacturing|CH-2504 Biel/Bienne|United Machining Mill AG
+3257417273|Produktionsleiter/in Metzgerei|8803 Rüschlikon|Kraus Metzgerei AG
+3257373351|Factory Manager Insulation Components (Laminates) (f/m/d)|Klingnau, Aargau|Hitachi Energy AG
+3257366930|Manager Manufacturing 100%|Solothurn|Ypsomed AG
+3257343268|Polymechaniker EFZ 100% (m/w)|CH-9533 Kirchberg SG|Promet AG
+3257344b58|Produktionsleiter/in 100 %|Burgdorf|Ivers-Lee AG
+3257344d51|Leiter Produktion (100%, m/w/d)|Turgi|KVA Turgi Kehrichtverwertung
+3257347263|Produktionsleiter/in (100%)|CH-5036 Oberentfelden|Vital AG
+3257343978|Produktionsleitung AEMP (Aufbereitungseinheit für Medizinprodukte) 80-100%|CH-4031 Basel|Universitätsspital Basel
+3257347855|Leitung Produktion (Schreinerei), 80-100%|6343 Rotkreuz|Stuber Team AG
+32567a5044|Gruppenleiter Produktion CNC-Flachbearbeitung, Abkanten, Stanzen (m/w/d)|CH-9533 Kirchberg SG|Promet AG
+3256754e57|Manufacturing Lead 80-100%|Stein|Lonza AG
+3256716b37|Leitung Produktion|3715 Adelboden|Mineralquellen Adelboden Immobilien AG
+3256725848|Gruppenleiter*in Produktion Montage - Verpackung 80 - 100 %|5610 Wohlen AG (AG)|Integra, die Stiftung im Freiamt
+32566e6331|Zimmermann Leiter Produktion Holzsystembau (m/w/d)|6264 Pfaffnau|Karl Rölli Holzbau, Bedachung & Spenglerei AG
+32566d4651|Werkstattleiter / Produktionsverantwortlicher Schreinerei 80-100%|6078 Lungern|Hand am Werk GmbH
+32566c6969|Produktionsleiter:in Holz-Lehm Deckenelemente 100%|Würenlingen|rematter AG
+32566c6966|Produktionsleiter:in Holz-Lehm Deckenelemente 100%|CH-6343 Rotkreuz|rematter AG
+3256695058|Gärtner-/in Leitung Produktion Standort Meilen|CH-8135 Langnau am Albis|Dorfgärtnerei Raschle AG
+325662634f|Leiter/in Produktion Industrie 100% (m/w/d)|CH-8590 Romanshorn|Hydrel AG
+3256627947|Produktionsleiter/in Schreinerei|CH-8824 Schönenberg ZH|Fierz E. Schreinerei GmbH
+3256637347|Linienführer/in mit Zusatzfunktion als Stv. Leiter/in Produktion 100%|CH-3148 Lanzenhäusern|HACO AG
+3256637273|Linienführer/in mit Zusatzfunktion als Stv. Leiter/in Produktion 100%|CH-3148 Lanzenhäusern|HACO AG
+3256576a69|Produktionsleiter / Head of Production (m/w/d)|Ursenbach|Glas Trösch AG
+3256524e49|Werkstattleiterin / Produktionsleiterin Stahl- und Metallbau (a) 90-100%|Uetendorf|Frutiger AG
+325651494a|Produktionsleiter*in Schreinerei -100%|Schweiz|ERNE AG Holzbau
+32564c4b6f|Stv. Abteilungsleiter Produktion Frischfleisch-Convenience-Produkte (m/w) 100%|Büren an der Aare|Bigler AG Fleischwaren
+32564c354e|Produktionsleitung (ca. 240 Arbeitsstd.) Co-Produktionsleitung (ca. 160 Arbeitsstd.)|Basel|Stadtkino Basel Le Bon Film
+3256487733|Produktionsleitung-Avor|Biel/Bienne|FTP Fenster + Türen Planungs GmbH
+325644746b|Schichtleiter*in / Gruppenleiter*in Produktion (2-Schicht Betrieb) 100%|Root|Veriset AG
+3256464b36|Leiter Produktion (m/w/d) / 100 %|CH-3292 Busswil BE|Leitner AG
+3256395533|Zimmermann Leiter Produktion Holzsystembau|6264 Pfaffnau|Karl Rölli Holzbau, Bedachung & Spenglerei AG
+325636324d|ADJOINT AU RESPONSABLE DE PRODUCTION (H/F) 100%|CH-2738 Court|Helios Precision SA
+325633594f|Gärtner-/in Verkauf Standort Langnau:|CH-8135 Langnau am Albis|Dorfgärtnerei Raschle AG
+3256305670|Production Team Leader Process Engineering|CH-9469 Haag (Rheintal)|VAT Vakuumventile AG
+325630566f|Production Team Leader Process Engineering|CH-9469 Haag (Rheintal)|VAT Vakuumventile AG
+32556d514c|ADJOINT AU RESPONSABLE DE PRODUCTION (H/F) |CH-2738 Court|Helios Precision SA
+32556d7a6e|Leiter:in Produktion|4127Birsfelden, BL|Holcim (Schweiz) AG
+32556b4c59|Leiter:in Produktion|4127Birsfelden, BL|Holcim AG
+32555a3643|Produktionsleiter 100% (a)|CH-5607 Hägglingen|Flex Precision Plastics Solutions (Switzerland) AG
+3255517131|LEITER PRODUKTION 100%|CH-9602 Bazenheid|ZAB Zweckverband Abfallverwertung Bazenheid
+3255436d50|Produktionsleiter:in 100%|Frauenfeld|Stadler Rail Group
+3255314764|Leitung Produktion Catering (80-100%)|CH-8355 Aadorf|Fleischhandel Danko AG Aadorf
+3254685768|Leiter*in Produktion 100%|Adliswil|IBZ Industrie AG
+3254627238|Leitung Produktion 100%|CH-3715 Adelboden|Mineralquellen Adelboden AG
+3254595a68|Stv. Leiter Produktion Holzbau (m/w/d) 100%|CH-9466 Sennwald|Alpiger Holzbau AG
+3254544464|Leiter/in Produktion Fahrzeug- und Kabinenbau|CH-4900 Langenthal|Calag Carrosserie Langenthal AG
+325451585a|Produktionsleiter:in / Prüfer:in Schaltanlagenbau in Dietikon|CH-8953 Dietikon|e8 AG
+32544b7630|Production Supervisor and Production Engineer (f/m) 100%|Kastanienbaum (Lucerne, Switzerland)|KUERZI Aviation AG
+32544e5141|Manager / Senior Manager - Operations & Manufacturing (Strategy & Transformation) 80-100%|Zürich|PwC
+325436305a|Produktionsleiter im Bereich Industrie Lackierung 80-100% (m/w/d)|CH-6383 Dallenwil|PAINT-STYLING AG
+32536c5335|Produktionsleiter:in, m/w/d, 80-100%, Benken SG|CH-8717 Benken SG|Edi Hofstetter Werkzeug- und Maschinenbau AG
+32536a6743|Sales Manager (m/f/d) - Plant Engineering for Pharma / Biopharma Industry|4054 Basel, BS|Bilfinger Industrial Services
+3253494635|Leiter/in Produktion und Technik Betriebsleiter/in Stellvertreter|CH-8560 Märstetten|Pilgerhof Märstetten Thomas Wieland
+3253324f56|Produktionsleitung Systemmontage|CH-8620 Wetzikon ZH 1|Elma Electronic AG
+3253306e31|Abteilungsleiter Produktion Secondary Operations (m/ f/ d)|Steinach|Variosystems AG
+325259366b|Production Manager / Shift Supervisor|CH-6300 Zug|SSWISS GROUP AG
+3251717239|Betriebsmitarbeiter Holz / Facharbeiter 70 - 100 %|CH-9630 Wattwil|Lindner Suisse GmbH
+3251674343|Bereichsleiter/-in Produktion im Bereich Hartchrom (m/w/d) 100%|CH-9545 Wängi|De Martin AG Surface Technology
+3251525369|Mitarbeiter Recycling / Stv. Werkleiter|Alpnach|Zimmermann Umweltlogistik AG
+32514c5053|Stellvertretender Leiter Produktion|CH-8608 Bubikon|Minnig Metzgerei AG
+324f566c31|Mitarbeiter Produktion mit mechanischen Kenntnissen 60 - 100 %|CH-9630 Wattwil|Lindner Suisse GmbH
+324f575432|Produktionsleiter/in Stv. (80-100%)|CH-8114 Dänikon ZH|Marobag AG
+324e743778|EFZ als Metallbauer, Schlosser, Metallbaukonstrukteur, Konstruktionsmechaniker, Apparatebauer oder vergleichbar|Ziefen|Konsolen AG
+324e686342|SachbearbeiterIn Rechnungswesen (w/m) 60%, evtl. 80%|CH-9630 Wattwil|Lindner Suisse GmbH
+324e683663|Produktionsleiter/-in Werbetechnik|Belp|SICHTBAR Beschriftung GmbH
+324d794f55|Gruppenleiter Produktion im Schichtbetrieb (a, 100%)|CH-8320 Fehraltorf|Früh Verpackungstechnik AG
+324d663759|Produktionsleitung / Projektorganisation (hands-on)|Aarau|Zeitpol AG
+324c654a64|Produktionsleitung Bio-Gemüse|CH-5234 Villigen|Max Schwarz AG
+324c463869|Betriebsmechaniker / Stellvertretende Produktionsleitung (w/m)|8105 Regensdorf|KIBAG RE AG
+324c424d47|Produktionsleiter|Alpnach|Koprint AG
+3246653437|Stellvertretender Produktionsleiter 40-100%, m/w|CH-6023 Rothenburg|Schürch Getränke AG
+3237725661|Produktionsleiter Schreinerei (m/w/d)|Seewen SZ|Strüby Konzept AG
+#prod1|D|page=2|headline=187 Jobs gefunden|count=2|next=NONE
+31794f4a30|Stellvertretende Leitung der Blumenproduktion|CH-8603 Schwerzenbach|Imhofbio AG
+31684f6232|Produktions-Leiter:in 40%|CH-8261 Hemishofen|Bolderhof
+#prod1|W|page=1|headline=85 Jobs in der Websuche gefunden|count=85|next=NONE
+3257646b78|Pruduktionsleiter 100 % (m/w)|Region Basel|exedra ag
+325759684c|Produktionsleiter in Blechbearbeitung 100% (m/w/d)|Uzwil|Universal-Job AG
+3257554938|Stellvertretender Leiter Produktion 100% (m/w/d)|Zürcher Oberland|Universal-Job AG
+3257565668|Leitung Produktion und Fertigung (m/w) 90-100%|Canton of Bern / Bern|yellowshark AG
+3257554134|Leiter Produktion & Prototypenfertigung 80-100 % (m/w)|Regensdorf|yellowshark AG
+3257523451|Polymechaniker/Produktionsverantwortlicher CNC 100% (a)|5630 Muri AG|Adecco
+325750574c|Leiter Fertigung/Programmierer (m/w/d)|Fehraltorf|Work Selection AG
+3257505369|Verantwortlicher Produktion 100% (m/w/d)|Hittnau|Universal-Job AG
+32574c7a4d|Anlagenführer & Stv. Abteilungsleiter Lebensmittelbranche (m/w/d) 100%|CH-6060 Sarnen|Persigo AG
+32574b335a|Leiter Produktion 100% (m/w/d)|Region Wettswil|Universal-Job AG
+32574c4775|Produktionsleiter 100% (m/w/d)|Solothurn|Universal-Job AG
+3257495532|Produktionsleiter/in 60-100 % (m/w/d)|CH-8353 Elgg|ibt Personal AG
+325749547a|Produktionsleiter/in 60-100 % (m/w/d)|CH-9547 Wittenwil|ibt Personal AG
+3257494e5a|Leiter Produktion und Logistik 100%|CH-8197 Rafz|Flexsis SA
+3257493176|Techniker/Assistenz Produktionsleiter 100% (m/w/d)|CH-8272 Ermatingen|Turillo Personal AG
+325747724a|Leiter Produktion / Fertigungsleiter Industrie 100% (a) - MJ 3385|Oberthurgau|Myjob GmbH
+3257465170|Gruppenleiter in der Produktion 100% (m/w/d)|Uster|Universal-Job AG
+3257415972|Leiterin Produktion / Leiter Produktion - 100%|Grossraum Bern|Careerplus SA
+3257387943|Produktionsleiter aus der Druck -und Verpackungsbranche mit Hands-on Mentalität|9016 St. Gallen|All4Labels Schweiz AG
+3257363771|Produktionsleiter Getränkehersteller 100%|CH-3004 Bern|ABS Personalberatung AG
+3257335873|Head of PO Change Management 100%|CH-6370 Oberdorf NW|avec compétence (avecco) GmbH
+3257335136|Produktionsleiter Getränkehersteller 100%|CH-3000 Region Bern|ABS Personalberatung AG
+325731757a|Produktionsleiter Getränke 100%|3000 Region Bern|ABS Personalberatung AG
+3257326a4f|Produktionsleiter Fenster & Türen (m/w/d)|9430 St. Margrethen|Gautschi AG
+32567a7869|Zimmermann/Zimmerin als Leiter Produktion für Holzsystembau 100%|CH-6264 Pfaffnau|Stellentreff AG
+3257305a66|Zimmermann/Zimmerin als Leiter Produktion für Holzsystembau 100%|CH-6264 Pfaffnau|Fachkraft.ch GmbH
+3257326945|Leiter Produktion Holzbau 80-100% (a)|Kanton Luzern|Personal Sigma Sursee AG
+3257306173|LEITER/IN BESCHAFFUNG & PRODUKTION 100%|CH-3173 Oberwangen b. Bern|Xeloba GmbH
+3256736771|Metallbauer/in als Leiter-Produktion 100%|CH-8907 Wettswil|Stellenpartner Zug AG
+3256746478|Gruppenleiter Produktion CNC-Flachbearbeitung, Abkanten, Stanzen (m/w/d)|9533 Kirchberg|Promet AG
+325674326b|Anlagen- und Apparatebauer/inals Leiter Produktion 100%|CH-8907 Wettswil|Fachkraft.ch GmbH
+3256743270|Metallbauer/in als Leiter-Produktion 100%|CH-8907 Wettswil|Fachkraft.ch GmbH
+325673676e|Anlagen- und Apparatebauer/inals Leiter Produktion 100%|CH-8907 Wettswil|Stellenpartner Zug AG
+325674386e|Leiter/in Beschaffung & Produktion|3173 Oberwangen b. Bern|Xeloba GmbH
+325672724d|Head of Production Kunststoff Spritzguss|3250 Lyss|Topas Personal Winterthur AG
+325671486d|Produktionsleiter:in Spritzguss|Kanton St. Gallen|Jarusel Consulting GmbH
+32566d3761|Leiter Produktion Spritzguss (w/m)100%|Ostschweiz / Zürich / Deutschschweiz|asso jobs gmbh
+3256655539|Production Manager|Zürich|SThree Switzerland GmbH
+325662564b|Leiter Produktion Schaltanlagen m/w/d 80-100%|4052 Basel|Adecco
+3256636b4a|Produktionsleiter:in|St- Gallen|Jarusel Consulting GmbH
+325665546a|Production Manager|Zurich|Akkodis Switzerland SA
+3256614572|Produktionsleiter - Pfäffikon (ZH)|Pfäffikon (ZH)|MG Personal Management, Michele Giaffreda
+3256616a4f|Responsable de production - Fromagerie (h/f/d)|Bienne|OK Job SA
+3256615265|AVOR Leiter Produktion 100% (m/w/d)|Luzern|Universal-Job AG
+3256575a6e|Werkstattleiterin / Produktionsleiterin Stahl- und Metallbau (a) 90-100%|Uetendorf|salessolution.ch GmbH
+325655636a|Leitung Produktion und Fertigung (m/w) 90-100%|Bern|yellowshark AG
+3256547576|Leiter Produktion Holzbau (w/m/d) 80-100%|Wil SG|Manpower
+3256533865|Produktionsleiter Industrie 100%|CH-3000 Bern|Anker Swiss AG
+32564e3163|Produktionsleiter/in 100%|8500 Frauenfeld (TG)|avec compétence (avecco) GmbH
+3256396763|Director QA & Production Management|Zürich|headcount AG
+3256334c65|Leiter Produktion & Logistik (m/w/d) 100 %|8197 Rafz, Zurich|Flexsis SA
+3255744d36|Zimmermann/Zimmerin als Leiter Produktion 100%|CH-6264 Pfaffnau|STA Personalpartner AG
+3255756b6a|Leiter Produktion und Logistik (m/w/d) 100%|8197 Rafz, Zurich|Flexsis SA
+3255746c47|Zimmermann/Zimmerin - Holzbaupolier/in als Leiter/in Produktion für Holzsystembau 100%|CH-6264 Pfaffnau|STA Stellenpartner AG
+3255746b30|Zimmermann/Zimmerin als Leiter Produktion 100%|CH-6264 Pfaffnau|Fachkraft.ch GmbH
+3255746a6a|Zimmermann/Zimmerin - Holzbaupolier/in als Leiter/in Produktion für Holzsystembau 100%|CH-6264 Pfaffnau|Fachkraft.ch GmbH
+325568774b|Metallbau Produktions- und Montageleiter 100%|CH-3123 Belp|Anker Swiss AG
+3255596c6b|Leiter Produktion Schreinerei|Zürich|HODEL CAREER CONSULTING
+3255573870|Produktionsleiter Fermentation (m/w) 60-100%|8570 Weinfelden|Meyerhans Mühlen AG
+325551686d|Global Head of Manufacturing|Lucerne|headcount AG
+32554f486a|Leiter Schreinerei / Produktionsleiter Holzverarbeitung (w/m/d) 100% St. Gallen|St.Gallen|Manpower
+32554f4a30|Produktionsleiter 80-100% (a)|Kanton Luzern|Personal Sigma Sursee AG
+3255463739|Leiter Produktion (a)|8340 Hinwil|Personal Knobel AG
+3255377453|Produktionsleiter Werkzeug- und Formenbau (m/w/d)|Schaffhausen|Jobsign KLG
+3255347532|Leiter/-in Produktion Gemüseverarbeitung|Nordwestschweiz|Engineering Management Selection E.M.S. AG Bern
+3255326a31|Leiter Technik & Produktion Crossmedia "Print & Digital"|Frauenfeld TG|JobTalente GmbH
+3254557961|Leiter Produktion mechanische Bearbeitung|Zürich|HODEL CAREER CONSULTING
+3254366e36|Produktionsleiter (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+3253715862|Leiter Produktion Schreinerei (m/w/d)|Luzern|Persigo AG
+32536f574c|Leiter Montage / Produktion (w/m/d)|9404 Rorschacherberg|Starrag AG
+32536f566e|Leiter/in Produktion|Region: Solothurn|Barock Job AG
+3253667a72|Produktionsleiter (m/w/d) - Technischer Produktionsbetrieb|8200 Schaffhausen, Schaffhausen|Flexsis SA
+3253546c6b|Produktionsleiter Mechanik (a)|8586 Erlen|Personal Knobel AG
+3252704558|Adjoint responsable production (H/F/D)|Bienne|Manpower
+32524d6241|Responsable production (H/F/D)|Bienne|Manpower
+32524e5178|Stv. Leiter Produktion (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+325158794d|Produktionsleiter Automation (m/w/d)|Obwalden|Persigo AG
+324e666269|ZZ Produktionsleiter/in Industrie Temporär|Megge|Chrampfcheibe Dommen Nadig AG
+324d716875|Stv Produktionsleiter Pharma Rohstoffe / Wirkstoffe (m/w)|Basel-Stadt, Basel-Land|oprandi & partner ag
+324d4e724a|Leitung Herstellung Spitalapotheke - Region Baden (80%) - Spital in der Nordwestschweiz|Baden|SuisseKasse GmbH
+324970397a|Produktionsleiter (a)|Region Obwalden|Personal Sigma Altdorf & Stans AG
+324933434b|Werkleiter (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+32455a6a52|Stv. Werkleiter / Mitarbeiter Recycling (m/w/d)|Nidwalden|Persigo AG
+31626c6478|Leiter/in Produktion|Region Aarau|ZÜRCHER Consulting
+3153636f77|Stv. Produktionsleiter (m/w)|Säuliamt Kanton Aargau|Arban Personal AG
+#einkauf1|D|page=1|headline=105 Jobs gefunden|count=66|next=NONE
+3256743942|Global Category Manager Mechanics - Plastic Solutions|Hinwil|BELIMO Automation AG
+3256586d50|Director Purchasing & Logistics|4051 Basel|Adecco
+3257317572|Leitung Beschaffung / QM 80-100% (A)|Region Sursee|Personal Sigma Sursee AG
+32566e516b|Senior Category Manager Obst & Gemüse (m/w/d) 80-100%|8570 Weinfelden|Lidl Schweiz AG
+3256714c32|Purchase & Export Lead|Oftringen|Omya (Schweiz) AG
+3256743942|Global Category Manager Mechanics - Plastic Solutions|Hinwil|BELIMO Automation AG
+3256586d50|Director Purchasing & Logistics|4051 Basel|Adecco
+3257597346|Einkaufs- und Lagerleiter (w/m/d) 100%|4000 Basel|Adecco
+3257317572|Leitung Beschaffung / QM 80-100% (A)|Region Sursee|Personal Sigma Sursee AG
+32566e516b|Senior Category Manager Obst & Gemüse (m/w/d) 80-100%|8570 Weinfelden|Lidl Schweiz AG
+3256714c32|Purchase & Export Lead|Oftringen|Omya (Schweiz) AG
+3257647745|Gestionnaire Logistique & Approvisionnement|2502 Biel/Bienne|Urban Jürgensen AG
+3257644972|Category Manager Services 80- 100% (w/m)|Liebefeld|Pharmacies BENU SA
+3257644971|Category Manager Services 80- 100% (f/h)|Liebefeld|Pharmacies BENU SA
+3257615035|Category Manager Baustoffe|Zürich|HGC Handel AG
+3257623557|Leitung Beschaffung und Category Management 100%|6023 Rothenburg|Pistor AG
+325761756b|Product Manager - Lead Buyer/ Demand Engine - Marketplaces/ PropTech - Berlin|Berlin|Properti AG
+3257636e58|Leiter Einkauf (m/w) 100%|Zurich / Wallisellen|yellowshark AG
+3257595a63|Lead Buyer / Projekteinkäufer Elektronik 80-100 %|6285 Hitzkirch|REFCO Manufacturing Ltd.
+325758594e|Senior Category Manager|Basel, BS, 4030|Jet Aviation AG
+3257566953|Verantwortliche(r) Einkauf oder Verantwortliche(r) Einkauf und AVOR|CH-4600 Olten|Hightec MC AG
+3257586537|Leitung Einkauf und Disposition 80% bis 100% in Sempach Station|6002 Luzern|Caritas Schweiz
+3257577168|Leitung Einkauf und Disposition 80% bis 100% in Sempach Station (m/w/d)|Sempach Station|Caritas Schweiz
+3257566c4d|Procurement Leader - Europe|Switzerland|Honeywell AG
+3257547372|Lead Buyer Electrical & Electronic Components 100%|CH-9400 Rorschach|Regatron AG
+3257546545|Category Manager Medical und Hygiene|8604 Volketswil|Logista Management AG
+3257544c6d|Category Manager für Wand- & Bodenbeläge|Unterengstringen|HGC Handel AG
+3257524231|Category Manager/in 100%|CH-8604 Volketswil|Waser + Co. AG
+325750416b|Head of Global Procurement|5436 Würenlos|Huba Control AG
+32574b684b|Teamleader Purchasing (m/w)|CH-8180 Bülach|Landert Group AG
+3257475269|Category Manager HPE Networking 100%|CH-6330 Cham|Ingram Micro GmbH
+3257464f33|Leiter:in Einkauf|CH-3714 Frutigen|Wandfluh AG
+3257414579|Stv. Leiter Einkauf|4512 Bellach|Carrosserie HESS AG
+325738646c|Stellvertreter:in Leiter Einkauf 80-100 %|CH-6012 Obernau|Herzog-Elmiger AG
+3257374334|Leiter/-in Beschaffung Projekt Mitholz|Bern|Bundesamt für Rüstung (armasuisse)
+3257377232|Category Manager Komplementärmedizin, (w/m/d) 80%-100%|3001 Bern|Galenica AG
+325734344d|Stellvertreter:in Leiter Einkauf 80-100 %|CH-6012 Obernau|Herzog-Elmiger AG
+3257346d58|Leiter/-in Beschaffung Projekt Mitholz 80-100%|CH-3014 Bern|Bundesamt für Rüstung (armasuisse)
+3257316e77|Verantwortliche:r Einkauf (m/w) 80-100 %|8005 Zürich|Enzler Reinigungen AG
+3257325674|Leiter/-in Beschaffung Projekt Mitholz 80-100%|Bern|Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)
+3256736248|Senior Category Manager Obst & Gemüse (m/w/d) 80-100%|CH-8570 Weinfelden|Lidl Schweiz AG
+3256745a57|Category Development Manager (m/w/d)|Zurich,Vienna|Danone Schweiz AG
+32566e4a5a|Leiter/in Strategische Beschaffung und nachhaltiges Lieferantenmanagement|CH-4922 Bützberg|Girsberger AG
+3256694d39|Associate Category Manager - Triumph + Sloggi (f/m/d) (100%)|Wallisellen|Triumph International Vertriebsgesellschaft AG
+3256616833|Head of Procurement (m/w/d) 100%|6281 Hochdorf|HOCHDORF Swiss Nutrition AG
+3256586a67|Responsable Achats (H/F)|CH-2610 St-Imier|Arcofil SA
+3256563244|Einkaufsverantwortliche/-r / Procurement Specialist (m/w/d, 60% - 100%)|CH-8002 Zürich|Schweizerische Exportrisikoversicherung
+3256547a6e|Lead Buyer|CH-9469 Haag (Rheintal)|medmix Switzerland AG
+3256546161|Product Manager - Lead Buyer/ Demand Engine - Marketplaces/ PropTech - Zürich|Zürich|Properti AG
+32564b6171|Leiter Einkauf Nuklear (w/m/d)|Baden, Beznau Hybrid|Axpo Group
+3256476747|Product Manager Autoinjectors (Category YpsoMate 1 ML) 80 - 100%|Burgdorf|Ypsomed AG
+3256465441|Head of Procurement 100% (m/w/d)|CH-8103 Unterengstringen|Wey Group AG
+3256443642|Global Category Sr. Manager - Copper & Aluminum Raw|CH-6003 Luzern|Carrier Innovation Technologies GmbH
+3255696c4a|Category Sales Manager*in|3065 Bolligen|OWIBA AG
+3255696165|Category Sales Manager*in (60% - 80%)|3065 Bolligen CH|OWIBA AG
+325565475a|Category Manager (m/w/d) 80-100%|Weinfelden|Lidl Schweiz AG
+3255616873|Senior Category Growth Manager 80-100% (w/m/d)|6281 Hochdorf|HOCHDORF Swiss Nutrition AG
+32554f7856|Category Manager Assistant 100%|CH-8604 Volketswil|Waser + Co. AG
+325541724d|Leiter Technischer Einkauf (HLKS) 100 % (m/w/d)|9320 Arbon|Die Klimamacher AG
+3254775874|Leiter:in Beschaffung|CH-5314 Kleindöttingen|Robo-Mat AG
+325476334f|Leiter Product Management & Einkauf m/w - Business Unit Industrie|CH-9400 Rorschach|Permapack AG
+3253677a36|Intern - Procurement|CH-4057 Basel|Viking Cruises (Switzerland) AG
+3253374d76|Trainee Strategischer Einkauf / Lead Buying|Ruswil|SIGA AG
+324e647448|Stv. Leiter Einkauf (m/w/d) 100%|CH-4512 Bellach|Carrosserie HESS AG
+324d476a79|Category Manager Capex (a) 100%, für den Bereich Bauleistungen|CH-4416 Bubendorf|Bachem AG
+324b687379|Strategische*r Einkäufer*in / Lead Buyer in der Industrie|Ruswil, Schachen LU|SIGA AG
+#einkauf1|W|page=1|headline=44 Jobs in der Websuche gefunden|count=44|next=NONE
+325764464f|CATEGORY MANAGER WARENKORB AUTOMOTIV (M/W/D) 100%|8280 Kreuzlingen|General Dynamics European Land Systems - Mowag GmbH
+3257653543|Gestionnaire Logistique & Approvisionnement (F/H)|Région de Bienne|JOB WATCH SA
+3257637941|Leiter:in Einkauf Ref: BJ942581|3714 Frutigen, Bern|ALMAAS Personal Consulting GmbH
+3257636555|Head of Group Procurement|6312 Steinhausen|Xeloba GmbH
+3257626e65|Category Manager w/m/d|Region Solothurn (SO)|Logjob AG
+3257626e62|Category Manager w/m/d|Region Solothurn (SO)|Logjob AG
+325762714a|Leiter Product Management & Einkauf m/w - Business Unit Industrie|9401 Rorschach|Permapack AG
+32575a7241|Leiter Beschaffung m/w/d 100%|4053 Basel|Adecco
+3257614477|Category Manager|8006 Zürich|SuisseCo GmbH
+3257626336|Responsable Achats (H/F)|Biel/Bienne|Pemsa SA
+3257566536|Leitung Strategischer Einkauf (m/w/d) Ref: BJ942581|4922 Bützberg, Bern|ALMAAS Personal Consulting GmbH
+3257576c31|Leitung Beschaffung & Category Management|Schweiz|EMA Partners Switzerland AG
+3257506147|Category Manager mit Teamleitung (w/m/d)|Birr-Lupfig|Hug Personalberatung
+3257516261|Leiter/in Einkauf / Head of Procurement|Bern|Randstad (Schweiz) AG
+3257433963|Head of Purchasing & Cost Controlling (gn)|Zürich|Konen & Lorenzen International GmbH & Co. KG, Düsseldorf, Zweigniederlassung Baar
+3257394575|(Senior) Category Manager Packaging|Zürich|Michael Page
+3257376137|Global Category Manager (m/f/d)|Zug|Hays (Schweiz) AG
+3257373756|Buyer & Category Manager (80-100%, all genders)|Dietikon|K. Lee Trading GmbH
+3257373751|Einkäufer/in & Category Manager/in 80-100 %|Dietikon|K. Lee Trading GmbH
+3257306173|LEITER/IN BESCHAFFUNG & PRODUKTION 100%|CH-3173 Oberwangen b. Bern|Xeloba GmbH
+325679354f|Responsable d'achat (H/F)|2606 Jura bernois|Persag AG
+3256755476|Leitung strategischer Einkauf 100% (m/w/d)|Herzogenbuchsee|Universal-Job AG
+325674386e|Leiter/in Beschaffung & Produktion|3173 Oberwangen b. Bern|Xeloba GmbH
+32566d3751|Leiter Einkauf (w/m)100%|Ostschweiz / Zürich / Deutschschweiz|asso jobs gmbh
+3256656f4a|Teamleiter Einkauf & Prozessoptimierung 100 % (m/w/d)|9470 Buchs (SG)|HP Job GmbH
+3256576b55|CATEGORY MANAGER SERVICES|Liebefeld|Heads for Brands GmbH
+3256533853|Einkaufsleiter 100%|CH-8500 Frauenfeld|Anker Swiss AG
+32556b7666|Category Management / Beschaffung (100%)|Zürich|job impuls ag
+32556b4152|Leiter Einkauf (a)|Ostschweiz|Procurement Partner AG
+3255413553|Category Manager IT (a) - öffentliche Beschaffung|Zürich|Michael Page
+3255324163|Leiter Beschaffung (m/w)|8586 Erlen|Lista AG
+325442694d|Teamleiter Produktionsplanung und Einkauf (m/w/d) 100%|Zürich|Manpower
+32524b4165|Category Manager (CAPEX - Process Equipment)|Zurich|Panda International AG
+3251683178|Einkaufsleiter - FR/DE/EN (m/w/d)|Biel|Manpower
+3251655948|Responsable achats - FR/DE/EN (H/F/D)|Bienne|Manpower
+325155444c|Leiter/in Einkauf / Head of Procurement|Region: Biel|Barock Job AG
+324e585879|Leiter:in Beschaffung (m/w/d)|Region Bern-Mittelland, BE|TOM PARKER
+324e4b5362|Leiter Verkauf/Beschaffung Import (m/w; 100%)|Ostschweiz|SOPAC AG
+3244495144|Ihre Spontanbewerbung für eine Fach-/Personalführung (a)|Ganze Schweiz|Procurement Partner AG
+32324e524a|Leiter Einkauf (m/w) 100%|Ostschweiz|Myjob GmbH
+31766b5933|Leiter Einkauf w/m/d|Ostschweiz|ABENA Personalmanagement Anstalt
+3151796757|Leiter Verkaufsinnendienst und Einkauf 100% (m/w) Medizinprodukte & Kunststoff|Ostschweiz|Aposto Personal GmbH
+3151796731|Leiter/in Operativer Einkauf 100%|Kanton Luzern|Aposto Personal GmbH
+3151754d4f|Leiterin / Leiter Beschaffung und Logistik (a) 80-100%|Nordschweiz|Aposto Personal GmbH
+#einkauf2|D|page=1|BLOCKED|DataDome HTTP 403 verification page (slider captcha) on first load ~01:00 and on retry after 3 min; not circumvented
+#einkauf2|W|page=1|BLOCKED|DataDome HTTP 403 verification page (slider captcha) on load ~01:16 and on retry after 3.5 min; not circumvented
+#logistik1|D|page=1|BLOCKED|DataDome HTTP 403 verification page (slider captcha) on load ~02:46 and on retry after 3.5 min; not circumvented; box IP 84.73.56.237
+#logistik1|W|page=1|BLOCKED|DataDome HTTP 403 (interactive puzzle) on load ~04:50 and on retry after 3 min ~04:54; not circumvented; x-datadome: protected
+#opex1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#opex1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#opex2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#opex2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#gl1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#gl1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#strategie1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#strategie1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#strategie2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#strategie2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#produkt1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#produkt1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#beratung1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#beratung1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#projekt1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#projekt1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#service1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#service1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#qualitaet1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#qualitaet1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#digital1|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#digital1|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#ops2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#ops2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#ops3|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#ops3|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#gl2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#gl2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#gl3|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#gl3|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#prod2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#prod2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#scm3|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#scm3|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#einkauf3|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#einkauf3|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#digital2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#digital2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#strategie3|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#strategie3|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#service2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#service2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#projekt2|D|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#projekt2|W|page=1|BLOCKED|DataDome block persisting since 01:00 (HTTP 403 verification/puzzle); last probe logistik1 W p1 still blocked at 04:50 and retry 04:54; not circumvented; not probed individually
+#END|pages=60|jobs=645
