@@ -1,0 +1,204 @@
+# RUN 2026-12-10 03:03
+# INCOMPLETE LinkedIn COO page 3+ (start=20) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Chief Operating Officer page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Operations page 3+ (start=20) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Director Operations page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn VP Operations page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Operations page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Betriebsleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Supply Chain page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Supply Chain Director page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Chief Supply Chain Officer page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Supply Chain page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Einkauf page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Procurement page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Chief Procurement Officer page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Beschaffung page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Produktion page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Produktionsleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Werkleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Standortleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Plant Manager page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Site Manager page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Geschäftsführer page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Managing Director page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn CEO page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn General Manager page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Country Manager page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Bereichsleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Mitglied der Geschäftsleitung page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Transformation page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Chief Transformation Officer page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Chief Digital Officer page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Digital Transformation page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Operational Excellence page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Business Excellence page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Chief of Staff page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Strategy page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Product Management page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Customer Service page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Logistics page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Program Director page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Production page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Production Manager page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Geschäftsleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Member of the Executive Board page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Head of Division page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Transformation page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Digitale Transformation page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Strategie page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Produktmanagement page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Kundendienst page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Leiter Logistik page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE LinkedIn Programmleiter page 1+ (start=0) HTTP 429 rate limit / time budget, not circumvented
+# INCOMPLETE jobs.ch Production Manager page 3+ of 9 not reached (run time limit)
+# INCOMPLETE jobs.ch Geschäftsleiter page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Member of the Executive Board page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Head of Division page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Leiter Transformation page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Leiter Digitale Transformation page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Leiter Strategie page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Leiter Produktmanagement page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Leiter Kundendienst page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Leiter Logistik page 1+ of ? not reached (run time limit)
+# INCOMPLETE jobs.ch Programmleiter page 1+ of ? not reached (run time limit)
+# BLOCKED Indeed HTTP 403 captcha on ch.indeed.com, not circumvented
+li|4496637055|COO – Chief Operating Officer (m/w/d / 100%)|F. Preisig AG, Ingenieure und Planer|Zurich, Zurich, Switzerland
+li|4500236611|COO (m/w)|Batterman Consulting|Aarau, Aargau, Switzerland
+li|4496508571|COO Facility Management (m/w/d) / Mitglied der Geschäftsleitung|Vebego AG|Zurich, Zurich, Switzerland
+li|4498517401|Geschäftsführer/in Dienststelle Asyl- und Flüchtlingswesen (a)|Kanton Luzern|Emmenbrücke, Lucerne, Switzerland
+li|4497673068|Geschäftsleiter:in|Batterman Consulting|Basel Metropolitan Area
+li|4497339848|Leiter:in Unternehmensführung (Mitglied der Geschäftsleitung)|WILHELM AG|Zurich, Zurich, Switzerland
+li|4498850616|Fintech Co-Founder / COO (100 % remote) (m/f/d)|EWOR|Zurich, Zurich, Switzerland
+li|4491720183|Geschäftsführer:in|Jörg Lienert AG|Lucerne, Lucerne, Switzerland
+li|4497034975|Director of Operations, Payments EMEA|Fireblocks|Zurich, Zurich, Switzerland
+li|4496463736|Leiter:in Produktion, Montage & Infrastruktur / CPO|glaus personal gmbh|Laupen, Zurich, Switzerland
+li|4498112857|Leiter:in Operations Center|Atupri|Zurich, Switzerland
+jc|c5249675-1af5-4d0c-9d53-1345a88aac10|COO (m/w)|Batterman Consulting Basel AG|Schönenwerd
+jc|0f236b35-55d8-44f6-8d57-8d4808f72e03|COO Facility Management (m/w/d) / Mitglied der Geschäftsleitung|Vebego AG|Zürich
+jc|7704e094-144c-46d6-857b-c5a52cadf598|Geschäftsführer:in / Gastgeber:in 100% für den Camping Jungfrau im Berner Oberland. Paare und Duos willkommen|Camping Lodge Schweiz AG|Lauterbrunnen
+jc|0eabcf8d-058b-4efd-b55c-2ea14d0e986f|Betriebsleiter / Leiter Operations (m/w/d)|DINACO - digital native company AG|Zollikofen Bern
+jc|baed864b-f9ce-49d9-9344-a855168315d4|Leiter Logistik & Transport|F. Borner AG|Reiden
+jc|6f2fd2b0-fbe1-48b7-bb06-938bdd347ff9|COO Facility Management (m/w/d) / Mitglied der Geschäftsleitung|Vebego AG|Zürich
+jc|d726675e-d799-40ae-8f9c-3b06ee94ca66|Head of Supply Chain Switzerland & Estonia 100% (m/w/d)|Acino Pharma AG|Aesch
+jc|3498c2b3-f813-4e69-8e40-0ba8d5aa96d8|Head of Logistics 100% (a)|Consult & Pepper AG|Stäfa
+jc|748674f3-bdec-40d1-899d-373a64e5f47c|CEO|Aquarelle FO AG|Zürich
+jc|dbb03849-0f10-4de6-8a19-be0e76a627d8|Leiter/in Sales & Marketing, Mitglied der Geschäftsleitung|Sieber Logistics AG|Pratteln
+jc|3b465de6-b83f-457e-b57e-fe412a2b957d|Leitung Operations, Mitglied der Geschäftsleitung|WYLER AG, Neigungsmesssysteme|Winterthur
+jc|57a5331c-b95a-4b7b-9d28-572444175041|Leiter:in Operations Center|Atupri Gesundheitsversicherung AG|Zürich
+jc|c139dbf7-d1f6-4bb0-98ad-f905c002fbee|Leiter*in Operational Excellence 80-100%|Haco AG|Gümligen
+jc|bd7d73f0-81ef-4620-aa6b-5fbdc6a64e8f|Leiter*in Operational Excellence 80-100%|Haco AG|Gümligen
+jc|b97b1e2c-a158-4878-bb78-94eddbbcdbe8|Betriebsleiter 100%|ABS Personalberatung AG|Region Zentralschweiz
+jc|2a148d52-267a-4a0e-ba7c-329c6f61adda|Betriebsleiter 100% (m/w/d)|Universal-Job AG|Brugg
+jc|cee2d330-0e48-4708-bf75-05e59f74a92a|Betriebsleiter/in Produktion und Logistik 100 %, Mitglied der Geschäftsleitung|Piya AG|Winterthur
+jc|65095244-779f-45a5-89e4-1f7e620a575e|Betriebsleiter 100% (m/w/d)|Universal-Job AG|Brügg
+jc|1da2a03e-614b-4dab-bc0a-e897f8238d81|Betriebsleiter*in Cleaning Service (m/w/d)|Vebego AG|Bern
+jc|c840a89f-943a-4ff4-86ff-6e04997fb6e8|Stv. Betriebsleitung mit technischem Know-how 80 - 100 % (m/w)|Rewa Textilservice AG|Thörigen
+jc|e615acf9-e618-4d53-ab44-da41cada0361|Betriebsleiter:in Friedensapotheke 100%|Friedens-Apotheke|Bern
+jc|50be5c41-525c-4776-b6d7-87516d1ba4f0|Technische:r Betriebsleiter:in|ISS Schweiz AG|Rotkreuz
+jc|510927f4-4f2f-4e96-8824-50eac3e71c44|Betriebsleiter:in Gastronomie|ATEC Personal AG|Bern
+jc|580975ef-7cb0-4661-8419-179a0dcb626d|Geschäftsführer|Dine & Drink GmbH|Zürich
+jc|ff88401b-0b00-4e96-8c52-10281b05aad0|Betriebsleiter (m/w/d) 100%|Dottikon Exclusive Synthesis AG|Dottikon
+jc|9e6ba85a-d5f1-41a5-b687-ab819a6f7650|Betriebsleiter (m/w/d) 100%|Dottikon Exclusive Synthesis AG|Dottikon
+jc|84a84918-c4a4-47e3-8829-f20451b1486f|Betriebsleiter*in Cleaning Service (m/w/d)|Vebego AG|Bern
+jc|9a0820b6-e981-44ab-a4ce-a6f47152fe85|Betriebsleiter:in Friedensapotheke 100%|Domicil Bern AG|Bern
+jc|192baa5b-6730-4678-b43b-03ac4d4d9b62|Head of Supply Chain|TORMAX|Bülach
+jc|911b6643-8f9c-484a-940f-1850ac94058f|Head of Global Procurement (100 %)|Huba Control|Würenlos
+jc|9ef6afc9-38fa-47df-8711-4909631800c3|Director of Supply Chain (m/w/d) 100 %|Cendres+Métaux Lux SA|Biel
+jc|56bb84a8-bc05-4e15-98c5-bcf55c95c545|Leiter:in Logistik & Hausdienst (80-100%)|Evolon AG|Lyss
+jc|6e53f1ad-ac08-4a01-923b-e85472c4457e|(Exklusiv) Leiter/in Einkauf Food/Frischprodukte (Mitglied GL, 100%) / Fest|Evergreen Human Resources AG|Raum Zürich Altstetten
+jc|145dd44c-c99f-42f9-88ee-a75b9d3ec3a9|HEAD OF GROUP PROCUREMENT|Xeloba GmbH|Steinhausen
+jc|d7620e10-d32e-4742-98cc-b783e99d5d38|Leitung Beschaffung & Category Management|EMA Partners Switzerland AG|Rothenburg LU
+jc|8dc7b4cc-aa2f-414f-b0aa-71d03ce89b1a|Leitung Einkauf und Disposition 80% bis 100% in Sempach Station (m/w/d)|Caritas Schweiz|Luzern
+jc|fa6bb6f8-65ed-4188-bbf9-f4e9e0a41ea4|Leitung Beschaffung / QM 80-100% (A)|Personal Sigma Sursee AG|Region Sursee
+jc|a19c227d-cb49-4266-8e63-418a04b607c0|Verkaufsberater Haustechnik / Stv. Leiter Logistik (m/w/d) 100 %|Stocker Stahl AG|Rothenburg
+jc|50f4fbd5-4b12-4335-8e98-dd9ff1f7906a|Leiter Logistik / Ersatzteillager 100%|Contena-Ochsner AG|Urdorf
+jc|6c8ebc9f-2087-4659-b44f-14a713d970ad|Leiter*in Logistik|Stadt Zürich – Schulamt|Zürich
+jc|ecf17a09-fbf4-4ce6-966c-0070341121f7|Head of Group Procurement|swisspor Management AG|Steinhausen
+jc|28458eee-33bf-4b69-b72a-63fe8b5533a7|Team Leiter Produktion|ELSA-MIFROMA Gruppe|Seewen
+jc|549170be-908e-4a54-9e0f-ee8517237d11|Bereichsleiter Produktion 100% (m/w/d)|Refco Manufacturing Ltd|Hitzkirch
+jc|cc79e3b5-5fb9-4686-907c-a98624a10a96|Leiter/in Produktion Fahrzeug- und Kabinenbau|Calag Carrosserie Langenthal AG|Langenthal
+jc|06d4331c-b605-48a4-84ac-6a8fa377405e|Leiterin / Leiter Betriebe - Mitglied der Geschäftsleitung 100 %|Justizvollzugsanstalt Bostadel|Menzingen
+jc|3d8662f0-4214-4f6b-8c36-413b793f28b4|Head Manufacturing Technical Services (Oligonucleotides) (a) 80-100%|Bachem AG|Bubendorf
+jc|cf0b4565-1112-4787-becf-d3ddb4b99206|Produktionsleiter*in Schreinerei|ERNE AG Holzbau|Laufenburg
+jc|ba4cd741-927c-43b1-bf30-970354937728|Produktionsleiter / Leiter Fertigung (m/w) – 100%|ISOTAB GmbH|Rikon im Tösstal
+jc|974a51de-dee1-4e5f-9e53-8911a39371fa|Produktionsleiter (m/w) 80-100 % – Hartmetall / Schleifen / 4-Tage-Woche|USIMEDUR S.A.|Orvin
+jc|ac016cb3-c9f8-4708-8d9d-4871fcfe48c9|Production Manager (m/w/d)|Hager AG|Emmenbrücke
+jc|3ee2ffb7-d1dd-4a33-9784-a070a3e52e41|Stv. Standortleiter Basel mit Perspektive (a)|Seven-Air Gebr. Meyer AG|Luzern
+jc|e0268bf3-04ec-4423-b4e5-a4dfa71d963a|Standortleiter/-in 100% (m/w) / Langnau|AVAG Umwelt AG|Langnau
+jc|da4cb985-f2b0-44bf-9d1c-b050da2ee540|Standortleiter/-in elk Verlag 80-100% / Winterthur / Remote|eduxept AG|Winterthur
+jc|99fffd74-da43-4b76-9449-b55758138a3b|Standortleiter/in Betreuung ca. 80%|Einwohnergemeinde Baar|Baar
+jc|870b8282-65ee-4e9b-a5de-c8a2567f6d0a|Real Estate Site Manager (m/w/d), Zentralschweiz, 80-100%|Wincasa AG|Kriens (Pilatusmarkt)
+jc|ab764c71-71b1-4874-bd14-f59905e97fd5|Talent Pipeline – Geschäftsleiter (alle)|VisilabGroup SA|Trimbach
+jc|c3841250-badf-4ab5-b737-b57bb4a1a2dc|Geschäftsführer (m/w)|TORMAX Schweiz AG|Bülach
+jc|17161181-d0d9-4b26-a4bd-557cf81d1519|CEO / GESCHÄFTSFÜHRER (M/W/D)|Medici & Sprecher AG|Zentralschweiz
+jc|4fbd41a6-8e03-4791-827f-f77c411a8124|Geschäftsführerin/Geschäftsführer|Arbeitsgemeinschaft Tabakprävention AT|Bern
+jc|97d5fbaa-e7c9-436f-83fc-144f238accd7|Geschäftsführerin / Geschäftsführer (50% - 60%)|Genossenschaft Stadion St. Jakob-Park|Basel
+jc|6499d862-9392-4946-a73c-1ca3b31a8b6d|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld (w/m)|Mooser & Partner AG Personalberatung|Zürich (Nord)
+jc|9d087aa1-905e-44d8-824b-d82972ba62dc|Inhaber und Geschäftsführer Tief- und Strassenbau|Batterman Consulting Basel AG|Basel
+jc|bad85b0d-f1ae-4464-86ad-2f13913e7069|Geschäftsführer*in (m/w/d), 70–100%|Holy Cargo AG|Zürich
+jc|3e89eb02-1775-4f7c-8403-907c832c0f33|General Manager|Hotelis SA (Bern)|Bern
+jc|343abe59-7e69-4376-9d61-4be5cc238a3a|CEO / Geschäftsführung|Zile Bonbons AG|Rupperswil
+jc|22beec9e-c90b-476a-af70-bfb2c4c1a2fa|General Manager TORMAX Distribution EMEA (m/w)|TORMAX|Bülach
+jc|ed6cfe51-4dd4-44eb-a5e3-be086da2d943|Geschäftsführer:in (80 – 100%) / Mitglied der Geschäftsleitung|Keller Unternehmensberatung AG|Aarau
+jc|ead55191-d699-48b4-ac56-7d1ec919ac69|Geschäftsleiter:in bei Kochoptik Glattzentrum|VisilabGroup SA|Wallisellen
+jc|5d780a4a-91cb-42ca-a836-83a596ecb613|Geschäftsleiter:in|Wilhelm AG|Zuchwil
+jc|a10f3387-33eb-4d49-a725-69d64eb0c827|Stellvertretender Geschäftsführer|Proretail AG|Schlieren
+jc|0896467a-f233-4b64-ae5a-a3dc08e9c873|Geschäftsführer Treuhand|Agro-Treuhand Waldhof|Langenthal
+jc|86c375af-cd38-4eb0-b5f4-100e29da5293|Stv. Geschäftsführer 100% (m/w) - FLOATING SPOON|Floating Spoon|Zürich
+jc|23cdc46d-3cc6-4179-bb1c-56f56e87d39a|Geschäftsführer/in Dienststelle Asyl- und Flüchtlingswesen (a)|Kanton Luzern|Emmenbrücke
+jc|929e340b-d162-46d1-844e-9da49d28e70e|BereichsleiterIn Wärmezentralen & Projektentwicklung|a energie AG|Schüpfen
+jc|5df0eae5-0904-41f0-aaad-3654c1ee8bf3|Leitung Hotellerie /Facility Management Mitglied der Geschäftsleitung 100 % (a)|Alters- und Pflegezentrum Bruggwiesen|Effretikon
+jc|3ed54b3b-edb8-4c10-aeeb-fb5aebec99d3|Bereichsleiter:in Personal (80 bis 100%)|Evangelisch-reformierte Kirchgemeinde Zürich|Zürich
+jc|75556cd5-f2be-4350-8768-1aeb7054069a|Bereichsleitung Pflege & Betreuung, Mitglied der Geschäftsleitung (80-100%)|Leben im Alter Oberkirch AG|Oberkirch
+jc|f45285ef-21eb-4e5e-a97b-dd4e4de0d22a|Gesamtbereichsleiter:in Wohnen mit Beschäftigung sowie Mitglied der Geschäftsleitung 80-100%|Blinden- und Behindertenzentrum Bern AG|Bern
+jc|d4ad61de-99c4-4d23-9211-da4e35623045|Global Head of Core Banking & Trading - Managing Director|EFG Bank AG|Zürich
+jc|33b4c93d-cedc-43bb-8d9b-692873df2f96|Leiter*in Finanzen & Controlling 100% Mitglied der Geschäftsleitung|BUSINESSCOM AG|Burgdorf
+jc|c4415bf0-41bb-47bc-96a9-fe74240772f3|Chief Financial Officer (CFO) / Member of the Executive Board, 80–100%|synfluence GmbH|Zürich
+jc|1227d8db-b6b6-47cf-8fbc-ac1b0f7675b0|Bereichsleitung Arbeit & Bildung - Mitglied Geschäftsleitung JVA Thorberg 80 bis 100%|Sicherheitsdirektion des Kantons Bern|Krauchthal
+jc|3c84f707-9b93-433f-91f0-74e10eb9b858|Geschäftsführerin / Geschäftsführer k kiosk 100%|Valora Schweiz AG|Muttenz
+jc|66124154-596d-414a-92c9-849e343f99c0|Business Co-Founder / CEO|Dynamic Peg AG|Zürich
+jc|309419e5-192a-4c05-855d-800baee14666|Geschäftsführer:in|Import Parfumerie|Langenthal
+jc|8bffa97f-893e-4c34-b548-0e0175874392|Geschäftsführer:in 100%|Two Spice AG|Winterthur Kesselhaus
+jc|9c90e3a9-cff8-4b21-ad4e-84868f053f41|Selbstständiger Geschäftsführer (m/w/d)|Isotec GmbH|Baden
+jc|d70e4da0-bc9d-46aa-96c6-9537268464ec|Aspirant:in Stv. Geschäftsführer:in Zürich Nord|COOP|Zürich Nord
+jc|00c59dec-f67d-4abb-b5c8-0c7e25d7e3f7|Technischer Projektleiter mit Perspektive Mitglied der GL (m/w/d)|CoSB AG|Bäretswil
+jc|b40c07de-fd4d-42a7-bfae-7e370eade748|Bereichsleiter:in Personal (80 bis 100%)|Evangelisch-reformierte Kirchgemeinde Zürich|Zürich
+jc|86073ff7-7c89-4aa6-a629-dc996bbdcb02|Geschäftsführer:in|Import Parfumerie|Bern Ryfflihof
+jc|dcd73509-cf72-44cc-a129-92065436c5fb|Geschäftsführer:in|Import Parfumerie|Bern Ryfflihof
+jc|bb0539f6-6a8f-4eae-990d-7768f213ae69|Koch:Köchin mit Zusatzfunktion Stv. Geschäftsführer:in|Coop Restaurant|Winterthur
+jc|3bb1b8ab-03ab-407f-af8f-d041e1b10d01|Koch:Köchin mit Zusatzfunktion Stv. Geschäftsführer:in|Coop Restaurant|8406 Winterthur
+jc|1f4ac5d4-42fe-4ff3-ad46-e804aa2b2a89|Geschäftsführer:in|Import Parfumerie|Langenthal
+jc|b14a69f5-261b-4d01-9fca-fc63d7caa54d|Aspirant:in Geschäftsführer:in|COOP|Stadt Zürich
+jc|05b7b1f4-d265-4e00-a017-81a457ead924|Geschäftsführer:in 100%|Two Spice AG|Winterthur Kesselhaus
+jc|72612eb8-568b-4f5b-a36a-01c184fba310|Geschäftsführer:in mit Kochfunktion|Coop Restaurant|Dietlikon Center Restaurant
+jc|11dec528-72bf-4373-9906-73b09130578a|2. Stv. Geschäftsführer:in (Rayonleiter:in Grundnahrungsmittel)|COOP|Obfelden - Ottenbacherstrasse 23
+jc|920e9b59-ec18-4455-8216-bf6fb75e89c9|Köchin / Koch (w/m/d) mit Stv. Geschäftsführer:in Funktion, Einsatzort: Region Zürich|Coop Restaurant|Zürich Letzipark Restaurant - Baslerstrasse 50
+jc|f3139c1e-4cbe-470b-9371-65d9ce65a785|Köchin / Koch (w/m/d) mit Stv. Geschäftsführer:in Funktion, Einsatzort: Region Zürich|Coop Restaurant|Zürich Letzipark Restaurant - Baslerstrasse 50
+jc|e3a20a43-02ca-48e0-89ee-3b2f6c901334|Bereichsleiter/in Patientenadministration 100 %|SRO AG|Langenthal
+jc|ec082ae5-5bd3-4d0a-9b6c-dca73995a643|Bereichsleiter*in Ethik & Recht, als Mutterschaftsvertretung|Schweizerischer Turnverband STV|Aarau
+jc|52a84acc-3b2d-4d3b-9287-79bcf88b64e3|Leiter:in Unternehmensführung (Mitglied der Geschäftsleitung)|Wilhelm AG|Zürich
+jc|f26288a2-0e90-4814-aee4-4b77e6287689|Bereichsleitung Verpflegung 80-100% (Mitglied der Geschäftsleitung)|Alterszentrum am Buechberg AG|Fislisbach
+jc|6e0eacf1-75f9-4819-a94e-6e17cbb9e945|BEREICHSLEITER ELEKTROINSTALLATIONEN|Thomson Consulting AG|Raum Zürich
+jc|e373683f-a998-4b2e-8ea6-a70bfaf21a85|Bereichsleiterin / Bereichsleiter Finanzen (80-100 %)|Einwohnergemeinde Cham|Cham
+jc|929021a4-3b52-4c39-af4d-d5528dc9214f|Bereichsleiter/in Finanzen (Finanzverwalter/in)|Einwohnergemeinde Attiswil|Attiswil
+jc|21e261ce-4d22-4f46-89ed-fbd0325d3342|Bereichsleiter/in Kindes- und Erwachsenenschutz 60%-80%|Stadt Grenchen|Grenchen
+jc|f76fa3c5-8c9c-4ded-9937-74bd60453891|Chefärztin / Chefarzt & Mitglied der Geschäftsleitung Klinik Südhang|Innopool AG|Kirchlindach
+jc|9081db76-ffac-4442-82d3-7c2b8ae3b93c|Leitung Finanzen & Services, Mitglied der Geschäftsleitung (80-100%)|Stiftung Alterszentrum Schiffländi, Gränichen|Gränichen
+jc|29f3a6a1-ddff-4a40-8aff-fae9b4f4fb66|Abteilungsleiter/in Luft, Lärm und Strahlen - Mitglied der Geschäftsleitung (a)|Kanton Luzern|Emmenbrücke
+jc|e7496c61-acb2-4de2-9236-6a53ec43b002|Verkaufsleiter Schweiz (w/m/d) Mitglied der Geschäftsleitung|Meacon GmbH|Region Aargau
+jc|7d267ae9-1a74-4ef1-af9c-9fc06805c372|Bereichsleitung Gastronomie / Hotellerie & Infrastruktur 80-100% / Mitglied der Geschäftsleitung|Zentrum Passwang|Breitenbach
+jc|5700a801-b49a-44b1-a41b-a49761b6f7c3|HLK Expert:in, Stv. Bereichsleiter:in HLKS 80-100%|AW_DeutschSchweiz|Basel
+jc|7ab4ade5-a4f1-4fd6-9e94-45168e32e40b|Bereichsleitung Wohnen & Mitglied der Geschäftsleitung|iwaz - Das Sozialunternehmen.|Wetzikon
+jc|7dd5e8ff-57b0-4c3a-968a-2778b38c93c8|Bereichsleiter:in Hauswartung 80–100%|Kohlberg & Partner GmbH|Dietikon
+jc|166e8ec7-c448-4592-a597-f07b8e911f1e|Leiter/in Strategie und Geschäftsentwicklung|Knecht Gruppe|Deutschschweiz
+jc|41f378f2-958a-4bd5-98d4-958d9e119261|Leiter/in Strategie und Geschäftsentwicklung - Hauptsitz Windisch|Knecht Management|Windisch
+jc|bd73b135-6389-4e5d-a590-b870c8b91f8d|Leiter/in Strategie und Geschäftsentwicklung - Zentralschweiz|Knecht Management|Luzern
+jc|b8884bc8-2788-4d9b-b1d4-9e3a1e8282be|Leiter/in Strategie und Geschäftsentwicklung - Grossraum Zürich oder Ostschweiz|Knecht Management|Dielsdorf
+jc|68a37bc4-dcd2-4388-9d03-bdd75b3776ac|Head of Product Management Digital Workplace|skybris gmbh|Zürich
+jc|7b5e84d1-cc9c-4e43-b88d-0422da2c2056|Leitung Produktmanagement|Elan Personal AG|Rheinfelden
+jc|3df879e2-d026-4b1d-90bd-b9f7e7437db0|Befristet Leiter*in Kundendienst 80-100 %, Region Olten / Temporär|absolutLIV AG|Region Olten
+jc|b86766d4-d2ec-487c-9349-0255a975a133|Leiter Kundendienst (a)|Stöcklin Logistik AG|Laufen
+jc|473eb97b-1fa4-4c49-b864-4cd000a80f2f|Leiter Kundendienst 100% (m/w/d)|Persigo AG|Luzern
+jc|9591be3f-16a5-4df1-9c5a-1d4e0c6d6822|Logistikleiter:in|swisselect ag|Solothurn
+# END 138
