@@ -1107,20 +1107,403 @@
 32486955|BereichsleitungSpitex|Deutschschweiz|Bossart Personal
 32486952|AbteilungsleitungAKut, Rehabilitation, Psychiyatrie|Deutschschweiz|Bossart Personal
 3248696a|Spitaldirektor/in/ CEO / Manager/in Gesundheitswesen|Deutschschweiz|Bossart Personal
-#gl3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#gl3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#prod2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#prod2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=95|jobs=5766
+#gl3|D|page=1|headline=549 Jobs gefunden|count=107|next=2
+32574c4a30|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|Zürich (Nord), Schweiz|Mooser & Partner AG Personalberatung
+32576e5a6f|Direktor:in|6006 Luzern|Jörg Lienert AG
+32576f4171|Werkstudent*in in der Assistenz der Geschäftsführung 50 %|5400Baden, AG|Zurzach Care AG
+32576d4c39|Area Manager (m/w/d) 80-100%|8570 Weinfelden|Lidl Schweiz AG
+3257416345|Elektroprojektleiter mit Entwicklung zum Geschäftsführer (m/w/d)|Basel (4001 Basel)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32574c3545|Senior Manager/ Director - Microsoft Alliance - AI Business Solutions Sales|Zürich|PwC
+32574c4a30|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|Zürich (Nord), Schweiz|Mooser & Partner AG Personalberatung
+3256586455|Projektleiter Elektroinstallationen als Geschäftsführer|Basel (4052 Basel)|das team ag
+32576e5a6f|Direktor:in|6006 Luzern|Jörg Lienert AG
+32576f4171|Werkstudent*in in der Assistenz der Geschäftsführung 50 %|5400Baden, AG|Zurzach Care AG
+325770336c|Jobs & volunteering|Basel|Verein Treffpunkt Glaibasel
+32576d4c39|Area Manager (m/w/d) 80-100%|8570 Weinfelden|Lidl Schweiz AG
+3257416345|Elektroprojektleiter mit Entwicklung zum Geschäftsführer (m/w/d)|Basel (4001 Basel)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32576f5431|Director Revenue & Distribution 100%|Zürich|Genossenschaft ZFV-Unternehmungen
+32576f4e50|Geschäftsleitung Verkauf|8037 Zürich|Bindella Terra Vite Vita SA
+32576e4e76|Senior Director Strategic Marketing Wound Closure & Healing G5 & KSA|Zug|Johnson & Johnson AG
+32576f716b|Sous-directeur/trice Dangers naturels et forêts 100%|CH-3063 Ittigen|Bundesamt für Umwelt (BAFU)
+32576f374c|Service Manager/-in Business Applications 80 %|Bern|Kanton Bern
+32576e6453|Gebietsleitung Region St. Gallen, Rheintal und angrenzendes Bündnerland|Muolen|TS Tor und Service AG
+32576e3353|Geschäftsführer:in / Gastgeber:in 100% für den Camping Jungfrau im Berner Oberland. Paare und Duos willkommen|Lauterbrunnen|Camping Jungfrau AG
+32576f746d|Directeur ou directrice de la Fondation ch pour la collaboration confédérale et secrétaire général∙e de la Conférence des gouvernements cantonaux (80|3011 Bern|Kanton Uri
+32576f746a|Geschäftsführer:in der ch Stiftung für eidgenössische Zusammenarbeit und Generalsekretär:in der Konferenz der Kantonsregierungen|3011 Bern|Kanton Uri
+32576f7675|Geschäftsführer/in oder Mitarbeiter/in Textilreinigung 40-100%|5033 Buchs AG|Textilpflegecenter Wynenfeld GmbH
+32576f3548|Directeur ou directrice de la Fondation ch pour la collaboration confédérale et secrétaire général∙e de la Conférence des gouvernements cantonaux (80-100 %)|CH-3011 Bern|Kanton Uri
+32576f6c6a|Directeur ou directrice de la Fondation ch pour la collaboration confédérale et secrétaire général∙e de la Conférence des gouvernements cantonaux|3011 Bern|Kanton Uri
+32576e7a39|EU Regulatory Lead Director|Switzerland - Remote|argenx Switzerland SA
+32576c4768|Vereinssekretär:in - Verantwortliche:r für Administration & Entwicklung (m/w/d)|CH-2502 Biel/Bienne|sanu durabilitas - Schweizerische Stiftung für Nachhaltige Entwicklung
+32576d3857|General Manager TORMAX Distribution EMEA (m/w)|CH-8180 Bülach|TORMAX Schweiz AG
+32576c3544|Assistenz der Geschäftsführung (60-80 %)|Basel|Brenta GmbH
+32576c3862|Geschäftsleitung 50%|CH-5000 Aarau|Verein Theatertreffen der Jugend
+32576c7532|Strategy Associate to the CEO/CFO|Zurich|Kardex Systems AG
+32576c7842|Geschäftsführer|8180 Bülach|TORMAX Schweiz AG
+32576b6d6b|Responsable du domaine d'activité Développement des bases et centre de formation|3007 Berne|Eidgenössisches Personalamt (EPA)
+32576d315a|Geschäftsführer/in Spenglerei und Flachdach|6405 Immensee|Rolf Bühlmann Spenglerei und Flachbedachungen GmbH
+32576c7a78|Geschäftsführer:in / Gastgeber:in 100% für den Camping Jungfrau im Berner Oberland. Paare und Duos willkommen|3822 Lauterbrunnen|Camping Lodge Schweiz AG
+32576d6162|Global Medical Communications Lead, Gastroenterology|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
+32576c504f|Verkaufsberater:in inkl. Stellvertretung der Geschäftsführung 60-80%|Rapperswil|Coop Genossenschaft
+32576d464f|Geschäftsführer:in 80-100%|Bern Ryfflihof|Coop Genossenschaft
+32574c3545|Senior Manager/ Director - Microsoft Alliance - AI Business Solutions Sales|Zürich|PwC
+32576a7331|Assistant Manager / Manager - Digital HR - Technology & AI in HR 80 - 100 %|Geneva,Zurich|KPMG AG
+32576a6442|Geschäftsleiter:in bei Kochoptik Glattzentrum|8304 Wallisellen|Mc Optik (Schweiz) AG
+32576a6945|Direktionsassistenz / Assistenz Co-CEO Operations|5036 Oberentfelden|Dreier AG
+32576b4876|Geschäftsführer:in 80-100%|Langenthal|Coop Genossenschaft
+3257694636|Direktor:in (100 %)|CH-8006 Zürich|Schweizerisches Institut für Kinder- und Jugendmedien SIKJM
+32576b4639|Territory Manager (m/w/d) Endo Therapy, Ostschweiz/Tessin|CH-8304 Wallisellen|Olympus Schweiz AG
+3257695464|Direktionsassistenz / Assistenz Co-CEO Operations (m/w/d) 80 - 100%|5036 Oberentfelden|Dreier AG
+32576b5936|Geschäftsführer|8001 Zürich|Dine & Drink GmbH
+3257686666|Director Parts Manufacturing & Assembly (m/w/d)|Dierikon|Komax AG
+32576b6148|Geschäftsführerin/Geschäftsführer|3008 Bern|Arbeitsgemeinschaft Tabakprävention AT
+32576b506c|Directrice / Directeur|3008 Bern|Arbeitsgemeinschaft Tabakprävention AT
+32576a5a77|Geschäftsführer*in , 70-100%|8045 Zürich|Holy Cargo AG
+325769416c|Resort Director Haslital (w/m) 80% - 100%|Meiringen|Jungfrau Region Tourismus AG
+32576b4874|Verkaufsberater:in inkl. Stellvertretung der Geschäftsführung 80-100%|Bern Marktgasse|Coop Genossenschaft
+32576b6749|Verkaufsberater:in inkl. Stellvertretung der Geschäftsführung 80-100%|Zürich Letzipark|Coop Genossenschaft
+3257696733|Director International, Commercial Launch Strategy, Immunology|Basel (City)|Novartis AG
+3257695430|Director CEO Office|Zürich|Kanadevia Inova AG
+32576b6463|Senior Director Flight Services and Client Relations|Kloten, Zurich, 8302|Jet Aviation AG
+3257686831|Service Market Director (m/w/d) 100 % - Region Alps (Schweiz und Österreich)|Dietikon|Renault Trucks (Schweiz) AG
+3257694a4e|Rayonleiter:in Garden inkl. Stellvertretung der Geschäftsführung 80-100%|Mels|JUMBO, Division der Coop Genossenschaft
+3257673456|Gebietsleiter-/in im Aussendienst 100% - Region Ostschweiz Auch motivierte Quereinsteiger mit Verkaufsflair sind bei uns willkommen!|CH-9327 Tübach|Leomat AG
+3257674146|Geschäftsführer:in -80%|Arbon|Coop Genossenschaft
+3257683874|Secretary General, IADI Secretary General, IADI|CH-4051 Basel|Bank für Internationalen Zahlungsausgleich
+3257683155|Responsable de région au service commercial 80 - 100 % (m/f/d)|CH-4900 Langenthal|KADI AG
+3257685643|Sr Dir, Quality Network Strategy|Zug|Johnson & Johnson AG
+3257685554|Gebietsleiter / Gebietsleiterin Verkauf Raufutter Mitte (m/w/d) 80-100 % 80-100%|3012 Bern|fenaco Genossenschaft
+325767784c|Business Co-Founder / CEO|CH-8005 Zürich|Dynamic Peg AG
+3257677147|Service Market Director 100%|8953 Dietikon|Renault Trucks (Schweiz) AG
+3257677344|Stv. Geschäftsführung|8001 Zürich|Bindella Terra Vite Vita SA
+325768646c|Geschäftsführer:in EuroBasilea AG|Basel-Stadt|Schweizerische Bundesbahnen SBB
+325768646b|Directeur·rice général·e d'EuroBasilea SA|Basel-Stadt|Schweizerische Bundesbahnen SBB
+3257663971|Geschäftsführer (m/w) im Niederdorf, Zürich|Zürich|Tres Amigos Mexican Bar und Restaurant (Dine & Drink GmbH)
+3257654e48|Stv. Geschäftsführung|8001 Zürich|Bindella Terra Vite Vita SA
+3257654578|Territory Manager, Startups, Google Cloud|CH-8004 Zürich|Google Switzerland GmbH
+3257646f66|Gesamtleiter operative Leitung|4563 Gerlafingen|Powerhouse AG
+3257646168|Geschäftsführende:r Apotheker:in 80-100% - Zürich Seebach|Zürich|Medbase Apotheken AG
+3257636269|Geschäftsführer/in Dienststelle Asyl- und Flüchtlingswesen (a) 100%|Emmenbrücke|Kanton Luzern
+3257644673|Geschäftsleiter*in Hospiz 50-80%|CH-4552 Derendingen|Sterbehospiz Solothurn
+3257643857|CEO|8002 Zürich|Aquarelle FO AG
+3257643175|Gebietsverantwortliche/r Aussendienst Region Jura - Neuenburg 100%|8717 Benken SG|Romer's Hausbäckerei AG
+3257633431|Evidence Generation TA Lead, GI2|Switzerland|Takeda Pharmaceuticals International AG
+3257646c48|Senior Director, Product and Operations Finance|Zürich, ZH|On AG
+325763714b|Geschäftsführer|Basel|H.M Abdichtung GmbH
+3257636731|Country Manager für die Marke Haglöfs m/w/d (80-100%)|Zürich|ACE alpine & climbing equipment AG
+3257645975|Pharmacien / Pharmacienne gérant(e) (f/h/d) 80%-100%|2710 Tavannes|Droguerie Pharmacie von Arx Sàrl
+3257614632|Brunnenmeister/-in (Geschäftsführer/-in WV Brandis AG)|CH-3418 Rüegsbach|Wasserversorgung Brandis AG
+3257614675|Gebietsverantwortliche/r Aussendienst Nordwestschweiz (60-80%)|CH-8038 Zürich|kingnature AG
+32575a6e39|Associate Execution Excellence Director 100%|CH-8058 Zürich|Novo Nordisk Health Care AG
+325761677a|Mitarbeiter-/in Executive Office 50-60%|5034 Suhr|volenergy AG
+3257615172|Mitarbeiter-/in Executive Office 50-60% (m/w/d)|CH-5034 Suhr|volenergy AG
+3257615642|Director, Data Mgmt & Cent Mon. Methods|Allschwil|Johnson & Johnson AG
+3257617262|Director Customer Technology Consulting|Zurich|PwC
+32575a6578|Geschäftsführerin / Geschäftsführer|4000 Basel|Genossenschaft Stadion St. Jakob-Park
+3257614470|Geschäftsleitung im Theater Pavillon Luzern|CH-6005 Luzern|Theater Pavillon Luzern
+3257613936|Aspirant:in Geschäftsführer:in 80-100%|Stadt Zürich|Coop Genossenschaft
+3257613933|Verkaufsberater:in inkl. Stellvertretung der Geschäftsführung -80%|St. Gallen Neumarkt|Coop Genossenschaft
+32575a6e33|Assoc Sales Excellence Director 100%|CH-8058 Zürich|Novo Nordisk Health Care AG
+3257616a5a|Leiter: 80%|Stansstad.|zb Zentralbahn AG
+3257627064|Geschäftsführer:in 100%|Winterthur|Two Spice AG
+3257586f7a|GeschäftsführerIn 100%|CH-3011 Bern|Möbel-Pfister AG
+3257586731|Assistant Manager / Manager - Internal Audit 100 %|Zurich|KPMG AG
+325759436e|Geschäftsführer/-in Maurerbetrieb 80-100%|Winterthur|Rolf Schlagenhauf AG
+32575a3352|Gesamtleitung|Kreuzlingen|KiTa HuKuGei
+3257593869|Director, International Medical Affairs, Rheumatology|Basel (City)|Novartis AG
+32575a4565|Director - Office of the Co-CEOs 100%|CH-8005 Zürich|On AG
+32575a4458|Senior Counsel, Patent Litigation, Global Legal Pharma|Basel, Basel-City|F. Hoffmann-La Roche AG
+#gl3|D|page=2|headline=549 Jobs gefunden|count=104|next=3
+32574c4a30|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|Zürich (Nord), Schweiz|Mooser & Partner AG Personalberatung
+3256586455|Projektleiter Elektroinstallationen als Geschäftsführer|Basel (4052 Basel)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32574c3545|Senior Manager/ Director - Microsoft Alliance - AI Business Solutions Sales|Zürich|PwC
+3257596d65|Geschäftsleiter:in (70-80%)|Bern|Pro Velo Bern
+3257564577|Senior Director Corporate Quality & Safety Management (a)|Stans|Pilatus Flugzeugwerke AG
+3257564546|Bauleiter/in|Zürich|Penzel Valier AG
+3257554848|Geschäftsführer/in (70-100 %)|Oberentfelden|Holzbau Schweiz Sektion Bern
+3257567178|Talent Pipeline - Geschäftsleiter|4632 Trimbach|Mc Optik (Schweiz) AG
+3257583653|Gebietsleiter Fahrzeugservice|Luzern|Safeguard Global BPO AG
+3257583169|Senior Manager / Director - Finance Transformation (Banking) - Technology & Transformation|Geneva, Zurich|Deloitte AG
+3257583179|Gebietsverantwortlicher Nord 100% (m/w/d)|CH-9445 Rebstein|Sonnenbräu AG
+3257576b67|Account Manager Handel Süd (m/w/d)|CH-8262 Ramsen|Axing AG
+3257564f7a|Executive Office Assistant (m/f/d)|Rotkreuz|Swiss Automotive Group AG
+3257575a31|Geschäftsleiter/in Thurplus 100%|CH-8500 Frauenfeld|Stadt Frauenfeld
+3257576334|Direktor:in Departement Life Sciences und Facility Management und Mitglied der Hochschulleitung 100%|CH-8820 Wädenswil|ZHAW Zürcher Hochschule für Angewandte Wissenschaften
+3257536633|Regionalleiter Immobilienbewirtschaftung Wohnen D-CH (m/w/d), Opfikon, Zürich, 100%|CH-8400 Winterthur|Wincasa AG
+3257534e33|Regionalleitung Deutschschweiz 90 - 100%|CH-3011 Bern|ROCK YOUR LIFE! Schweiz GmbH
+3257544379|Gebietsverantwortliche:r Kundendienst (m/w/d)|CH-4153 Reinach BL|Hatebur Umformmaschinen AG
+3257546531|Global Head of Core Banking & Trading - Managing Director|8001 Zürich|EFG Bank AG
+325754674e|Geschäftsführer Treuhand|4900 Langenthal|Agro-Treuhand Waldhof
+3257546841|Regionalleiter immobilienbewirtschaftung Wohnen D-CH , Opfikon, Zürich, 100%|Opfikon|Wincasa AG
+3257523773|Software-Support Zollverfahren Passar / Geschäftsleitung, 80-100%|4415 Lausen|TransSoft GmbH
+3257525439|Regional Director, Engineering - Clinical Trials|Remote Allschwil|Thermo Fisher Scientific (Schweiz) AG
+3257514933|Responsable régional de la formation à 80-100 %|3013 Berne|TERTIANUM AG
+3257504e6c|Stv. Director of Golf 100%|CH-8310 Kemptthal|Golf Kyburg AG
+325751336f|Gesamtleiter/in|Zürich|Penzel Valier AG
+325751774d|Assistenz der Geschäftsführung|4600 Olten|Verein der Paritätischen Berufskommission für die Bodenbelagsbranche (PBK)
+3257507234|Stv. Director of Golf 100%|CH-8310 Kemptthal|Golf Academy GmbH
+3257506466|Chief Technical Officer (CTO) / Director Aftersales 100% (m/w/d)|Dietlikon|Kenny's Auto-Center AG
+3257504c67|Direktor*in für das Yehudi Menuhin Forum Bern|Bern|Stiftung Yehudi Menuhin Forum Bern
+3257504c54|Director Group Digital Transformation & eBusiness (m/w/d) 100%|Arlesheim|Weleda AG
+3257507066|Geschäftsleiter(in) Treuhand 80 - 100%|CH-4900 Langenthal|Agro-Treuhand Waldhof
+325751664c|Co-Geschäftsleitung (80-100%) mit Beteiligungsperspektive|CH-3097 Liebefeld|Restaurant - Bar Schichtwechsel
+3257505a63|Director of Product Design & Strategy|CH-6300 Zug|Redslim AG
+32574d4175|Geschäftsleiter:in 100%|CH-3011 Bern|Volkshochschule Bern
+32574f4d4e|Assistent/in Regionalleiter / Administration (100%)|CH-8953 Dietikon|sfb Bildungszentrum
+32574f5072|Area Sales Manager / Aussendienst B2B - Schweizer Fachhandel & Neukundenakquise 60-100%|CH-4001 Basel|Global Distribution GmbH
+32574f424d|Mitgründer/in oder Geschäftsführer/in (m/w/d) Podologie-Praxis dipl. Podologin / Podologe|CH-8810 Horgen|Ronzani Consulting
+32574f396e|Assistent:in Geschäftsführung / Mandatsleiter:in (50-60%)|Bern|Kuster Gärten AG
+32574c7234|Verkaufsleiter/in Zürich / Geschäftsführer/in / Showroom Manager/in / Verkauf - Natürliches & gesundes Schlafen 80-100%|CH-8057 Zürich|Adora Design GmbH
+32574e4c41|Nachwuchs für die zukünftige Geschäftsführung|Lütisburg - Ganterschwil|Landi Ganterschwil-Lütisburg Genossenschaft
+32574e3853|Geschäftsleiter/in (80 - 100 % Pensum)|CH-4528 Zuchwil|IV-Stelle Solothurn
+32574d4253|Paralegal and Business Manager(62798) 100%|CH-8002 Zürich|HSBC Private Bank (Suisse) SA
+32574f4f49|Geschäftsführer Pflegezentrum Eschenbach / 100% (a)|CH-8733 Eschenbach SG|Gemeinde Eschenbach (SG)
+32574d3739|Geschäftsführer 100%|CH-6340 Baar|Badart AG
+32574c4734|New Business Principal/Director Banking|Schlieren, Bern|Zühlke Engineering AG
+32574a4e49|Direktor*in Finanzverwaltung, 80 - 100 %|CH-8004 Zürich|Stadt Zürich
+32574c536e|Senior Director, Power Capital Allocation|CH-5400 Baden|GE Vernova (Switzerland) GmbH
+32574c5366|Senior Director, Power Strategic Planning|CH-5400 Baden|GE Vernova (Switzerland) GmbH
+32574b6458|Regionalleiter Zentralschweiz-Süd 100% (m,w,d)|Muri b. Bern|DESA AUTOGLASS AG
+32574b6774|Assistent/in Regionalleiter / Administration (100%)|Dietikon Dietikon Winterthur|sfb Bildungszentrum
+32574b5376|Assistent:in Geschäftsführung / Mandatsleiter:in|Mühleberg|Kuster Gärten AG
+32574c6156|Verkaufsleiter/in Zürich / Geschäftsführer/in / Showroom Manager/in / Verkauf - Natürliches & gesundes Schlafen|8057 Zürich|Adora Design GmbH
+32574a414e|Verkaufsberater:in inkl. Stellvertretung der Geschäftsführung -70%|Egerkingen Gäupark|Coop Genossenschaft
+32574a7938|Stellvertretende Geschäftsführung 100%|CH-6208 Oberkirch LU|HIRSCHEN OBERKIRCH AG
+3257495a7a|Leiter:in Finanzen und Co-Geschäftsleitung 80%|CH-8008 Zürich|Pro Audito Schweiz
+325749664f|Director Travel Retail & Global Key Accounts EMEA 100%|CH-4001 Basel|Oettinger Davidoff AG
+32574a396e|Assistant Manager / Manager - Transaction Services 100 %|Zurich|KPMG AG
+3257496b39|Assistent:in Geschäftsführung / Mandatsleiter:in 50-60%|CH-3203 Mühleberg|Kuster Gärten AG
+3257477247|Geschäftsführer/in Pflegezentrum Eschenbach 100%|8733 Eschenbach SG|Gemeinde Eschenbach (SG)
+3257467659|Geschäftsführer:in Alters- und Pflegeheim (100 %)|9400 Rorschach (SG)|BA Consulting Birgit Akermann
+3257476f4a|2. Stellvertretung der Geschäftsführung 80-100%|Uettligen|Coop Genossenschaft
+325747646d|Stellvertretender Direktor (m/w) Per sofort oder nach Vereinbarung|Olten|Astoria Gastronomie AG
+3257497951|CEO 100%|CH-6300 Zug|Purpur Ventures AG
+32574a3145|R0194652 Director, Strategic Partnerships 100%|CH-8152 Glattpark (Opfikon)|Takeda Pharmaceuticals International AG
+3257477154|Werkstudent Strategic Projects / C-Level Support (m/w/d) 40-80%|9015 St. Gallen|Konvekta AG
+3257495773|Geschäftsführer 100%|CH-6340 Baar|Badart AG
+3257476463|Director of Rooms «The Alpinist» - Pre Opening (w/m/d)|Andermatt|Andermatt Swiss Alps AG
+3257484455|Director / Senior Manager UK for gateB|CH-6312 Steinhausen|gateB AG
+3257447851|Sales Director / Mitglied der Geschäftsleitung|8957 Spreitenbach|Synortec GmbH
+3257465233|Stellen|CH-3011 Bern|Volkshochschule Bern
+3257465135|BEREICHSLEITER:IN BILDUNG (50%) UND CO-GESCHÄFTLEITER:IN (15%)|CH-2503 Biel/Bienne|Multimondo
+3257464237|Regionalleiter Zentralschweiz-Süd 100%|3074 Muri b. Bern|DESA AUTOGLASS AG
+3257466e4e|Geschäftsleiter:in|3011 Bern|Volkshochschule Bern
+325746424e|Senior Manager / Director - Technology Consulting - Supply Chain Planning|8005 Zürich|Ernst & Young AG
+3257465753|Executive Director, Regional Medical Strategy Leader (Intercontinential Region - AP/EEMEA)|Zurich|MSD Merck Sharp & Dohme AG
+3257464437|Geschäftsführer|6340 Baar|Gebr. Baur AG
+3257435932|Polier / Vorarbeiter|Malters|Hans Renggli Bau AG Malters
+3257443947|Geschäftsleiter:in Thurplus 100%|CH-8500 Frauenfeld|Thurplus
+3257435879|Co-Geschäftsleiter:in mit Beteiligungsperspektive|CH-3097 Liebefeld|Restaurant - Bar Schichtwechsel
+3257424235|Geschäftsführung 80-100%|CH-8048 Zürich|Baugenossenschaft Halde Zürich
+3257394c72|Geschäftsleiter:in Thurplus|8500 Frauenfeld|Thurplus
+3257396e6f|Geschäftsführer:in -80%|Wil Coop City|Coop Genossenschaft
+3257394245|Stv. Geschäftsführung 100%|CH-8004 Zürich|Bindella Terra Vite Vita SA
+3257426b4f|Direktor:in Departement Life Sciences und Facility Management und Mitglied der Hochschulleitung 100%|CH-8820 Wädenswil|ZHAW Zürcher Hochschule für Angewandte Wissenschaften
+3257387632|Stv. Geschäftsführung|8004 Zürich|Bindella Terra Vite Vita SA
+3257383174|Gebietsverantwortliche*r|8006 Zürich|Stadt Zürich
+3257367233|Geschäftsleiter:in Thurplus100 %, Eintritt nach Vereinbarung|CH-8500 Frauenfeld|Thurplus
+325737646f|Gebietsverantwortliche*r, 80-100 %|CH-8048 Zürich|Stadt Zürich
+3257385473|Persönliche Assistenz des CEO - Deine Rolle als rechte Hand / 60-80 %|CH-4552 Derendingen|emotion.company gmbh
+3257383633|Executive Director, Quality Site Head Stein|Stein|Lonza AG
+3257386f44|Geschäftsleiter/-in 80 %|CH-4702 Oensingen|Zweckverband Sozialregion Thal-Gäu
+3257386144|Geschäftsführer:in SwissCollNet 70%-80%|CH-3008 Bern|Akademie der Naturwissenschaften Schweiz SCNAT
+3257357173|Stv. Geschäftsführung|8004 Zürich|Bindella Terra Vite Vita SA
+3257356b50|directrice / directeur à 70 % - 80 %|3008 Bern|Akademie der Naturwissenschaften Schweiz SCNAT
+3257363931|Director/Senior Director, Contracts and Transactions 100%|CH-4051 Basel|Genevant Sciences GmbH
+3257376931|Geschäftsführer/-in 100 % (m/w/d)|Brunegg/AG|Sulser Logistik AG
+3257376450|Senior Manager / Director - Procurement Transformation 80 - 100 %|Zurich|KPMG AG
+3257385768|Gebietsverantwortliche*r 80-100%|CH-8006 Zürich|Stadt Zürich
+3257335152|Geschäftsführer/in Facility Services (80-100 %)|CH-2500 Biel/Bienne|MSA GROUP Muslija
+3257337875|Geschäftsführende:r Apotheker:In (60 - 80%)|Suhr|Lindenapotheke AG
+3257347057|Director Transaction Services 100%|CH-8050 Zürich|PwC
+3257345a68|per 1. April 2027 oder nach Vereinbarung eine*n Organisationsleiter*in, Mitglied der kollektiven Geschäftsleitung (60%)|CH-3097 Liebefeld|Schweizerische Arbeitsgemeinschaft der Jugendverbände (SAJV)
+#gl3|D|page=3|headline=549 Jobs gefunden|count=104|next=4
+32574c4a30|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|Zürich (Nord), Schweiz|Mooser & Partner AG Personalberatung
+32576f4171|Werkstudent*in in der Assistenz der Geschäftsführung 50 %|5400Baden, AG|Zurzach Care AG
+32576d4c39|Area Manager (m/w/d) 80-100%|8570 Weinfelden|Lidl Schweiz AG
+3257416345|Elektroprojektleiter mit Entwicklung zum Geschäftsführer (m/w/d)|Basel (4001 Basel)|das team ag
+3257354749|Gesamt- & Projektleiter: in Architektur 80-100 %|Zürich Hybrid|Itten+Brechbühl AG
+3257353746|Geschäftsführer:in 80-100%|Bern Westside|Coop Genossenschaft
+325734774e|Geschäftsführer Schindler Repro (m/w/d) 80-100%|Ebikon|Schindler Aufzüge AG
+3257344746|Director/Senior Director, Contracts and Transactions|Basel|Genevant Sciences GmbH
+3257356a75|Geschäftsführer:in SwissCollNet 70%-80%|3008 Bern|Akademie der Naturwissenschaften Schweiz SCNAT
+3257347137|Geschäftsleiter/-in 80 %|CH-4702 Oensingen|Zweckverband Sozialregion Thal-Gäu
+3257354241|Geschäftsführer*in (80-100%)|CH-8620 Wetzikon ZH|Genossenschaft Alterssiedlung Wetzikon
+3257354653|Betriebsleitung (m/w/d) für das Hotel Restaurant Baseltor100%|4500 Solothurn|Genossenschaft Baseltor
+3257353748|Verkaufsberater:in inkl. Stellvertretung der Geschäftsführung 70-90%|Bern Westside|Coop Genossenschaft
+3257326751|Director Transaction Services|Zurich|PwC
+325732686f|Senior Director, Corporate Affairs, Communication and Policy Advocacy, CNE, Europe|Basel|Revolution Medicines Switzerland GmbH
+3257326f69|Director, Global Alliances - Biosimilars & Biologics|4123 Allschwil|Abbott AG
+325730474e|Gesamtleiter:in Projekte Architektur (GLP) (80-100 %)|CH-4053 Basel|Rapp Gruppe AG
+3257303770|Director, Engineering Excellence 100%|CH-8212 Neuhausen am Rheinfall|Tyco Fire & Security GmbH
+3257316641|General Manager Academic Accounts Enterprise Solutions International (f/m/d)|Remote|GE Healthcare AG
+3257307537|Director/Senior Director, Contracts and Transactions|4051 Basel|Genevant Sciences GmbH
+3257305057|Director/Senior Director, Contracts and Transactions 80-100%|CH-4051 Basel|Genevant Sciences GmbH
+3257317755|Data & Integration CoE Lead (m/w/d)|Frankfurt Geneva St Gallen Zürich München Hamburg Lausanne Basel|Dentsu International Switzerland AG
+32567a3567|Geschäftsführer:in (80 - 100%)|8253 Diessenhofen|Verein Soziale Dienste Untersee & Rhein
+325678774e|Geschäftsführer*in 50-70%|CH-4031 Basel Universitätsspital|Hippotherapie-Zentrum Basel
+32567a5243|Stellvertreter*in Geschäftsleitung 80 - 100%|5503 Schafisheim|VOI AG
+3256796158|Geschäftsführer/in / Filialleiter/in (80-100%)|CH-9000 St. Gallen|Watch Shop Calan
+3256785552|Geschäftsführerin / Geschäftsführer Öffentlichkeitsgesetz.ch|Remote|Verein Öffentlichkeitsgesetz.ch
+3256783039|Geschäftsführer:in Meiringen -100%|Meiringen|Coop Genossenschaft
+3256776c76|Independent Asset Management (EAM / FO)|Zürich|Toledo Capital AG
+3256774846|Geschäftsführer/Geschäftsführerin|2504 Biel/Bienne|Zentrum für Langzeitpflege Schlössli Biel-Bienne AG
+3256736f63|Chef/fe des domaines Mécanique des pièces d'artillerie et Électricité des appareils de la direction 80-100%|CH-8340 Hinwil|Logistikbasis der Armee (LBA)
+3256736831|Technischer Direktor - Mitglied der Geschäftsleitung 100%|CH-8240 Thayngen|Teca-Print AG
+325675764a|Director, Product Management, Shopping Graph Core|CH-8004 Zürich|Google Switzerland GmbH
+3256755168|Commercial Co-Founder / CEO|St. Gallen|RSC - Reinhard Steiner Creation
+3256727978|Geschäftsführer:in (80 %)|Zürich|Winterhilfe Schweiz
+3256744170|Praktikantin / Praktikant Geschäftsleitung|CH-8400 Winterthur|ORSINI Treuhand AG
+3256713879|Assistent/in der Geschäftsleiterin 40%|Langnau im Emmental|dahlia Verein
+3256727437|Assistent/in der Geschäftsleiterin 40%|Langnau im Emmental|dahlia Verein
+3256726357|Geschäftsführer:in Coop Matten -100%|Matten bei Interlaken|Coop Genossenschaft
+3256707356|Drogist/in HF als Geschäftsführer/in|Luzern (Neustadt)|swidro ag
+3256714c77|Gesamtleiter:in Projekte Architektur (GLP) (80-100 %)|Region Basel|Rapp Gruppe AG
+3256726356|Geschäftsführer:in Coop Frutigen -100%|Frutigen|Coop Genossenschaft
+3256704b42|Geschäftsführer:in (80%)|4053 Basel|Winterhilfe Schweiz
+3256725636|Senior Manager/ Director - Microsoft Alliance - AI Business Solutions Sales|Zurich|PwC
+3256725639|Senior Manager/ Director - Microsoft Alliance - Security Sales|Zurich|PwC
+3256714e4a|Area Manager Ticino B2B (80-100%)|CH-6038 Honau|Neupack Produkte AG
+32566d714a|Assistenz der Geschäftsführung / Assistant to Managing Director|CH-9400 Rorschach|Würth Logistics AG
+32566e4f55|Stellvertreter*in Geschäftsleitung 60 - 100%|2555 Brügg|VOI AG
+32566b3349|Co-Direktor (w/m/d), per 1. März oder 1. Mai 2027 100%|3715 Adelboden|Parkhotel Bellevue Adelboden AG
+32566a746e|Technischer Direktor - Mitglied der Geschäftsleitung (w/m/d)|CH-8240 Thayngen|Teca-Print AG
+3256696961|Geschäftsleitung|CH-4051 Basel|Opendata.ch
+3256687851|Geschäftsleiter:in Pro Velo Schweiz|CH-3013 Bern|Pro Velo Schweiz
+3256626a5a|Gebietsleiter-/in Verbrauchsgüter 100% (w/m)|Regensdorf|ESA-Einkaufsorganisation des Schweizerischen Auto- und Motorfahrzeuggewerbes Genossenschaft
+325663646c|Field Manager Régional|Suisse Alémanique|Chanel SARL
+3256614977|Product Manager Business Aviation - Flight Ops & Training (a)|Stans|Pilatus Flugzeugwerke AG
+32565a5537|Geschäftsleiter:in (alle) 100%|Zürich|Karl Waechter AG
+3256564e73|Geschäftsführende:r Apotheker:in (a) 80-100%|Affoltern am Albis|Medbase Apotheken AG
+3256586c49|Inhaber/GF|CH-5453 Busslingen|made GmbH
+3256585761|Area Sales Manager Zentralschweiz & Zürich|8001 Zürich|Kampmann GmbH & Co. KG, Lingen (Ems), Zweigniederlassung Dietikon
+3256584c74|Co-Geschäftsführer*in 30-50% (m/w/d)|CH-4950 Huttwil|KIBE Region Huttwil
+325657594d|Direktor*in Finanzverwaltung, 80-100 %|CH-8048 Zürich|Stadt Zürich
+3256584662|Geschäftsführer*in Holzbau / Abbund (80-100 %)|CH-9536 Schwarzenbach SG|Zimmerei-Abbund AG
+3256565443|Geschäftsführung: Evidenzbasierte Entwicklungszusammenarbeit|CH-4051 Basel|Pour Demain
+325655454d|Geschäftsleiter/in Kulturmühle 20 %|CH-6048 Horw|Gemeinde Horw
+3256554779|Stellvertretende:r Geschäftsführer:in -100%|St. Gallen Bahnhof|Coop Genossenschaft
+3256526a53|Drogist/in HF|4528 Zuchwil|swidro Beteiligungs AG
+325648597a|Senior Director, Cardiovascular and Metabolic Diseases, Clinical Pharmacology Modeling and Simulation|Baar|GlaxoSmithKline AG
+3256476a6a|Geschäftsführung 100%|8002 Zürich|Aqua-Spa-Resorts AG
+3256486343|Leiter:in Gebäudetechnik / Stv. Geschäftsleiter:in (alle) 80-100%|Volketswil|Gloor Planzer AG
+325645356d|Eine einmalige Chance: Standortleitung und Geschäftsübernahme des gut laufenden Mathiblitzstandorts Gümligen|Gümligen|Lern-Blitz GmbH
+3256453566|Eine einmalige Chance: Standortleitung und Geschäftsübernahme des gut laufenden Mathiblitzstandorts Ibach und Schwyz|Ibach und Schwyz|Lern-Blitz GmbH
+3256464d79|Territory Manager 100% (m/w/d)|Remote, Switzerland|Trek Bicycle
+325646516b|Assistenz der Geschäftsführung 100%|3005 Bern|Aqua-Spa-Resorts AG
+3256464249|Apotheker / Apothekerin oder Geschäftsführer / Geschäftsführerin ad interim (w/m/d) 80%-100%|4900 Langenthal|Amavita Health Care AG
+325642564b|Senior Director Customs Compliance (m/f/d)|Lucerne|adidas International Trading AG
+3256393353|Direktorin / Direktor der Gebäudeversicherung Schaffhausen, 100 %|CH-8200 Schaffhausen|Kanton Schaffhausen
+3256386265|Geschäftsführer*in Caviezel Giovanettoni AG und Kesseli AG|Arbon, Schöntalstrasse 31|caviezel giovanettoni ag
+325638635a|CEO - Bandleader, 80-100%|CH-8005 Zürich|asm Fundraising AG
+3256314777|Eidg. dipl. Verkaufsleiter Eidg. FA Marketingfachmann Bewerbungs- und Jobcoach|Dübendorf|Timeconsult AG
+325632754c|Stv. Regionalleiter:in Rheintal|CH-9424 Rheineck|spirix care AG
+3256316b70|Senior Director, Clinical Development Oncology|CH-4123 Allschwil|Alentis Therapeutics AG
+3255756c36|Apotheker als Geschäftsführer / Apothekerin als Geschäftsführerin (w/m/d) 60%-100%|3454 Sumiswald|Coop Vitality AG
+3255734559|Area Manager (m/w/d) - Region Zentralschweiz|6035 Perlen|ALDI SUISSE AG
+3255703173|Geschäftsführer:in (50%) Ihre Hauptaufgaben|Bern|Berner Münster Kinder- und Jugendchor
+32556d5334|Regionalleiter:in VZ Zürich (m/w/d)|Zürich, CH|Zumtobel Licht AG
+32556c3037|Geschäftsführer/-in 100 %|CH-5200 Brugg AG|Organisation der Arbeitswelt Gesundheit und Soziales Aargau AG
+3255684a44|Gastgeber aus Leidenschaft|4051 Basel|Gastrag AG
+3255653075|Gesamtleitung Dampfzentrale Bern|CH-3005 Bern|Dampfzentrale Bern
+3255653077|Gesamtleitung Dampfzentrale Bern|CH-3005 Bern|Dampfzentrale Bern
+3255657164|Cruise Director Flusskreuzfahrten (D/F)|CH-8570 Weinfelden|Thurgau Travel AG
+32555a346a|Geschäftsleitung Und Mitarbeitende|Regensdorf|Langmeier Frei AG
+3255565969|Vorsitzende*r Athletenkommission (im Ehrenamt) und Mitglied des Sportausschusses (SPA)|CH-3063 Ittigen|Swiss Unihockey
+3255527947|Geschäftsführer·in 100 %|CH-9469 Haag (Rheintal)|Conorti AG
+3255524d73|Head of Lab Composite Measures Science & Integration|Basel|IQVIA AG
+32554a3670|BVG-SpezialistIn als MandatsleiterIn / GeschäftsführerIn|5506 Mägenwil|PEKAM AG
+325547707a|Bist du ein/e DrogistIn HF oder ein/e erfahrene/r DrogistIn EFZ mit Stellvertreterkurs und möchtest mehr Verantwortung übernehmen|Romoos|Drogerie A. Jost AG
+3255454b43|CEO Identitas AG (80-100%)|CH-3014 Bern|Identitas AG
+3255454930|Associate Director/ Director DMPK Project Leader|Basel, CH, Tech Park HB-C|Serac Biosciences AG
+3255415579|Geschäftsführer:in|CH-8404 Winterthur|CHRIST Uhren & Schmuck Division der Coop Genossenschaft
+325536596f|Geschäftsführer:in Interlaken und Jungfrau-Region 80-100%|Bern|Coop Genossenschaft
+3255366e56|Co-Geschäftsführung mit Küchenverantwortung|CH-8001 Zürich|Restaurants Commercio-Piccadilly AG
+3255365777|Hörsystemakustiker*in & Area Manager Berner Oberland 100% (m/w/d)|Bern|Audika AG
+3255365a61|Director - Strategic Growth & Business Development|CH-4051 Basel|Swiss Himmel GmbH
+3254713670|Associate Director / Director, Biology - Targeted Protein Degradation|Basel, CH, Tech Park HB-C|Serac Biosciences AG
+#gl3|D|page=4|headline=549 Jobs gefunden|count=81|next=NONE
+32574c4a30|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|Zürich (Nord), Schweiz|Mooser & Partner AG Personalberatung
+3256586455|Projektleiter Elektroinstallationen als Geschäftsführer|Basel (4052 Basel)|das team ag
+32576f4171|Werkstudent*in in der Assistenz der Geschäftsführung 50 %|5400Baden, AG|Zurzach Care AG
+32576d4c39|Area Manager (m/w/d) 80-100%|8570 Weinfelden|Lidl Schweiz AG
+32546e7930|Medical Affairs and Evidence Generation Asset Lead -Executive Director|Switzerland - Remote|argenx Switzerland SA
+3254594155|Geschäftsleiter|Lenzburg|Strub & Partner GmbH
+325450436f|Senior Director Group Accounting & Tax (a)|Stans|Pilatus Flugzeugwerke AG
+32544d5239|Director - Cloud, Data & AI (CD&AI) - Generative AI|Zurich|PwC
+32544c4f62|Klassenlehrperson für die Primarstufe (1.-6. Klasse)|Winterthur|Kollegiumsverein der Rudolf Steiner Schule Winterthur
+32544e5153|Director CIO Advisory Middle Markets|Zürich|PwC
+3254363930|General Manager Belgium|Stans|Pilatus Flugzeugwerke AG
+3254366b68|Translational Medicine Director/Associate*- Cardiovascular & Metabolic|Basel (City)|Novartis AG
+3254333863|Geschäftsleitung / CEO|CH-3014 Bern|Strahm AG Umwelt- und Energietechnik
+3253776a6f|Business Management Specialist, Institutional Clients - DACH business (100%)|Zürich|Vontobel Beteiligungen AG
+32536f614d|Vorsitzende/Vorsitzender der Bankleitung (CEO)|CH-3150 Schwarzenburg|Bank Gantrisch Genossenschaft
+32536c6f65|Senior Relationship Manager Private Banking - Direktor (m/w) in St. Gallen|St. Gallen|PENSADOR Partner AG
+32536c6f68|Senior Relationship Manager Private Banking - Direktor (m/w) in Zürich|Zürich|PENSADOR Partner AG
+3253655950|Geschäftsleiter (m/w)|St.Gallen|VisilabGroup SA
+325365594f|Geschäftsleiter (m/w)|Mels - Pizolcenter|VisilabGroup SA
+3253557439|Geschäftsführer/in|Bern|Maegli - tick different AG
+3253575257|Geschäftsführer/in 100%|CH-9466 Sennwald|Verdunova AG
+3253555861|Geschäftsleiterin/Geschäftsleiter (40%)|CH-8008 Zürich|Schweizer Heimatschutz SHS
+3253523144|Our investments|CH-3011 Bern|SIFEM AG
+3253514770|Marktbereichsleiter öffentlicher Verkehr (m/w/d), Mitglied der Geschäftsleitung 80% - 100%|3014 Bern|Boess Gruppe
+32534e6356|Geschäftsführer / immobilienmakler / Franchisepartner|Schaffhausen|House of Real Estate AG
+32534e6366|Geschäftsführer / immobilienmakler / Franchisepartner|Solothurn und Olten|House of Real Estate AG
+32534e6364|Geschäftsführer / immobilienmakler / Franchisepartner|Thurgau|House of Real Estate AG
+32534e6362|Geschäftsführer / immobilienmakler / Franchisepartner|Baselland|House of Real Estate AG
+3252715249|Associé directeur / CEO|Zürich|Culture Dynamics AG
+3252713043|Job Vacancy: Managing Director|CH-6405 Immensee|New Stone AG
+32526a6751|International Business Manager 100%|8590 Romanshorn|Max Zeller Söhne AG
+325263656d|Junior Housekeeping Service Manager|CH-4553 Subingen|Stampfli AG
+3252446755|Technischer Allrounder / Stv. Geschäftsführung|CH-8136 Gattikon|Home and Green GmbH
+3252434336|Geschäftsführer / Immobilienmakler / Franchisepartner (-in)|Deutschschweiz|House of Real Estate AG
+3252306d37|Junior Housekeeping Service Manager|CH-4553 Subingen|Stampfli AG
+3251776649|Geschäftsleiter (m/w) - Initiativbewerbung|Schweizweit|VisilabGroup SA
+325175614a|Regionalleiter Nordwestschweiz 100% (m/w/d)|Basel-Stadt / BS|ASSEPRO AG
+3251744265|Gesamtleiter*in Architektur (80 - 100%)|St. Gallen|Baumschlager Eberle St.Gallen AG
+3251645165|Geschäftsführerin Ergotherapie (m/w)|CH-8050 Zürich|Reha Zürich, Mirjam Mossner-Schneider
+32514c4675|Director, Regional Sales|Switzerland|Netskope Switzerland GmbH
+32514b7033|GESCHÄFTSFÜHRUNG / DIRECTOR OF OPERATIONS & SERVICE 80-100%|CH-6300 Zug|Viva Gastro AG
+3251465770|Geschäftsführer|CH-3852 Ringgenberg BE|Kanabar AG
+3251416f41|Wirken bei Garten Partner|Bern|Garten Partner AG
+3251363033|Senior Director Work, Rewards & Careers|Zürich|WTW AG
+3250687338|Vermögensverwalter/in (Direktor/in,Partner/in)|CH-8008 Zürich|Swiss Capital Wealth Management AG
+3250563065|Karriere bei Albis Reisen, Marathon & Ferien|Zürich|Albis Reisen AG
+3250504f4d|Projektleiter:in Generalplanung, Architektur / Gesamtleitung (80-100%)|Region Basel|Rapp Gruppe AG
+325038734a|Senior Trust Kundenberater / Stellvertreter CEO (a)|Zürich|ATU General Trust (Schweiz) AG
+3250337557|Gesamtleiter:in / Projektleiter:in Architektur 80-100%|Bern Hybrid|Itten+Brechbühl AG
+3250316a7a|Gesucht: Naturheilmittel-Profi auf den 1. Januar 2027|Zuchwil|swidro ag
+324f78554f|1 Geschäftsführer (m/w/d)|Goldach|ETU Elektro Kuster GmbH
+324f753873|Executive Director FP&A and Process Innovation|CH-4057 Basel|Viking Cruises (Switzerland) AG
+324f746a42|Direktor/in (m/w/d) 100%|Zürich|Labor Team W AG
+324f664d46|Senior Manager/ Director - Beratung Gesundheitswesen mit Fokus Krankenversicherung|Zürich|PwC
+324f63626f|Projekt-/Gesamtleiter (m/w/d) 80 - 100 %|CH-8050 Zürich|HSSP AG
+324f4b4966|Gebietsleiter / Kundenbetreuer /in|CH-8004 Zürich|mr. clean facility solutions ag
+324f366d58|Gesamtleiter:in / Projektleiter:in 80-100%|Basel Hybrid|Itten+Brechbühl AG
+324f313053|Geschäftsführer/IN|CH-4702 Oensingen|PAVA Paul von Arx AG
+324e6f6e50|Geschäftsleitung Heizungsinstallationsfirma (m/w/d) 100%|CH-8600 Dübendorf|HS3 Group AG
+324e37634e|Elektro-Sicherheitsberater/in als Geschäftsführer|CH-8952 Schlieren|B + S Elektrokontrollen AG
+324d446161|Veranstaltungstechniker/in mit Ambitionen Geschäftsführung|CH-8307 Effretikon|lichtundmusik.ch GmbH
+324d384541|Geschäftsführer oder Geschäftspartner mit Aussicht auf Übergabe 100%|CH-8882 Unterterzen|Blumen Vergissmeinnicht GmbH
+324c6b586e|Assistent der Geschäftsführung (m/w)|CH-4001 Basel|Finanz Team Schweiz AG
+324c524b78|Geschäftsleiter|Zollikofen|Schneider Treuhand und Revisions AG
+324c477746|Geschäftsführer|CH-5242 Lupfig|H. + S. Schenker
+324c34506b|Gastgeber:in aus Leidenschaft 100%|Papa Joe's, Bern|Gastrag AG
+3246533245|Geschäftsleiter/-in(m/w/d)|Luzern|Eco Group AG
+3245413855|Gebietsverantwortliche(r) Aussendienst-Verkäufer(in) für Edelstahllangprodukte|CH-3282 Bargen BE|Valbruna AG
+324539394e|Geschäftsführer|CH-3322 Urtenen-Schönbühl|Cheminéebau Hufenus GmbH
+3244374635|Medizinischer Direktor (m/w/d)|CH-6026 Rain|Maharishi Ayurveda Products, Dr. med. Oliver Werner
+3239627938|Director of Product & Data - Automotive (f/m/d) (100%) - Zurich - Hybrid Work|Zürich|SMG Swiss Marketplace Group AG
+3238794568|SchichtleiterIn 30-100%|dieci Basel|Dieci AG
+3234545762|Initiativ-Bewerbung (m/w/d)|CH-9470 Buchs SG|digicube AG
+3232484859|Geschäftsführer/in 100 %|CH-8708 Männedorf|Pflegevisite GmbH
+317053526f|Geschäftsführer Nachfolge Teilhaber|CH-9442 Berneck|INAC AG
+31654b674e|Director of Quantitative Systems Pharmacology (QSP) Modeling|CH-4051 Basel|LYO-X AG
+3158533159|Pädagoge als Kita Regionalleiter / Qualitätsmanager (m/w), Pensum von 80% bis 100%|CH-8002 Zürich|globegarden gmbh
+3157616c5a|Gebietsleitung, Pensum von 60% bis 100%|CH-8002 Zürich|globegarden gmbh
+3157374c47|Geschäftsführerin / Direktorin|CH-8048 Zürich|FineSkin Group AG
+3151516d59|Pädagogische Regionalleitung|CH-8002 Zürich|the kcc group ag
+314c6d6167|Steuerberater/in auf Stufe Senior Manager/Director|CH-6300 Zug|TAX EXPERT INTERNATIONAL AG
