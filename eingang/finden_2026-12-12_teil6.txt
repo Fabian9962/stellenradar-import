@@ -1,0 +1,38 @@
+#strategie3|D|page=1|headline=41 Jobs gefunden|count=31|next=NONE
+3257543855|Leiter:in Administration und Prozesse für die Klinik für Plastische Chirurgie und Handchirurgie 80-100%|CH-8006 Zürich|Universitätsspital Zürich
+3257543855|Leiter:in Administration und Prozesse für die Klinik für Plastische Chirurgie und Handchirurgie 80-100%|CH-8006 Zürich|Universitätsspital Zürich
+3257714e54|Business Development Director - Salesforce (Partner Sales)|Geneva Zurich|EPAM Systems (Switzerland) GmbH
+32576f526a|Process Tools Adoption Lead (Programme Manager)|Zurich, Zurich|Hitachi Energy AG
+32576c3577|Leiter Bereich Unternehmensentwicklung (w/m/d) 80-100 %|CH-3011 Bern|Schweizerische Beratungsstelle für Unfallverhütung bfu
+32576d4f58|Global Manufacturing Standardization & Strategy Lead|CH-6300 Zug|SHL Medical AG
+32575a6849|Business Development Executive 3|CH-6300 Zug|GENPACT ONSITE SERVICES, INC., Dover (Delaware), Zug Branch
+3257623262|Head of Process, Data, Reporting & Analytics Governance|Basel, Basel-City|F. Hoffmann-La Roche AG
+3257513536|Business Development Executive|CH-6300 Zug|GENPACT ONSITE SERVICES, INC., Dover (Delaware), Zug Branch
+32574d4d37|Leiter:in Transformation & Prozessmanagement 100%|CH-5325 Leibstadt|Kuratle Group
+32574e4242|Leiter/in Prozessmanagement (m/w/d) 70-100%|CH-9000 St. Gallen|St.Galler Stadtwerke
+32574b7551|Leiter/in Projekte & Prozesse Facility Management 80-100%|2501 Biel|Spitalzentrum Biel AG
+32574a7076|Leiter/in Projekte & Prozesse Facility Management 80-100%|CH-2502 Biel/Bienne|Spitalzentrum Biel AG
+3257477477|Salesforce Business Developement Director|CHE-Office-Zurich-Giessereistrasse 18 Frankfurt|Dentsu International Switzerland AG
+3257454d49|Leiter:in Expansion Apotheken (a) 80 - 100%|Winterthur|Medbase AG
+3257414857|Leiter:in Prozess & Automation Logistik -100%|CH-6210 Sursee|OTTO'S AG
+3257366143|Leiter:in Geschäftsentwicklung & IT 100%|8048 Zürich|Elvetino AG
+325735507a|Sales & Business Development Executive|4437 Waldenburg|SATHOM SARL
+3256744666|Business Development Director (all genders) 1|Zurich|Wipro Limited
+3256637530|Leitung Qualitätsmanagement & Prozesse (m/w) 80 - 100%|CH-4051 Basel|Vista Klinik AG
+3256514e6c|Prozessleiter Verarbeitung (m/w/d), 100%, Hauptsitz|CH-9562 Märwil|FRIFAG Märwil AG
+3256425449|Lead Expansion & Lease Switzerland|Muttenz, Baselland|Valora Schweiz AG
+3255664841|Process Technology & Innovation Lead Synthetic Molecules|Switzerland|Takeda Pharmaceuticals International AG
+3255664832|Process Technology & Innovation Lead DS Downstream|Switzerland|Takeda Pharmaceuticals International AG
+3255664831|Process Technology & Innovation Lead DP|Switzerland|Takeda Pharmaceuticals International AG
+3255456e34|Leiter/in Business Development & Product Management 80 - 100% (a)|CH-8005 Zürich|Digicomp Academy AG
+3255446d6f|Head of Business Development|Dübendorf / Zurich|Lepto GmbH
+3254754a66|Head of Business Development & Growth, Mitglied der Geschäftsleitung (w/m/d) 80-100%|Herisau / Winterthur / remote|clavis IT ag
+3254734f58|Business Development Executive 3|CH-6300 Zug|GENPACT ONSITE SERVICES, INC., Dover (Delaware), Zug Branch
+325173316d|Prozessleiter Sprühtrocknung (w/m/d) 100 %|8583 Sulgen|HOCHDORF Swiss Nutrition AG
+3176515751|Head Business Development Digital Finance / 80-100% / Zürich (hybrid)|CH-6300 Zug|Pragmatica AG
+#strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#END|pages=110|jobs=7983
