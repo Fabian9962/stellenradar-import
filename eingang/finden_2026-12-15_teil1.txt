@@ -1,4 +1,4 @@
-#RUN|2026-12-15|0538
+#RUN|2026-12-15|0543
 #scm1|D|page=1|headline=16 Jobs gefunden|count=8|next=NONE
 32576d555a|Leiter Supply Chain 100% (m/w/d)|CH-8304 Wallisellen|Reishauer AG
 32576a3844|Head of Supply Chain Switzerland & Estonia 100% (m/w/d)|Switzerland, Estonia|Acino Pharma AG
