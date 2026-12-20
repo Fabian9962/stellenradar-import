@@ -418,8 +418,543 @@
 325365594f|Geschäftsleiter (m/w)|Mels - Pizolcenter|VisilabGroup SA
 3253626b74|Senior-Projektleitung /Mitglied Geschäftsleitung für Nova Energie Basel AG|Basel|Nova Energie AG
 3253557439|Geschäftsführer/in|Bern|Maegli - tick different AG
-#gl2|D|page=10|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#gl2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#gl2|D|page=10|headline=1’472 Jobs gefunden|count=104|next=11
+32576e5a6f|Direktor:in|6006 Luzern|Jörg Lienert AG
+32576b4974|Bereichsleiter:in Wohnen 50-60%|CH-3237 Brüttelen|Stiftung Brüttelenbad - Wohn + Arbeitsstätte für Behinderte
+3257747959|Regionenleiter:in Firmenkunden (80-100%)|Basel|addexpert GmbH
+3257577341|Bereichsleitung Facility Management (a)|3004 Bern|Adecco
+3253514950|Leiterin / Leiter Bereich Steuern - auch im Jobsharing möglich 60% - 100%|6260 Reiden|Gemeinde Reiden
+3253514379|Fachbereich CAD/BIM|CH-8048 Zürich|PZM Zürich AG
+3253514435|STV Abteilungsleiter/in Feinbäckerei 100%|8855 Wangen SZ|Remo Wüst Bäckerei + Konditorei AG
+3253514655|Fachbereich CAD/BIM|CH-6003 Luzern|PZM Luzern AG
+3253514650|Fachbereich Sanitär|CH-6003 Luzern|PZM Luzern AG
+3253514770|Marktbereichsleiter öffentlicher Verkehr (m/w/d), Mitglied der Geschäftsleitung 80% - 100%|3014 Bern|Boess Gruppe
+32534e7139|Bereichsleiter*in Bedienung in Ausbildung Migros Oberwil 100%|4104 Oberwil|Genossenschaft Migros Basel
+32534e7135|Nachwuchsfachperson mit Ziel Fach- oder Bereichsleitung, Region Nid- und Obwalden 80 - 100%|6370 Stans|Genossenschaft Migros Luzern, in Dierikon
+32534e6356|Geschäftsführer / immobilienmakler / Franchisepartner|Schaffhausen|House of Real Estate AG
+32534e6366|Geschäftsführer / immobilienmakler / Franchisepartner|Solothurn und Olten|House of Real Estate AG
+32534e7138|Nachwuchsfachperson mit Ziel Fach- oder Bereichsleitung, Region Luzern-Land 80 - 100%|6210 Sursee|Genossenschaft Migros Luzern, in Dierikon
+32534e6362|Geschäftsführer / immobilienmakler / Franchisepartner|Baselland|House of Real Estate AG
+32534e6364|Geschäftsführer / immobilienmakler / Franchisepartner|Thurgau|House of Real Estate AG
+325346797a|Bereichsleiter:in Elektroinstallationen 80 - 100 %|Wyssachen|clevergie ag
+3252715249|Associé directeur / CEO|Zürich|Culture Dynamics AG
+3252713043|Job Vacancy: Managing Director|CH-6405 Immensee|New Stone AG
+3252713371|GESCHÄFTSBEREICHSLEITER:IN ABWASSER (w/m/d) Vollzeit, Teilzeit möglich|4410 Liestal|HOLINGER AG
+32526e7734|Bereichsleiter:in Smart Energy|CH-9607 Mosnang|ew elektro widmer ag
+32526a6751|International Business Manager 100%|8590 Romanshorn|Max Zeller Söhne AG
+3252567466|Team-Abteilungsleiter/in Lüftung 100%|In Rothenburg|Gut AG
+3252426470|Bereichsleitung Tiefbau (80 - 100 %)|8340 Hinwil|Gemeinde Hinwil
+3252434336|Geschäftsführer / Immobilienmakler / Franchisepartner (-in)|Deutschschweiz|House of Real Estate AG
+3252396569|Abteilungsleiter:in Bike & Ski 100%|8207 Schaffhausen|Ochsner Sport AG
+3252394c51|GESCHÄFTSBEREICHSLEITER:IN SIEDLUNGSENTWÄSSERUNG (w/m/d) Vollzeit, Teilzeit möglich|5405 Baden|HOLINGER AG
+325235687a|Teamleiter/in Elektrobau (100%)|CH-8583 Sulgen|Walter AG Signaltechnik und Verkehrsregelungsanlagen
+3251744265|Gesamtleiter*in Architektur (80 - 100%)|St. Gallen|Baumschlager Eberle St.Gallen AG
+32516e5967|Abteilungsleiter: in, - Schwerpunkt Gerontopsychiatrie 80-100%|CH-6340 Baar|VIVIVA Baar
+32516e5976|Abteilungsleiter: in, - Schwerpunkt Gerontopsychiatrie 80-100%|CH-6340 Baar|VIVIVA Baar AG
+32516d6f73|Fachbereichsleiter:in Ingenieurvermessung (Mitglied der Geschäftsleitung und Standortleitung Zürich)|8006 Zürich|Terra Vermessungen AG
+32516b6275|Quereinstieg Abteilungsleiter*in Fleisch/Fisch 50 - 100%|8879 Mels|Genossenschaft Migros Ostschweiz
+3251675264|Leitung Administration und Mitglied der Geschäftsleitung (m/w), 60-100%|CH-3608 Thun|Kurt Schneider AG
+3251674343|Bereichsleiter/-in Produktion im Bereich Hartchrom (m/w/d) 100%|CH-9545 Wängi|De Martin AG Surface Technology
+3251645165|Geschäftsführerin Ergotherapie (m/w)|CH-8050 Zürich|Reha Zürich, Mirjam Mossner-Schneider
+32514c4675|Director, Regional Sales|Switzerland|Netskope Switzerland GmbH
+32514b7033|GESCHÄFTSFÜHRUNG / DIRECTOR OF OPERATIONS & SERVICE 80-100%|CH-6300 Zug|Viva Gastro AG
+3251486941|Projektleiter / Senior Projektleiter Tunnel- und Untertagebau 80-100 % (w/m)|Zürich|ARX Group SA
+325146636f|Schreiner Chefmonteur/-in (bei Interesse als Mitglied der Geschäftsleitung)|CH-3073 Gümligen|Röthlisberger Schreinerei AG
+3251465770|Geschäftsführer|CH-3852 Ringgenberg BE|Kanabar AG
+3251416f41|Wirken bei Garten Partner|Bern|Garten Partner AG
+3251363033|Senior Director Work, Rewards & Careers|Zürich|WTW AG
+3251327946|FACHBEREICHSLEITER:IN TRAGWERKSPLANUNG (w/m/d) Vollzeit, Teilzeit möglich|3014 Bern|HOLINGER AG
+3251335870|Bereichsleiter Schaltanlagen-/Steuerungsbau (m/w)|CH-3053 Münchenbuchsee|elektro fahrni ag
+3251306462|Abteilungsleiter*in Frische 80 - 100%|8494 Bauma|Genossenschaft Migros Ostschweiz
+3250765273|Team-/Abteilungsleiter*in|Wetzikon|crea Natura GmbH
+3250685944|Senior BIM Manager:in / Stv. Abteilungsleitung (a)|Rheinfelden|Actemium Schweiz AG
+3250687338|Vermögensverwalter/in (Direktor/in,Partner/in)|CH-8008 Zürich|Swiss Capital Wealth Management AG
+3250645874|Quereinsteiger*in Abteilungsleiter*in Frische 80 - 100%|9500 Wil|Genossenschaft Migros Ostschweiz
+3250563065|Karriere bei Albis Reisen, Marathon & Ferien|Zürich|Albis Reisen AG
+3250504f4d|Projektleiter:in Generalplanung, Architektur / Gesamtleitung (80-100%)|Region Basel|Rapp Gruppe AG
+32504a5a73|Heizung / Kälte / Energie, 100 % (w/m)|CH-8048 Zürich|Komfonie engineering AG
+325047364d|Abteilungsleiter*in|Affoltern|Gubler-Sport, Nachfolger Roger und Thomas Gubler
+325038734a|Senior Trust Kundenberater / Stellvertreter CEO (a)|Zürich|ATU General Trust (Schweiz) AG
+3250373575|Dipl. Pflegefachperson HF/FH als stellvertretende Abteilungsleitung|CH-6340 Baar|Stiftung Pflegezentrum Baar
+3250316a7a|Gesucht: Naturheilmittel-Profi auf den 1. Januar 2027|Zuchwil|swidro ag
+3250324371|Polymechaniker:in / Abteilungleitung für 5-Achs-Bearbeitungszenter 80-100%|CH-3270 Aarberg|Bangerter Microtechnik AG
+324f78554f|1 Geschäftsführer (m/w/d)|Goldach|ETU Elektro Kuster GmbH
+324f753873|Executive Director FP&A and Process Innovation|CH-4057 Basel|Viking Cruises (Switzerland) AG
+324f746a42|Direktor/in (m/w/d) 100%|Zürich|Labor Team W AG
+324f716358|Bereichsleitung Stellvertreter:In 50-100%|Schaffhausen|2B Visions AG
+324f716356|Bereichsleitung Stellvertreter:in 50 -100%|Frauenfeld|2B Visions AG
+324f664d46|Senior Manager/ Director - Beratung Gesundheitswesen mit Fokus Krankenversicherung|Zürich|PwC
+324f63626f|Projekt-/Gesamtleiter (m/w/d) 80 - 100 %|CH-8050 Zürich|HSSP AG
+324f4f546b|Abteilungsleiter:in / Projektleiter:in AC-Installationen für Photovoltaik|Aarberg|tritec AG
+324f366d58|Gesamtleiter:in / Projektleiter:in 80-100%|Basel Hybrid|Itten+Brechbühl AG
+324f313053|Geschäftsführer/IN|CH-4702 Oensingen|PAVA Paul von Arx AG
+324e6f6e50|Geschäftsleitung Heizungsinstallationsfirma (m/w/d) 100%|CH-8600 Dübendorf|HS3 Group AG
+324e434975|Leiter:in Engineering - Mitglied der Geschäftsleitung|Niederhasli|Doka Schweiz AG
+324e37634e|Elektro-Sicherheitsberater/in als Geschäftsführer|CH-8952 Schlieren|B + S Elektrokontrollen AG
+324e304545|Bereichsleitung Baumanagement|Gossau, Romanshorn, Wil, Winterthur, Biel, Bern|B3 Gruppe AG
+324d79776b|Bereichsleiter/in Liegenschaften 80-100%|CH-8494 Bauma|Gemeinde Bauma
+324d79776c|Abteilungsleiter/in Gesellschaft 80-100%|CH-8494 Bauma|Gemeinde Bauma
+324d726251|Leiter:in Bereich Bahntiefbau & Strassenbau 80-100% - Zürich|8048 Zürich|AFRY Schweiz AG
+324d52614b|Abteilungsleiter:in Bahn Fahrbahn|5408 Ennetbaden|Gähler und Partner AG
+324d446161|Veranstaltungstechniker/in mit Ambitionen Geschäftsführung|CH-8307 Effretikon|lichtundmusik.ch GmbH
+324d384541|Geschäftsführer oder Geschäftspartner mit Aussicht auf Übergabe 100%|CH-8882 Unterterzen|Blumen Vergissmeinnicht GmbH
+324c6f4c6c|Ingenieur:in - Schwerpunkt Statik Stahlbau & Rohrleitungen - Stv. Abteilungsleitung|Rheinfelden|Actemium Schweiz AG
+324c524b78|Geschäftsleiter|Zollikofen|Schneider Treuhand und Revisions AG
+324c477746|Geschäftsführer|CH-5242 Lupfig|H. + S. Schenker
+324c42354c|Telefonverkäufer/in Fleisch (Mitglied der Geschäftsleitung)|Schenkon|Carneco AG
+324c383456|Leiter:in Bereich Bahntiefbau & Strassenbau 80-100% - Zürich|Zürich|AFRY Schweiz AG
+324c383457|Leiter:in Abteilung Gesamtplanung 80-100% - Zürich|Zürich|AFRY Schweiz AG
+324c34506b|Gastgeber:in aus Leidenschaft 100%|Papa Joe's, Bern|Gastrag AG
+324b767761|Bereichsleiter Vertrieb Schweiz (m/w/d)|Hauptsitz Zollikofen (BE)|Securiton AG
+324b4b7a4e|Abteilungsleiter Elektroengineering (m/w/d) 80-100%|4142 Münchenstein|Selmoni Ingenieur AG
+324a7a515a|Leiter/in Abteilung Container/ Freiland Gehölze 100%|CH-4665 Oftringen|Haller AG
+324a444e61|Fachbereichsleiter*in Tunnel- und Spezialtiefbau|CH-4052 Basel|Aegerter & Bosshardt AG
+3249636b65|Abteilungsleiter Industrieinstallation Schwerpunkt Pharma/Chemie (m/w/d) 80-100%|4142 Münchenstein|Selmoni Installation AG
+3248734979|Treuhandspezialist*/ Mandatsleiter* und Mitglied der Geschäftsleitung 80 - 100%|Thun|Ernst AG Buchführung & Treuhand
+3248477759|Nachtdienst für 2-4 Nächte|CH-6216 Mauensee|Herbschtzytlos AG
+3247397653|Stellvertretende/-r Bereichsleitung Ingenieurbau Luzern|CH-6210 Sursee|Ingenieurbüro Kost + Partner AG
+324655757a|Nachwuchsprogramm: Bereichsleiter*in Supermarkt 100%|4310 Rheinfelden|Genossenschaft Migros Aare
+3246557565|Nachwuchsprogramm: Bereichsleiter*in Supermarkt 100%|8957 Spreitenbach|Genossenschaft Migros Aare
+3246533245|Geschäftsleiter/-in(m/w/d)|Luzern|Eco Group AG
+324645395a|Abteilungsleiter*in Frische 80 - 100%|9200 Gossau|Genossenschaft Migros Ostschweiz
+3246453957|Quereinsteiger*in Bereichsleiter*in 80 - 100%|9200 Gossau|Genossenschaft Migros Ostschweiz
+3246453962|Quereinsteiger*in Abteilungsleiter*in Molkerei Region Rheintal 80 - 100%|9001 Gossau SG|Genossenschaft Migros Ostschweiz
+3245786866|Abteilungsleiter:in Sanitär mit personeller Führungsverantwortung 60 - 100%|CH-3645 Gwatt (Thun)|Müller + Hänni AG
+324539394e|Geschäftsführer|CH-3322 Urtenen-Schönbühl|Cheminéebau Hufenus GmbH
+3244577655|Keine passende Stelle gefunden?|CH-3715 Adelboden|Künzi + Knutti AG
+3241615353|Projektleiter:in oder Bereichsleiter:in Heizung (80-100%)|CH-4057 Basel|Basel Gebäudetechnik AG
+#gl2|D|page=11|headline=1’472 Jobs gefunden|count=26|next=NONE
+3257416345|Elektroprojektleiter mit Entwicklung zum Geschäftsführer (m/w/d)|Basel (4001 Basel)|das team ag
+32576b4974|Bereichsleiter:in Wohnen 50-60%|CH-3237 Brüttelen|Stiftung Brüttelenbad - Wohn + Arbeitsstätte für Behinderte
+325746334f|Abteilungsleitung für die Tageskliniken der Onkologie und Apherese 80 - 100%|CH-8006 Zürich|Universitätsspital Zürich
+3257554974|Bereichsleiter:in Erneuerbare Energien & Energiemanagement 80 -100%|Mosnang|addexpert GmbH
+324161536d|Projektleiter:in oder Bereichsleiter:in Sanitär (80-100%)|CH-4057 Basel|Basel Gebäudetechnik AG
+3241615366|Projektleiter:in oder Bereichsleiter:in Lüftung (80-100%)|CH-4057 Basel|Basel Gebäudetechnik AG
+3239627a76|Assistant Manager or Manager - Technology Assurance Group|Zürich|KPMG AG
+3239627938|Director of Product & Data - Automotive (f/m/d) (100%) - Zurich - Hybrid Work|Zürich|SMG Swiss Marketplace Group AG
+3238794568|SchichtleiterIn 30-100%|dieci Basel|Dieci AG
+3234545762|Initiativ-Bewerbung (m/w/d)|CH-9470 Buchs SG|digicube AG
+3233675168|Nachwuchsprogramm: Bereichsleiter*in Supermarkt 100%|4513 Langendorf|Genossenschaft Migros Aare
+3232484859|Geschäftsführer/in 100 %|CH-8708 Männedorf|Pflegevisite GmbH
+3231644167|Nachwuchsprogramm: Bereichsleiter*in Supermarkt 100%|4622 Egerkingen|Genossenschaft Migros Aare
+3230316444|Bereichsleitung SGD / Mitglied der Geschäftsleitung (alle)|CH-6204 Sempach|Suisag, Aktiengesellschaft für Dienstleistungen in der Schweineproduktion
+317a493661|Bereichsleitung Tragwerksplanung|Gossau, Romanshorn, Wil, Winterthur, Biel, Bern|B3 Gruppe AG
+3178484851|Fachbereichsleitung Neueröffnung Kita für die Regionen ZÜRICH und BASEL, Pensum von 100%|Zürich|globegarden gmbh
+3175476334|Fahrzeugschlosser / Carrosserie-Spengler / Carrosserie-Lackierer|CH-8610 Uster|Walde AG
+3175324746|Nachwuchsprogramm: Bereichsleiter*in Supermarkt 100%|2555 Brügg|Genossenschaft Migros Aare
+317053526f|Geschäftsführer Nachfolge Teilhaber|CH-9442 Berneck|INAC AG
+316a454b5a|Nachwuchsprogramm: Bereichsleiter*in Supermarkt 100%|3011 Bern|Genossenschaft Migros Aare
+3168446556|Assistant Restaurant General Manager (W/M/D)|Oftringen|Sogood S.A.
+31654b674e|Director of Quantitative Systems Pharmacology (QSP) Modeling|CH-4051 Basel|LYO-X AG
+3165464148|Abteilungsleiter Holzbau|Möhlin|Gut AG, Möhlin
+3157374c47|Geschäftsführerin / Direktorin|CH-8048 Zürich|FineSkin Group AG
+314c6d6167|Steuerberater/in auf Stufe Senior Manager/Director|CH-6300 Zug|TAX EXPERT INTERNATIONAL AG
+74786d52|Bereichs- / Projektleiter Elektro|CH-5412 Gebenstorf|Gisi Com AG
+#gl2|W|page=1|headline=450 Jobs in der Websuche gefunden|count=100|next=2
+3258364838|Fachbereichsleiter oder Teamleiter technischer Verkauf Innendienst 100% (a)|Giswil, Obwalden, Obwalden|Gi Group SA
+3258367633|Abteilungsleiter Zentrale und Fertigung (Zusammenbau) 100% (m/w/d)|Nidwalden|Universal-Job AG
+3258366e4e|Chief Executive Officer (m/w/d) - Nahrungsmittelindustrie (ca. 2.000 MA, mittlerer dreistelliger Millionenumsatz, Schwerpunkt Private Label / Retail)|Großraum Sankt Gallen|Baumann Unternehmensberatung
+3258337076|Director Technology & Innovation (m/f)|Biel/Bienne|bfs consulting GmbH
+3258355667|Stv. Abteilungsleiter Fabrikation (m/w/d)|Triengen|Work Selection AG
+3258326f64|Abteilungsleiter:in Technische Fachschule (TFS) und Technische Grundbildung, Mitglied Schulleitung BBZ CFP|CH-2503 Biel;Bienne|Bureau Logos AG
+3258327363|Bereichsleiter:in Hochbau, Mitglied der Geschäftsleitung|6252 Dagmersellen|Jörg Lienert AG
+3258345878|Chefärztin / Chefarzt & Mitglied der Geschäftsleitung Klinik Südhang|Kirchlindach|Innopool AG
+3258354e63|LEITER BEREICH FENSTER + TÜREN 80-100%|9500 Wil|S. Müller Holzbau AG
+3258327543|Abteilungsleiter:in Technische Fachschule und Technische Grundbildung, Mitglied Schulleitung BBZ CFP|Salzhaus- und Henri-Dunant-Strasse, Biel-Bienne|Bureau Logos AG
+3258354f39|Direktorin / Direktor Pfäfers 80-100%|7312 Pfäfers|Psychiatrie St.Gallen
+3258324b6c|Gesamtleitung Stiftung Kronbühl 100 %|Wittenbach|PMS SCHÖNENBERGER AG
+325835546d|Geschäftsführer/in 80 - 100 % (a)*|Region Zug|Personal Sigma Schwyz AG
+3258354b5a|Abteilungsleiter:in Technische Fachschule (TFS) und Technische Grundbildung, Mitglied Schulleitung BBZ CFP|2502 Biel/Bienne (BE)|Bureau Logos AG
+3258357553|Chief Executive Officer - Nahrungsmittelindustrie|9000 Großraum Sankt Gallen|Baumann Unternehmensberatung
+3258353945|Geschäftsführer:in IT Managed Services|Zürich|swisselect ag
+3258343455|BEREICHSLEITER ELEKTROINSTALLATIONEN|Raum Zürich|Thomson Consulting AG
+3258324477|CEO 100 %|8570 Weinfelden|Wilhelm AG, Zürich
+3258336f51|Leiter Finanzen & Administration (m/w/d), Mitglied der Geschäftsleitung|St. Gallen|Nellen & Partner AG
+3258325775|GeschäftsführerIn|Deutschschweiz|PermServ AG
+3258305959|Stadtschreiber und Vorsitzender der Geschäftsleitung (m/w)80% - 100%|5080 Aargau|Almo AG
+325830655a|Bereichsleitung Pflege / Co-Bereichsleitung Pflege 100% - Festanstellung in Zürich-Oberland|Uster, Greifensee, Schwerzenbach|Adecco
+3258314334|Geschäftsführer:in 100% - Pflege verstehen. Wirtschaftlich denken. Zukunft gestalten.|Basel|PKS Personal AG
+3258315467|Geschäftsführer:in 100% - Pflege verstehen. Wirtschaftlich denken. Zukunft gestalten.|4410 Liestal|PKS Personal AG
+3258304d73|Geschäftsführer - Käserei & Lebensmittelproduktion 80-100% (m/w/d)|Marbach|FoodTechScout AG
+3258304271|Produktionsleiter:in - Mitglied der Geschäftsleitung|9500 Wil|Fust AG
+3258314a65|Leiterin/Leiter Controlling / Stellvertretung der Abteilungsleitung Finanzen, 80 bis 100 %|Wädenswil|Steinmann & Partner GmbH
+3258314a57|Abteilungsleitung Gemeindekanzlei (80-100 %)|Meggen (LU)|Steinmann & Partner GmbH
+3258313632|Bereichsleiter (a) Elektroplanung 100 % - Teamführung, Engineering & Geschäftsentwicklung|St. Gallen|Work4you AG
+325831306a|Direktor:in - Gesundheitswesen|Dietlikon, ZH|Mercuri Urval AG
+3258315754|Geschäftsleiter/in Pflegeheime|St. Gallen · Ostschweiz / GR / FL|Swiss-Care-Company GmbH
+3258304466|Sparten- & Mandatsleitung Immobilien 80-100 %|Deutschschweiz|AWB Beratungen AG
+3258304443|CTO / Mitglied GL|Schweiz|Homberger AG
+32577a4349|Bereichsleitung Pflege / Co-Bereichsleitung Pflege (m,w,d) 100% - Festanstellung in Zürich-Oberland|8606 Uster, Greifensee, Schwerzenbach|Adecco
+32577a4271|Leitung Pflege und Betreuung / Mitglied der Geschäftsleitung (80-100%). per sofort od. n.V.|5000 Aarau|Adecco
+3257794475|Direktor:in Gletschergarten Luzern|6006 Luzern|Jörg Lienert AG
+3257796f6c|Bereichsleiter/in Immobilien (100%)|Rotkreuz|Steinmann & Partner GmbH
+3257796f67|Leiter/in Abteilung Präsidiales (Gemeindeschreiber/in)|Steffisburg|Steinmann & Partner GmbH
+3257796f39|Stv. Abteilungsleiterin (Abteilungsleiter Verarbeitung) 100% (m/w/d)|Luzern|Universal-Job AG
+3257794562|Verkaufsleiter / zukünftiger Geschäftsführer (m/w/d)|Bern|vaccari blaser & partner GmbH
+3257786d56|GeschäftsführerIn|Stadt Zürich/Zürichsee|PermServ AG
+3257795476|Projektleitende/r Architekt/in, Mitglied der erweiterten Geschäftsleitung 80-100 %|CH-3008 Bern|Futuro Personal AG
+3257794735|Abteilungsleiter/in Infrastruktur (100%)|8500 Frauenfeld|Schulen Frauenfeld
+325777666f|Abteilungsleiter (m/w/d)|Aathal-Seegräben|Work Selection AG
+3257767863|Sparten- & Mandatsleitung immobilien 80 - 100 %|5001 Aarau|AWB Beratungen AG
+3257767947|Leitung Finanzen, Controlling & HR Mitglied der Geschäftsleitung 80-100 %|9000 St Gallen|Nellen & Partner AG
+325776706b|General Manager - Hotelmanager|3011 Bern, Berne|Hotelis SA
+3257775836|Bereichsleiter/-in Soziales (80 - 100 %)|Bubikon|Steinmann & Partner GmbH
+325777574c|Stv. Abteilungsleiter Technik und Sicherheit Berufsbildner 80-100% (m/w/d)|8700 Küsnacht|news Personal AG
+3257765744|Abteilungsleiter/in Bau & Liegenschaften und Mitglied der Geschäftsleitung (100 %)|8370 Sirnach|Gemeinde Sirnach
+3257773631|Bereichsleiterin/Bereichsleiter Migrantenseelsorge (80%-100%)|Zürich|salessolution.ch GmbH
+3257767149|Bereichsleiter Finanzen 100% (m/w/d)|Obwalden|Universal-Job AG
+3257764c59|Ressortleiter Technik Überwachung 100%|5325 Leibstadt (AG)|avec compétence (avecco) GmbH
+3257783879|Geschäftsführung Departement Public Health / Institut für Pflegewissenschaft (80%)|4000 Basel|Universität Basel
+3257746f37|Co-Geschäftsführer - Energiesektor|Bern|Mercuri Urval AG
+3257754b72|Abteilungsleitung (a) PPS & AVOR|Basel|persona service AG
+3257744933|Abteilungsleiter:in Food/Non-Food 80-100%|Mels|OTTO'S AG
+3257744852|Abteilungsleiter Tragwerke Hochbau (mwd) bei ARX Group|Zürich|PEC Egli Consulting GmbH
+3257756f36|Leiter:in Bereich Lüftung Klima (alle) 100%|CH-9015 St. Gallen|ZÜRCHER Consulting
+3257756f53|Geschäftsleiter:in (alle) 100%|CH-8032 Zürich|ZÜRCHER Consulting
+3257756f52|Abteilungsleiter:in Service (alle) 100%|CH-8032 Zürich|ZÜRCHER Consulting
+3257756f51|Leiter:in Gebäudetechnik / Stv. Geschäftsleiter:in (alle) 100%|CH-8604 Volketswil|ZÜRCHER Consulting
+325775746a|Sanitärinstallateur/in als Bereichsleiter/in Sanitär 100%|CH-5742 Kölliken|Fachkraft.ch GmbH
+3257757461|Sanitärinstallateur/in als Bereichsleiter/in Sanitär 100%|CH-5742 Kölliken|STA Stellenpartner AG
+3257756f41|GESCHÄFTSBEREICHSLEITER:IN ABWASSER (w/m/d) 80-100%|CH-4410 Liestal|ZÜRCHER Consulting
+3257727741|Leiter/-in Vertrieb / Mitglied Geschäftsleitung 100 %|8400 Winterthur|Nettis&Company AG
+3257716d72|Team-Abteilungsleiter Lüftung 100% (m/w/d)|Luzern|Universal-Job AG
+3257715876|Main Title|Bern|Innopool AG
+3257714a6e|Diätköchin / Diätkoch als Stv. Abteilungsleiter/in Küche 100%|Region Zürichsee|Aposto Personal GmbH
+3257714f37|Leiter:in Bereich Soziale Dienste (100 %)|Winterthur|salessolution.ch GmbH
+325770624f|Membre de la direction, responsable du domaine Constructions|3027 Bern|schilling partners ag
+3257724a77|Direktorin / Direktor Bürgerliches Waisenhaus Basel (100 %)|Basel|upConsult GmbH
+3257724a48|Co-Geschäftsführer (m/w/d) - Energiesektor|Bern|Mercuri Urval AG
+3257716f6b|Bereichsleiter Sanitär 100% (m/w/d)|Bern|Universal-Job AG
+3257713248|Geschäftsleitungsmitglied, Leiter/-in Bauten|3027 Bern|schilling partners ag
+3257707a56|Leiter:in Geschäftsbereich Kommunikation|3013 Bern|Innopool AG
+3257725469|Leitung Finanzen & Administration, Mitglied der Geschäftsleitung 80-100%|8500 Frauenfeld|Alters- & Pflegeheim, Alterszentrum Park
+3257725478|Ressortleitungen Pflege für Geriatrie und Muskuloskelettale Rehabilitation 80-100% (a)|8376 Dussnang|Rehaklinik Dussnang AG
+325772426d|Bereichsleiter:in Filialen|Schweiz|EMA Partners Switzerland AG
+3257707a4f|Bereichsleiter/in Software & Product Engineering (GL-Mitglied)|Bern|Goldwyn Partners Group AG
+32576f6376|Abteilungsleiter/in Finanzen (80-100 %)|Oberrieden|Steinmann & Partner GmbH
+32576e556f|Bereichsleitung Sanitär (m/w)|Arbon|Human Relations GmbH
+32576f7072|Bereichsleiter/-in Garten 100%|CH-8500 Frauenfeld|Agroos Personal AG
+32576e707a|Fachbereichsleitung Steuern 80-100 %|Fällanden|Steinmann & Partner GmbH
+32576e3966|Geschäftsführer 100% permanent|Luzern|G&L Partner AG
+32576c7449|Chefärztin / Chefarzt & Mitglied der Geschäftsleitung Klinik Südhang|Kirchlindach|Innopool AG
+32576c7a50|Bereichsleiter:in Hauswartung 80-100%|8953 Dietikon|Kohlberg & Partner GmbH
+32576c654b|Geschäftsführer / Geschäftsführerin Hochbau 100%|Region Solothurn/Biel/Bern|EXPRESS PERSONAL AG
+32576d4c75|Bereichsleiter Elektroplanung Schweiz / Mitglied Management Team 100% (a)|Region St. Gallen|QUANTUVIA AG
+32576d3049|Geschäftsführer:in / Mitglied der Geschäftsleitung|5000 Aarau|Keller Unternehmensberatung AG
+32576c6241|VP Engineering & Development, Mitglied der Geschäftsleitung|Ostschweiz|Batterman Consulting Basel AG
+325769334d|CEO, GeschäftsführerIn|3510 Konolfingen (BE)|PflegeHerz GmbH
+32576b3255|Elektro-Sicherheitsberater:in, Leiter:in Fachbereich 100%|CH-3011 Bern|advisca gmbh
+325768794f|Abteilungsleitung Viszeral-, Gefäss- und Thoraxchirurgie 80-100%|5001 Aarau|Kantonsspital Aarau AG
+32576a766e|Abteilungsleiter Schreinerei 100% (m/w/d)|Worb|Universal-Job AG
+325769554c|Leitung Geschäftsfeld Handwerk + Verkauf (m/w/d) 80-100 %|Luzern|Medici & Sprecher AG
+32576a6550|Leitung Geschäftsfeld Handwerk + Verkauf|Luzern|Medici & Sprecher AG
+32576b4339|CEO / GESCHÄFTSFÜHRER (M/W/D)|6000 Zentralschweiz|Medici & Sprecher AG
+32576b3253|Leiter:in Architektur & Mitglied der Geschäftsleitung 100%|CH-3011 Bern|advisca gmbh
+3257686d6b|Architekt / Mitglied der Geschäftsleitung (a)|Bern, Bern-Mittelland, Bern|Gi Group SA
+#gl2|W|page=2|headline=451 Jobs in der Websuche gefunden|count=100|next=3
+3257686d6b|Architekt / Mitglied der Geschäftsleitung (a)|Bern, Bern-Mittelland, Bern|Gi Group SA
+3257694974|Regional Managing Director Western Switzerland (a)|Deutschschweiz|NWS Executive Search AG
+3257666b4d|Automatiker, Stv. Abteilungsleiter 100% (m/w/d)|8000 Zürich|Adecco
+3257683962|Director Systems Software (m/w/d)|Rapperswil-Jona|Hays (Schweiz) AG
+3257683459|Fachbereichsleiter/in Liegenschaften und Hauswartungen|9404 Rorschacherberg|Gemeinde Rorschacherberg
+3257686468|Director, Quality & QRP/FvP / Small Molecule Pharmaceuticals|Luzern, Hybrid|Swisslinx AG
+3257685836|PROJEKTLEITER ELEKTROINSTALLATION ALS STV. ABTEILUNGSLEITER|8000 Zürich|Thomson Consulting AG
+3257657875|Leiter:in Business Unit Deutschschweiz (m/w/d) 100%|Zürcher Unterland / Limmattal|glaus personal gmbh
+3257637437|Technischer Projektleiter mit Perspektive Mitglied der GL (m/w/d)|Bäretswil|CoSB AG
+325763594c|Geschäftsführerin / Geschäftsführer (65-80 %)|Schaffhausen, Schaffhausen (de), Schweiz|Extendis AG
+3257643274|Leiter:in Unternehmensführung|8006 Zürich|Wilhelm AG, Zürich
+3257645561|Bereichsleiter Operations & Services|Zürich|HODEL CAREER CONSULTING
+325764494c|Abteilungsleiter Sanitärtechnik 80 - 100% (m/w/d)|Luzern|Universal-Job AG
+3257617772|Stv. Leiter (a) AVOR 100 % - Produktionsplanung, SAP PP & zukünftige Bereichsleitung|Root LU|Work4you AG
+3257626650|Bereichsleiter Sanitär 100% (m/w/d)|Bern|Universal-Job AG
+32575a6e30|Bereichsleiter Konsumei/Packstelle 100%|CH-4625 Oberbuchsiten|Talmatch GmbH
+3257616f55|Abteilungsleitung Produktentwicklung Pharma (100%) 100% (m/w/d)|Roggwil|Universal-Job AG
+3257587278|Abteilungsleiter Stellvertreter Dreherei 100% (m/w/d)|5000 Aarau|Adecco
+32575a446c|Strategischer & Operativer Einkäufer (a) - Verantwortung übernehmen, Einkauf gestalten!|Volketswil|Work4you AG
+3257594531|Bereichsverantwortlicher Getreidesammelstelle 80-100% w/m/d|8460 Marthalen|fenaco Genossenschaft
+32575a3271|Kita-Gesamtleitung 80 - 100%|8280 Kreuzlingen|KiTa HuKuGei
+32575a3467|Leitung Zertifizierungsstelle|8304 Wallisellen|Jörg Lienert AG
+3257596a4f|Senior Werkscontroller / Werkscontrollerin - Mitglied der Geschäftsleitung 80 - 100%|Region Bodensee|Careerplus SA
+32575a617a|Responsable de secteur - Production & performance industrielle|Canton de Berne|Sparkk SA
+3257555267|Bereichsleiter/-in Fräsen (m/w/d) 100%|6030 Ebikon|Adecco
+3257573632|CFO, Mitglied der Geschäftsleitung (w/m/d)|9642 Ebnat-Kappel|Alder + Eisenhut AG
+325756637a|Geschäftsführer Elektroinstallateur mit Meisterprüfung. 100%|Aargau|Rent a person Beratungs AG
+3257574e67|Kochender Geschäftsführer 100%|CH-4600 Olten|Hotelis SA
+3257573673|General Manager|3011 Bern, Berne|Hotelis SA
+3257576877|Director Toxicology, Late-Stage Development & Commercial Assets|Zürich|headcount AG
+325757626f|Geschäftsführung 100%|CH-3004 Bern|Wilhelm AG, Zürich
+3257576453|Bereichsleiter Finanzen 100% (m/w/d)|Zug|Universal-Job AG
+3257566351|Geschäftsführer Tief- und Strassenbau|Nordwestschweiz|Batterman Consulting Basel AG
+3257556731|Abteilungsleiter Abkanterei /Biegetechnik- Egnach (TG)|Egnach (TG)|MG Personal Management, Michele Giaffreda
+3257534457|Abteilungsleiter Maschinen 100% (m/w/d)|Luzern|Universal-Job AG
+3257536b75|Geschäftsführer/in|Region Zürich|brefis personal ag
+3257547467|Leiter / Leiterin Controlling - Mitglied der Geschäftsleitung 80 - 100%|Region Bodensee|Careerplus SA
+3257536e64|Projekt-/Gesamtleiter/in Baumanagement 80-100 %|CH-8050 Zürich|Futuro Personal AG
+3257543857|Bereichsleiter/in Software & Product Engineering (Mitglied der Geschäftsleitung)|Bern|Goldwyn Partners Group AG
+3257534149|Abteilungsleiter Strategischer Einkauf - Heerbrugg (SG)|Heerbrugg (SG)|MG Personal Management, Michele Giaffreda
+3257524f4e|Geschäftsführer/in|8575 Bürglen|Wilhelm AG, Zürich
+3257505557|Geschäftsleiter Food & Fresh Products 100%|9000 Region St. Gallen|ABS Personalberatung AG
+3257507246|Bereichsleiter/-in Spezialreinigung 100%|CH-8500 Frauenfeld|Agroos Personal AG
+325750554b|Abteilungsleiter Gartenunterhalt und Gartenpflege Berner Oberland 80-100% (m/w)|Kiesen|Manpower
+32574f7077|Zentrumsleitung - Mitglied der Geschäftsleitung (80-100%)|5070 Frick (AG)|VERUS ADVISORY AG
+32574d5378|Geschäftsführer Porsche Zentrum Basel (m/w) 100%|CH-4142 Münchenstein|Batterman Consulting Basel AG
+32574f625a|Verkaufsleiter Schweiz Mitglied der Geschäftsleitung|5000 Region Aargau|Meacon GmbH
+32574f6663|Leitung Operations, Mitglied der Geschäftsleitung|8405 Winterthur-Seen|Wyler AG
+32574e5731|Nachwuchs für die zukünftige Geschäftsführung|9608 Bütschwil-Ganterschwil|LAVEBA LANDI AG
+32574e6167|CFO, Mitglied der Geschäftsleitung|Bern|advisca gmbh
+32574f5262|Geschäftsführer/-in Elektrotechnik (Raum Basel) 100%|CH-4001 Basel|ProSearch
+32574f4a63|Leiter:in Kundendienst, Mitglied der Geschäftsleitung 100%|CH-6056 Kägiswil|Jörg Lienert AG
+32574f3471|Geschäftsführer 100% (m/w/d)|St.Gallen|Universal-Job AG
+32574d7138|Geschäftsführung 100%|3000 Bern|Wilhelm AG, Zürich
+32574d6f36|Bereichsleiter:in Immobilienmanagement 100%|CH-8001 Zürich|Human Professional Personalberatung AG
+32574c6a73|Geschäftsführung, 80 - 100 %|CH-8640 Rapperswil SG|Jörg Lienert AG
+32574d514d|General Manager 100%|CH-3011 Bern|Hotelis SA
+32574d7136|Geschäftsleiter:in|4528 Zuchwil|Wilhelm AG, Zürich
+32574d4561|Business-Unit-Leiter:in Verkehrsinfrastruktur Region Nordost 100%|CH-3004 Bern|e-selection AG
+32574a4e6d|Geschäftsführer/-in Elektrotechnik 80-100%|CH-4000 Nähe Basel|ProSearch
+32574c484b|Geschäftsführung, 80 - 100 %|8640 Rapperswil-Jona|Jörg Lienert AG
+32574c485a|Leiter Vertrieb Schweiz und Mitglied der Geschäftsleitung|Zürich|HODEL CAREER CONSULTING
+32574c4159|Leitung Zentrale Dienste / Mitglied der Geschäftsleitung (m/w/d), 60%|9500 Wil|Verein tipiti - wo Kinder und Jugendliche leben und lernen
+32574a4d36|Architekt und Mitglied der erweiterten Geschäftsleitung (a)|Solothurn, Solothurn, Solothurn|Gi Group SA
+32574b3450|Leiter:in Kundendienst, Mitglied der Geschäftsleitung|6056 Kägiswil|Jörg Lienert AG
+32574b3533|Abteilungsleiter / Mitglied der GL Strasseninfrastruktur|Schweiz|Gfeller Consulting & Partner AG
+32574c6549|Geschäftsleitung (m/w/d)|9326 Horn|Nellen & Partner AG
+32574c5674|Leiter:in Immobilienbewirtschaftung & Mitglied der Geschäftsleitung 80-100% %|CH-4000 Basel|Human Professional Personalberatung AG
+3257473749|Abteilungsleiter/Elektro-Projektleiter m/w/d 100%|4052 Basel|Adecco
+3257477354|Geschäftsführer:in|Oberaargau|swisselect ag
+3257494b48|Anlagenführer & Stv. Abteilungsleiter Lebensmittelbranche 100%|CH-6060 Sarnen|Persigo AG
+3257496a66|Bereichsleitung Pflege / Co-Bereichsleitung Pflege 100% - Festanstellung in Zürich-Oberland|CH-8603 Schwerzenbach|Adecco
+3257493953|Bereichsleitung Arbeitslosenversicherung, Mitglied der GL (80%-100%)|CH-4058 Basel|Regionales Arbeitsvermittlungszentrum (RAV) Basel
+3257487a6c|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld (w/m) 100%|CH-8600 Dübendorf|Mooser & Partner AG Personalberatung
+3257494c52|BEREICHSLEITER ELEKTROINSTALLATIONEN 100%|CH-8001 Zürich|Thomson Consulting AG
+3257485641|Abteilungsleiter*in Brot/Backwaren 80-100%|9113 Degersheim|Migros-Genossenschafts-Bund
+32574a304a|General Manager 100%|CH-3011 Bern|Hotelis SA
+3257453438|Fachbereichsleitung Finanzen KMU Handel (m/w/d) 100%|5000 Aarau|Adecco
+3257453478|Technischer Bereichsleiter - Automatisierung & Logistiksysteme 100% (m/w/d)|8304 Wallisellen|Adecco
+325745316e|Leitung Human Resources & Mitglied der Geschäftsleitung (80-100%)|4012 Basel|Adecco
+3257457557|Geschäftsführer:in (80 - 100%)|8253 Diessenhofen|Verein Soziale Dienste Untersee & Rhein
+3257466e69|Geschäftsführer Porsche Zentrum Basel 100%|4142 Münchenstein|Batterman Consulting Basel AG
+3257467468|Fachbereichsleiter Leistungen 80 - 100% (m/w/d)|Zürich Oerlikon|Universal-Job AG
+325746616a|Geschäftsführer Porsche Zentrum Basel (m/w) 100%|Nordwestschweiz|Batterman Consulting Basel AG
+3257467533|Global Head of Business Development Director Oligonucleotides|Switzerland|Phaidon International Group
+3257444844|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|CH-8600 Dübendorf|Mooser & Partner AG Personalberatung
+3257444763|Bauführer Hochbau (a) mit Weiterenwicklung zum Geschäftsleiter Stv.|Bern, Bern-Mittelland, Bern|Gi Group SA
+3257437057|Kaufmännische Leitung (Mitglied der Geschäftsleitung) 100%|CH-6006 Luzern|Jörg Lienert AG
+3257443449|Elektroprojektleiter mit Entwicklung zum Geschäftsführer (m/w/d) 100%|CH-4001 Basel|das team ag
+3257427939|Geschäftsführung Fassade / Standort Winterthur (80-100 %) - Hinterlüftete Fassaden / Aussenwärmedämmung|CH-8400 Winterthur|sk consulting Unternehmensberatung im Personalmanagement
+3257443373|Leiter:in Bereich Privatkunden / Mitglied der Geschäftsleitung 100%|CH-3073 Gümligen|Meister Executive Search AG
+3257415967|Bereichsleiter:in Hauswartung 80-100%|Region Zürich|Kohlberg & Partner GmbH
+3257396168|Kaufmännische Leitung (Mitglied der Geschäftsleitung)|6006 Luzern|Jörg Lienert AG
+3257414949|Gesamt- und Projektleiter/in Architektur 80-100 %|Zürich|Futuro Personal AG
+3257424578|FACHBEREICHSLEITER:IN BAU (w/m/d) 100%|CH-6020 Emmenbrücke|ZÜRCHER Consulting
+325742444f|Geschäftsführung Fassade / Standort Winterthur - Hinterlüftete Fassaden / Aussenwärmedämmung 80-100%|CH-8400 Winterthur|sk consulting Unternehmensberatung im Personalmanagement
+3257417772|Kaufmännische Leitung (Mitglied der Geschäftsleitung) 80-100%|6006 Luzern|Jörg Lienert AG
+3257387945|Geschäftsführer:in (80%)|9000 St. Gallen|INSOS Schweiz
+3257424147|Leiter:in Bereich Privatkunden / Mitglied der Geschäftsleitung 80-100%|CH-3073 Gümligen|Meister Executive Search AG
+3257424c6a|Direktor - Vorsitzende/r der Geschäftsleitung 100%|CH-8302 Kloten|p4p consulting GmbH
+#gl2|W|page=3|headline=451 Jobs in der Websuche gefunden|count=100|next=4
+325739316c|Global HR Transformation Director|Zürich|HODEL CAREER CONSULTING
+3257416563|Leiter Abteilung Umbau & Sanierung (a)|Bern, Bern-Mittelland, Bern|Gi Group SA
+3257415451|Geschäftsführung|6283 Baldegg|Jörg Lienert AG
+325741776e|Geschäftsführung 80-100%|6283 Baldegg|Jörg Lienert AG
+3257387072|Stellvertreter Abteilungsleiter Betriebslogistik 100%, m/w|Müntschemier, Seeland, Bern|Gi Group SA
+3257387076|Abteilungsleiter Betriebslogistik mit Fokus auf Digitalisierung 100%, m/w|Aarberg, Seeland, Bern|Gi Group SA
+3257366136|Brandschutzexperte als Fachbereichsleiter (a)|Solothurn, Solothurn, Solothurn|Gi Group SA
+3257375177|Direktor - Vorsitzende/r der Geschäftsleitung|8302 Kloten|p4p consulting GmbH
+325737374f|Stv. Bereichsleiter Logistik 100%|Kloten|salessolution.ch GmbH
+3257384c69|FACHBEREICHSLEITER:IN Kommunaler Tiefbau (w/m/d) 100%|CH-3006 Bern|ZÜRCHER Consulting
+3257366137|Abteilungsleiter Ausführungsplanung (a)|Bern, Bern-Mittelland, Bern|Gi Group SA
+3257374c42|Abteilungsleiter (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+3257347862|Geschäftsführer Schweiz (m/w/d)|Region Zürich|Nellen & Partner AG
+3257316649|Geschäftsführerin / Geschäftsführer|Basel|upConsult GmbH
+3257316e47|Senior Projektleiter Abwasser / Stv, GBL Luzern (m/w/d)|Luzern|Hays (Schweiz) AG
+3257325338|Geschäftsführung EXIT Deutsche Schweiz (m/w/d)|Zürich|Mercuri Urval AG
+3256755134|Team- / Abteilungsleitung Zollwesen Imp/ Exp 100%|Basel/ Agglomeration|punkt personal AG
+3256755030|Bereichsleiter:in Software & Product Engineering und Mitglied der Geschäftsleitung|Bern|Marco R. Fuhrer Unternehmensberatung
+3256745a63|Senior Marketing Manager|Zug|headcount AG
+3256707441|Director Group Accounting & Consolidation (m/w)|Basel|Batterman Consulting Basel AG
+3256714c66|CEO / Vorsitz der Geschäftsleitung|3390 Wangen an der Aare|Jörg Lienert AG
+3256714e6a|Bereichsleitung Pflege Demenz (m/w/d)|5610 Wohlen|news Personal AG
+325671596f|CEO / Vorsitz der Geschäftsleitung|3390 Wangen an der Aare|Jörg Lienert AG
+325672555a|Geschäftsführung 80% - 100% (alle)|Ostschweiz|Impulse-Group GmbH
+32566f4f6b|Bereichsleiter/in Hochbau / Stv. Leiter/in Bau + Planung 80 - 100 % Region Solothurn / Jurasüdfuss|Bellach|Futuro Personal AG
+32566f4f77|Geschäftsführer/in Filiale Strassen- und Tiefbau 100%|Winterthur|Futuro Personal AG
+32566f4e62|Geschäftsführer:in (80-100%)|Steinhausen|Futuro Personal AG
+32566f5277|Bereichsleiter/in Archäologie und Denkmalpflege 80-100 %|Zürich|Futuro Personal AG
+32566f4970|Abteilungsleitung Endokrinologie / Diabetologie (LA) 80-100%|Bülach|CoSB AG
+32566b4150|Gesamtleiterin / bauprojektleiterin 80-100% (w/m/d)|Zürich|progress personal ag
+32566c7833|Neue Standortleitung Ilgenmoos ( F /M/ D) und Mitglied der Geschäftsleitung|Zürich|Vokus Personal AG
+32566c6755|Bereichsleiter Fräserei (a) 100%|8630 Rüti ZH|Personal Knobel AG
+32566b4d77|Leiter finanzen / mitglied der geschäftsleitung, 80 - 100% (w/m/d)|Arbon|progress personal ag
+32566b4937|Geschäftsführer / betriebsleiter im holzgewerbe|Rheineck|progress personal ag
+32566b4930|Geschäftsführer / betriebsleiter im holzgewerbe|Rheineck|progress personal ag
+32566b3751|Elektro-Sicherheitsberater:in, Leiter:in Fachbereich|SO / BE / BL / BS / AG / LU|advisca gmbh
+32566b5065|Bereichsleiter Projektabwicklung (w/m/d)|Bern Region|TCC - the career company ag
+325668706c|Direktor:in|4000 Basel|Wilhelm AG, Zürich
+3256654530|Leitung Pflege & Betreuung / Mitglied der Geschäftsleitung 100%|Deutschschweiz|Alprojob Litscher
+3256623054|Abteilungsleiter Spritzguss m/w/d|9113 Degersheim|Nolato Treff AG Degersheim
+3256616d4c|CFO (Mitglied der Geschäftsleitung) - 100 %|Deutschschweiz|ProSearch
+3256594331|Schreiner/in als Bereichsleiter für Fensterbau 100%|CH-6017 Ruswil|Stellentreff AG
+3256596841|Schreiner/in als Bereichsleiter für Fensterbau 100%|CH-6017 Ruswil|Fachkraft.ch GmbH
+3256615779|Leiter Finanzen & Administration , Mitglied der Geschäftsleitung|8000 St. Gallen|Nellen & Partner AG
+3256576136|Stv. Abteilungsleiter Elektro 80-100% (m/w/d)|Seedorf|salessolution.ch GmbH
+3256584c59|Stv. Geschäftsführung & Fachperson Interessenvertretung 80-100%|Deutschschweiz|da professionals ag
+3256524f4f|Geschäftsführer (m/w) 100%|Nordwestschweiz|PETRAG HR AG
+32564c3555|Business-Unit-Leiter:in Verkehrsinfrastruktur Region Nordost|Mittelland|e-selection AG
+3256476d30|Bereichsleiter Infrastruktur (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+3256426234|Abteilungsleiter/-in Dreherei 100%|Region Weinfelden|pevena gmbh
+3256444962|Bereichsleiter Technik und Instandhaltung (m/w/d)|Zentralschweiz|Persigo AG
+3256384b4a|Geschäftsführer / Co-Geschäftsführer (m/w/d) 100%|Ostschweiz|PETRAG HR AG
+3256374c57|Pflegedienstleitung / Bereichsleitung Pflege und Betreuung (m/w/d) 80-100 %|Stadt Bern|Curavero Michèle Friedli
+3256374961|Geschäftsführer/-in Elektrotechnik (Raum Basel)|Deutschschweiz|ProSearch
+3256354468|Sr. Director, Clinical Development Oncology|Allschwil|Alentis Therapeutics AG
+3256316364|Abteilungsleitung (80% bis 100%)|Elsau|salessolution.ch GmbH
+3256305564|Departementsleiter Life Sciences (m/w/d)|Raum Zürich|Müntener & Thomas AG
+3256304c67|Assistenz Bereichsleitung Technik (a)|8307 Effretikon|Personal Knobel AG
+325578414c|Geschäftsführung Fassade / Standort Winterthur (80-100 %)|Raum Zürich|sk consulting Unternehmensberatung im Personalmanagement
+3255756276|Geschäftsführer/in|Metropolregion Zürich & Bern|Xeloba GmbH
+3255736d4e|Abteilungsleiter: in, - Schwerpunkt Gerontopsychiatrie|Zug · Zentralschweiz|Swiss-Care-Company GmbH
+32556e4337|CEO / GESCHÄFTSFÜHRER (M/W/D)|Zentralschweiz|Medici & Sprecher AG
+32556c346d|Leitung Kompetenzzentrum Tierschutz, Mitglied der Geschäftsleitung|8048 Zürich-Altstetten|Jörg Lienert AG
+32556b434f|Geschäftsführer (a)|St. Gallen|PMS SCHÖNENBERGER AG
+32556b7450|Leitung Kompetenzzentrum Tierschutz, Mitglied der Geschäftsleitung|8048 Zürich-Altstetten|Jörg Lienert AG
+32556c4e46|Teamleiter Heizung & Sanitär (m/w/d) 80-100 %, mit Perspektive Mitglied der Geschäftsleitung|Interlaken - Sarnen|CHRONOS Personalberatung GmbH
+32554e514d|Anlagenführer & Stv. Abteilungsleiter Lebensmittelbranche (m/w/d)|Obwalden|Persigo AG
+32554e5537|Abteilungsleiter/in Oberflächenbehandlung 80-100%|Region Uri|Personal Sigma Altdorf & Stans AG
+3255446f55|Abteilungsleiter Gebäudeinstallation (m/w/d) 80-100%|Münchenstein|salessolution.ch GmbH
+3255414348|Abteilungsleiter Elektroengineering (m/w/d) 80-100%|Münchenstein|salessolution.ch GmbH
+3255416e4a|Bereichsleiter*in Metzgerei 80-100%|9240 Uzwil|Migros-Genossenschafts-Bund
+325541696e|Mandatsleiter Wirtschaftsprüfung, Nordwestschweiz|Nordwestschweiz|BlaCon GmbH
+3255355252|Apotheker/in als Geschäftsführer/in 60-100%|Apotheke & Drogerie Riburg, Möhlin|move and win AG
+325477486c|Gesamtleiter Baumanagement 80-100% (m/w/d)|Zürich Zurich|Onyx Circle AG
+325472554d|Fachbereichsleitung Pflege 80-100% (M/W/D)|Nidau|Impirio AG
+32546e7057|Abteilungsleiter Produktionsplanung & Steuerung (AVOR) (m/w/d) 100%|Ostschweiz|PETRAG HR AG
+3254626e66|Co-Bereichsleitung IT-Services (m/w) 80-100%|Bern|myitjob GmbH
+3254625379|Bereichsleiter Tiefbau und Infrastrukturbau|Zürich-West (ZH/AG)|Andreas Schraner Unternehmens- und Kaderberatung AG
+3254635051|Geschäftsführer/-in|Grossraum Zürich|Engineering Management Selection E.M.S. AG Bern
+3254614f37|Co-Abteilungsleitung|6340 Baar|news Personal AG
+3254574639|Direktor in Cybersecurity Technology & Transformation (w/m/d) 100%|Zürich|Aris Personalberatung GmbH
+3254574262|Quereinstieg Abteilungsleiter*in Fleisch/Fisch 50-100%|8879 Mels|Migros-Genossenschafts-Bund
+32544d4b58|Bereichsleiter/in Finanzen und Verwaltung|Region: Olten|Barock Job AG
+32544e4b41|Leiter Design & Services Hospitality, Mitglied der erweiterten Geschäftsleitung (w/m)|Zentralschweiz|Herzog Human Resources
+325447566d|Bereichsleiter Finanzen und Services (m/w/d)|Region Zürich|Nellen & Partner AG
+325449506a|Geschäftsführer (m/w/d)|Ostschweiz|BGP Executive & Specialist Recruiting
+325431474e|MITGLIED GL / GESAMTPROJEKTLEITER / BAUHERRENVERTRETUNG|Zürich|Kley Consulting
+32537a6b49|Abteilungsleiter (a)|Region Obwalden|Personal Sigma Altdorf & Stans AG
+32536a7537|Geschäftsführer Automobil|Schweiz|Gfeller Consulting & Partner AG
+3253663561|Bereichsleitung Wohnen 100% (m/w/d)|4125 Riehen|news Personal AG
+3253654e34|Bereichsleiter:in Lüftung 80-100%|Frauenfeld|Gabriell Simoni & Partner GmbH
+32534f3957|Polymechaniker CNC-Fräsen / Stv. Abteilungsleiter 100%|Liestal|punkt personal AG
+32534f7445|Geschäftsbereichsleiter:in Steuern|Nordwestschweiz|upConsult GmbH
+32534a3354|Co-Geschäftsführer|Zürich - Ostschweiz|advisca gmbh
+3253484642|Abteilungsleiter Stv. Herstellung Frischfleisch-Convenience (w,m)|Lyss|Foodjob AG
+325348414f|Bereichsleiter Service (m/w) - HLKKS|Basel|Rhy Personal AG
+3253396641|Projektleiter:in Elektroplanung im Hochbau / Stv. Geschäftsleitung|Zentralschweiz|e-selection AG
+3253306d73|Geschäftsführer Bauherrenvertretung & Baumanagement (m/w)|DEUTSCHSCHWEIZ|Kollhopp Consulting AG
+3252744357|Bereichsleiter Technik (m/w/d) 100 %|Sarganserland|Müntener & Thomas AG
+3252724d52|Abteilungsleiter Lüftungstechnik, Ostschweiz|Nordwestschweiz|BlaCon GmbH
+#gl2|W|page=4|headline=451 Jobs in der Websuche gefunden|count=100|next=5
+32526d4646|Abteilungsleiter (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+32526a7435|Co-Abteilungsleitung Architektur 90-100%|8580 Amriswil|Moser Stalleinrichtungen AG
+32526b4554|Bereichsleiter/in Altlasten & Umwelt|Kloten|Matthias Döll GmbH
+325267354a|Director CMC RA|Basel|headcount AG
+3252637242|CEO / Geschäftsleiter (a)|Zürich|Creative-Job GmbH
+3252593341|Verkaufsleiter/ Geschäftsführer Sanitärhandel|Schweiz|Gfeller Consulting & Partner AG
+3252576678|Abteilungsleiter Lüftung/Klima/Kälte (m/w/d) 100 %|Bern - Solothurn|CHRONOS Personalberatung GmbH
+3252574176|Abteilungsleitung Demenz|Aargau · Mittelland (AG, SO)|Swiss-Care-Company GmbH
+3252564e35|Bereichsleiter/in WOHNEN (80-100%)|Zentralschweiz|Alexander Gonzalez GmbH
+3252556579|Leitung Pflege / Mitglied der erweiterten Geschäftsleitung (m/w/d)|Region Luzern|Pharmy AG
+3252506b54|Bereichsleiter Schaltanlagenbau (m/w) - Gestalten Sie die Zukunft mit uns|Raum Zürich|Thomson Consulting AG
+3252506b62|Bereichsleiter Elektroinstallationen|Raum Zürichsee|Thomson Consulting AG
+3252445171|Bereichsleiter HLKS (m/w/d)|Bern|Medici & Sprecher AG
+3251705950|Malermeister / Mitglied GL (80-100%)|Zentralschweiz|Alexander Gonzalez GmbH
+3251536848|Abteilungsleiter/in Anästhesiepflege 80-100%|Region Zürichsee|Aposto Personal GmbH
+3251536835|Leitung Therapien / Mitglied Geschäftsleitung 80%-100%|Nordschweiz|Aposto Personal GmbH
+32514f4e32|Elektro-Spezialist als ABTEILUNGS-LEITER "Elektro-Werkstatt"|Oerlikon (Region)|Mooser & Partner AG Personalberatung
+325144774a|Abteilungsleiter (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+325144316e|Geschäftsführung/CEO (100 %) Nachfolge im Bauhauptgewerbe|Raum Zürich|sk consulting Unternehmensberatung im Personalmanagement
+3250566e32|Co-Fachbereichsleiter:in Umwelt (80-100%)|Bern|Next Work AG
+32504c7064|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld (w/m)|Zürich (Nord)|Mooser & Partner AG Personalberatung
+32504d4a37|Leiter:in Architektur & Mitglied der Geschäftsleitung|Bern|advisca gmbh
+3250445064|Geschäftsführer Fertigungs-, Produktionsfeld (m/w/d)|Obwalden|Persigo AG
+3250343571|Abteilungs- / Projektleiter (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+325034354d|Elektro-Projektleiter / Stv. Geschäftsleiter (a)|Region Uri|Personal Sigma Altdorf & Stans AG
+325032706e|Abteilungsleitung Demenz|Zürich|Vokus Personal AG
+324f776552|Fachbereichsleitung Demenz (50-80%) - Dipl. Pflegefachperson HF - Spitex Solothurn|Solothurn|Ehrbar Consulting GmbH (MediMatch)
+324f72776f|Abteilungsleitung Psychiatrie 80-100% (befristet für ein halbes Jahr)|Region Oberaargau|Careerplus SA
+324e587833|Abteilungsleitung Wohnen 80-100%|Zürich|Vokus Personal AG
+324e587835|Abteilungsleitung Wohnen|Zürich|Vokus Personal AG
+324e587834|Abteilungsleitung Wohnen|Zürich|Vokus Personal AG
+324e4b5366|Geschäftsführer|Ostschweiz|SOPAC AG
+324e455873|Abteilungsleiter Gesamtplanung (m/w/d)|Zürich|Hays (Schweiz) AG
+324e434776|Fachbereichsleiter Beiträge und Buchhaltung (m/w/d) 100% Festanstellung|Basel|CPS Personal AG
+324d713557|Selbständiger Niederlassungsleiter / Managing Partner (m/w/d)|Basel-Stadt, Ostschweiz, Schaffhausen, Zentralschweiz, Basel-Land|oprandi & partner ag
+324d676979|CO-Geschäftsführer Schreinerei 80% bis 100% Pensum|Zentralschweiz (UR / SZ / OW / NW / LU / ZG)|Ruepp Personalberatung GmbH
+324d676a31|STV - Geschäftsführer Innenausbau und Küchenbau|Zentralschweiz (UR / SZ / OW / NW / LU / ZG)|Ruepp Personalberatung GmbH
+324d59684b|Bereichsleiter Bauphysik und Akustik (m/w)|Zürich (Stadt) Chur|Knellwolf + Partner AG
+324d505835|Geschäftsführer/-in KMU|Raum Zürich|sk consulting Unternehmensberatung im Personalmanagement
+324d4e7262|Abteilungsleitung Gastroenterologie - Leitende Ärztin / Leitender Arzt (100%) - Region Zürich / Zürcher Unterland|Bülach|SuisseKasse GmbH
+324d4e7178|Bereichsleitung Normalpflege stationär (80-100%) / Region Zürich|Zürich|SuisseKasse GmbH
+324d4e4c51|Stv. Bereichsleitung Pflege & Betreuung 70-80%|Region Winterthur|VIVA Personal und Treuhand Schaffhausen GmbH
+324d385541|Abteilungsleiter/in Service Sanitär Festanstellung|Oberdorf NW|Chrampfcheibe Dommen Nadig AG
+324d354272|STV - Geschäftsführer innenausbau - Küchenbau|Zentralschweiz (UR / SZ / OW / NW / LU / ZG)|Ruepp Personalberatung GmbH
+324b5a3871|Abteilungsleiter/in technische Isolierungen(100%) ( Temporär )|Arisdorf BL|Soprak Personal AG
+324b4f4e65|Abteilungsleiter/in Baumeisterarbeiten(80% - 100%) ( Festanstellung )|3645 Gwatt|Soprak Personal AG
+324b4b364a|Bereichsleiter Bauphysik|Region Zürich|Arkadium AG
+324a424765|Geschäftsführung (80-100 %) Maurerarbeiten / Kundenabteilung|Raum Zürich|sk consulting Unternehmensberatung im Personalmanagement
+3249653459|Geschäftsführung Elektrotechnik|Schweiz|Gfeller Consulting & Partner AG
+3248755471|Personalberater / Bereichsleiter mit grossem Entwicklungspotenzial (m/w/d)|Zürich|Job Partner AG
+3247576150|Niederlassungsleiter:in Zürich (80-100%) und Mitglied der Geschäftsleitung|CH-5012 Schönenwerd|Pichler & Partner AG, Human Resources Solutions
+3247576151|Niederlassungsleiter:in Zug (80-100%) und Mitglied der Geschäftsleitung|CH-5012 Schönenwerd|Pichler & Partner AG, Human Resources Solutions
+3246575565|Treuhandexperte / Stv. Geschäftsleitung (a) 80-100% / MJ|Zentralschweiz|Lavoris Personal AG
+324655666a|Obergärtner als Bereichsleiter fürs Gartenunterhalt und Gartenbau (Team 6-10 Personen)|Pfäffikon SZ|Arbeitskraft AG
+3246464278|Abteilungs-/Projektleiter Spenglerei/Bedachungen (m/w/d)|Nidwalden|Persigo AG
+3245784144|Stationsleitung/ Abteilungsleitung (HF/DNII) - Dein Know-how als Einführungsverantwortliche/r zählt!|Zürich|MalFix GmbH
+32456d6c78|Bereichsleitung Geriatrie (100%) - mit Herz, Weitblick und Führungsstärke|Zürich|Carepartner GmbH
+3245686f6b|Projekt-CEO / Projektleiter (m/w) - Deine Vision. Dein Projekt. Deine Zukunft!|Zürich|MalFix GmbH
+324563635a|Abteilungsleiter/in Prozessengineering 100% (m/w/d)|Schwyz|Permjobs Sadiku
+3244546277|Bereichsleiter/-in Spezialreinigung (m/w/d)|St. Gallen|Swissteda GmbH
+3244344371|Bereichsleiterin / Bereichsleiter Pflege Neurorehabilitation (a) 100%|Region Zürichsee|Aposto Personal GmbH
+3244344373|Bereichsleiter/in Pflege 100% (Bettenabt. Tagesklinik inkl. Hebammen)|Region Zürichsee|Aposto Personal GmbH
+32436a4e6b|Bereichsleiter/-in Bau und Mitglied der Geschäftsleitung|Raum Zürich|sk consulting Unternehmensberatung im Personalmanagement
+3243527653|Stv. Bereichsleiter/in Tiefbau (m/w)|Region Zug|ZÜRCHER Consulting
+3243424131|Architekt/in als Gesamleiter/in / Projektleiter/in 80%-100%|Zürich|Real Personal Werner Blumer AG
+3242364c68|Radiologie Leitung / MTRA - Jobs (80-100%)|Kt. Zürich / Zug|Stecher Consulting
+3242326e63|LEITERIN "Finanzen und Dienste", Mitglied der Geschäftsleitung (m/w, 80 %)|Männedorf|Mooser & Partner AG Personalberatung
+324157706f|Bau-/Engineering: Suchen Sie den unternehmerischen Leader?|Raum Zürich|sk consulting Unternehmensberatung im Personalmanagement
+3241516c35|Geschäftsführer/-in Geschäftsstelle|Region Zürich|ZÜRCHER Consulting
+3239734b77|Chefarzt / Chefärztin Medizin (Geriatrie, Neurologie oder Notfallmedizin, Onkologie, Gastroenterologie) / Mitglied der Geschäftsleitung|Innerschwyz|Aposto Personal GmbH
+32386c5353|Bereichsleiter Dach (m/w/d) - Mitglied der Geschäftsleitung|Region Aarau|ZÜRCHER Consulting
+3238623463|Bauingenieur/in|Raum Basel|Basel Job AG
+3238506255|Team-/ Abteilungslead Spanienverkehre / Spedition 100%|Pratteln|punkt personal AG
+32384d7945|TreuhänderIn auf Expertenstufe mit Partnerpotential D/E|Zug Kanton|Schöpfer AG
+3238465177|Geschäftsführer*in|Region Basel|ZÜRCHER Consulting
+3238454555|Spontanbewerbung 40-100%|Frauenfeld|Gabriell Simoni & Partner GmbH
+3238313876|Mitglied Geschäftsleitung Treuhand (m/w/d) 60 - 100%|Luzern|Persigo AG
+3237727942|Abteilungsleiter Sanitär (m/w)|Region Zürich|ZÜRCHER Consulting
+3237696870|Abteilungsleiter/in Sanitär und Heizung|Region Aargau|ZÜRCHER Consulting
+3237534174|TreuhänderIn auf Expertenstufe mit Partnerpotential D/E|Zug Kanton|Schöpfer AG
+3237386f59|Chefärztin/Chefarzt Klinik Medizin und Mitglied der Geschäftsleitung|Zürichsee|Aposto Personal GmbH
+3236516651|Bereichsleiter/in Heizung / Kälte|Schweiz|Rechsteiner Partners AG
+32356a5258|Abteilungsleiter/in Beratung, Wasser/Abwasser|Region Aargau|ZÜRCHER Consulting
+3235667435|Bereichsleitung Pflegezentrum 80-100% (a)|Region Zürichsee|Aposto Personal GmbH
+3235564965|Bereichsleitung Pflege 80-100%|Region Zürich|Aposto Personal GmbH
+32354d354f|Abteilungsleitung Pflegezentrum 80-100%|Nordschweiz|Aposto Personal GmbH
+3235384330|Bereichsleiter/in ICT & Medizininformatik 80-100%|Ostschweiz|Aposto Personal GmbH
+32346c5053|Geschäftsführer Grosshandel|Schweiz|Rechsteiner Partners AG
+3234655868|Leitung Pflege und Betreuung und Mitglied der Geschäftsleitung Spitex 80-100%|Nordschweiz|Aposto Personal GmbH
+3234656232|Dipl. Bauingenieur/-in Bereichsleiter Tiefbau|Region Zug|ZÜRCHER Consulting
+3234657869|Pflegefachfrau/Pflegefachmann HF als Bereichsleitung Demenzpflege 80-100%|BE|Curavero Michèle Friedli
+3234506c49|Abteilungsleitung Pflege- und Demenzabteilung 80-100%|Zürich|Aposto Personal GmbH
+3234506c47|Leiter/-in Departement Pflege & MTTD und Mitglied der Geschäftsleitung (100%)|Nordschweiz|Aposto Personal GmbH
+3234495333|Mandatsleiter Treuhand zukünftiger Geschäftsführer|Zug Kanton|Schöpfer AG
+323337646f|Abteilungsleiter (m/w/d) (100%)|St.Gallen/ Appenzell|ibt Personal AG
+3232715041|MANAGING DIRECTOR, DE & EN, Gstaad 100%, Longterm, 40408|Gstaad Region|SDI Human Resources GmbH
+3231555246|Bauingenieur*in Abteilungsleiter*in Strassen- und Tiefbau|Deutschschweiz|TEAMGOLD AG
+31794b6c54|Managing Director, GM, Vice President, Geschäftsführer, Digitalisierung|Region Zürich (AG/SH/ZG/ZH)|Symbionix Management Consulting GmbH
+31756f436b|Abteilungsleiter CAD (m/w/d)|Region Basel|ZÜRCHER Consulting
+3175505a4e|Leiter/in Bereich Bahnbau (w/m)|Schweiz|Rechsteiner Partners AG
+#gl2|W|page=5|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #gl3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #gl3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #prod2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
@@ -436,4 +971,4 @@
 #service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=90|jobs=5165
+#END|pages=95|jobs=5695
