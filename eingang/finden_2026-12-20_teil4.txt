@@ -1444,19 +1444,104 @@
 3157374c47|Geschäftsführerin / Direktorin|CH-8048 Zürich|FineSkin Group AG
 3151516d59|Pädagogische Regionalleitung|CH-8002 Zürich|the kcc group ag
 314c6d6167|Steuerberater/in auf Stufe Senior Manager/Director|CH-6300 Zug|TAX EXPERT INTERNATIONAL AG
-#gl3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#prod2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#prod2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=99|jobs=6179
+#gl3|W|page=1|headline=164 Jobs in der Websuche gefunden|count=100|next=2
+3258366e4e|Chief Executive Officer (m/w/d) - Nahrungsmittelindustrie (ca. 2.000 MA, mittlerer dreistelliger Millionenumsatz, Schwerpunkt Private Label / Retail)|Großraum Sankt Gallen|Baumann Unternehmensberatung
+3258337076|Director Technology & Innovation (m/f)|Biel/Bienne|bfs consulting GmbH
+3258354f39|Direktorin / Direktor Pfäfers 80-100%|7312 Pfäfers|Psychiatrie St.Gallen
+3258324b6c|Gesamtleitung Stiftung Kronbühl 100 %|Wittenbach|PMS SCHÖNENBERGER AG
+325835546d|Geschäftsführer/in 80 - 100 % (a)*|Region Zug|Personal Sigma Schwyz AG
+3258357553|Chief Executive Officer - Nahrungsmittelindustrie|9000 Großraum Sankt Gallen|Baumann Unternehmensberatung
+3258353945|Geschäftsführer:in IT Managed Services|Zürich|swisselect ag
+3258324477|CEO 100 %|8570 Weinfelden|Wilhelm AG, Zürich
+3258325775|GeschäftsführerIn|Deutschschweiz|PermServ AG
+3258305959|Stadtschreiber und Vorsitzender der Geschäftsleitung (m/w)80% - 100%|5080 Aargau|Almo AG
+3258314334|Geschäftsführer:in 100% - Pflege verstehen. Wirtschaftlich denken. Zukunft gestalten.|Basel|PKS Personal AG
+3258315467|Geschäftsführer:in 100% - Pflege verstehen. Wirtschaftlich denken. Zukunft gestalten.|4410 Liestal|PKS Personal AG
+3258304d73|Geschäftsführer - Käserei & Lebensmittelproduktion 80-100% (m/w/d)|Marbach|FoodTechScout AG
+325831306a|Direktor:in - Gesundheitswesen|Dietlikon, ZH|Mercuri Urval AG
+3258315754|Geschäftsleiter/in Pflegeheime|St. Gallen · Ostschweiz / GR / FL|Swiss-Care-Company GmbH
+325779796c|Mandatsleiter/in Treuhand & Finanzwesen mit Perspektive auf die Geschäftsführung (80-100 %)|3800 Berner Oberland - Grossraum Bern|Jörg Lienert AG
+3257794475|Direktor:in Gletschergarten Luzern|6006 Luzern|Jörg Lienert AG
+3257794562|Verkaufsleiter / zukünftiger Geschäftsführer (m/w/d)|Bern|vaccari blaser & partner GmbH
+3257786d56|GeschäftsführerIn|Stadt Zürich/Zürichsee|PermServ AG
+325776706b|General Manager - Hotelmanager|3011 Bern, Berne|Hotelis SA
+3257783879|Geschäftsführung Departement Public Health / Institut für Pflegewissenschaft (80%)|4000 Basel|Universität Basel
+3257746f37|Co-Geschäftsführer - Energiesektor|Bern|Mercuri Urval AG
+3257756f53|Geschäftsleiter:in (alle) 100%|CH-8032 Zürich|ZÜRCHER Consulting
+3257756f51|Leiter:in Gebäudetechnik / Stv. Geschäftsleiter:in (alle) 100%|CH-8604 Volketswil|ZÜRCHER Consulting
+3257726e71|Regional Manager Retail (m/w/d)|Zürich|Michael Page
+3257724a77|Direktorin / Direktor Bürgerliches Waisenhaus Basel (100 %)|Basel|upConsult GmbH
+3257724a48|Co-Geschäftsführer (m/w/d) - Energiesektor|Bern|Mercuri Urval AG
+32576e3966|Geschäftsführer 100% permanent|Luzern|G&L Partner AG
+32576c654b|Geschäftsführer / Geschäftsführerin Hochbau 100%|Region Solothurn/Biel/Bern|EXPRESS PERSONAL AG
+32576c5741|Gebietsleiter-/in im Aussendienst 100% - Region Ostschweiz|9327 Tübach|Leomat AG
+32576d3049|Geschäftsführer:in / Mitglied der Geschäftsleitung|5000 Aarau|Keller Unternehmensberatung AG
+32576b6f32|Retail Area Manager - Premium Watches - Deutschschweiz|Kloten|Luxury Experts Sàrl
+325769334d|CEO, GeschäftsführerIn|3510 Konolfingen (BE)|PflegeHerz GmbH
+3257694974|Regional Managing Director Western Switzerland (a)|Deutschschweiz|NWS Executive Search AG
+3257683962|Director Systems Software (m/w/d)|Rapperswil-Jona|Hays (Schweiz) AG
+3257677933|Regionalleiter:in Projects Nordwest 100%|Lupfig und Pratteln|Human Relations GmbH
+3257686468|Director, Quality & QRP/FvP / Small Molecule Pharmaceuticals|Luzern, Hybrid|Swisslinx AG
+3257677930|Gebietsverantwortlicher Nord 100%|Ostschweiz|Human Relations GmbH
+325763594c|Geschäftsführerin / Geschäftsführer (65-80 %)|Schaffhausen, Schaffhausen (de), Schweiz|Extendis AG
+3257643274|Leiter:in Unternehmensführung|8006 Zürich|Wilhelm AG, Zürich
+32575a3271|Kita-Gesamtleitung 80 - 100%|8280 Kreuzlingen|KiTa HuKuGei
+3257555335|Regionalleiter Händlerbetreuung NFZ 100% (m/w)|8050 Zürich|Adecco
+325756637a|Geschäftsführer Elektroinstallateur mit Meisterprüfung. 100%|Aargau|Rent a person Beratungs AG
+3257574e67|Kochender Geschäftsführer 100%|CH-4600 Olten|Hotelis SA
+3257573673|General Manager|3011 Bern, Berne|Hotelis SA
+3257576877|Director Toxicology, Late-Stage Development & Commercial Assets|Zürich|headcount AG
+325757626f|Geschäftsführung 100%|CH-3004 Bern|Wilhelm AG, Zürich
+3257566351|Geschäftsführer Tief- und Strassenbau|Nordwestschweiz|Batterman Consulting Basel AG
+3257536b75|Geschäftsführer/in|Region Zürich|brefis personal ag
+3257536e64|Projekt-/Gesamtleiter/in Baumanagement 80-100 %|CH-8050 Zürich|Futuro Personal AG
+3257524f4e|Geschäftsführer/in|8575 Bürglen|Wilhelm AG, Zürich
+3257505557|Geschäftsleiter Food & Fresh Products 100%|9000 Region St. Gallen|ABS Personalberatung AG
+32574d5378|Geschäftsführer Porsche Zentrum Basel (m/w) 100%|CH-4142 Münchenstein|Batterman Consulting Basel AG
+32574e5731|Nachwuchs für die zukünftige Geschäftsführung|9608 Bütschwil-Ganterschwil|LAVEBA LANDI AG
+32574f3471|Geschäftsführer 100% (m/w/d)|St.Gallen|Universal-Job AG
+32574d7138|Geschäftsführung 100%|3000 Bern|Wilhelm AG, Zürich
+32574c6b4d|Regionalleiter:in Projects Nordwest 100%|CH-5200 Brugg AG|Eberle HR Consulting GmbH
+32574c6a73|Geschäftsführung, 80 - 100 %|CH-8640 Rapperswil SG|Jörg Lienert AG
+32574d7136|Geschäftsleiter:in|4528 Zuchwil|Wilhelm AG, Zürich
+32574a4e6d|Geschäftsführer/-in Elektrotechnik 80-100%|CH-4000 Nähe Basel|ProSearch
+32574c484b|Geschäftsführung, 80 - 100 %|8640 Rapperswil-Jona|Jörg Lienert AG
+32574c6549|Geschäftsleitung (m/w/d)|9326 Horn|Nellen & Partner AG
+3257477354|Geschäftsführer:in|Oberaargau|swisselect ag
+32574a3662|Regionalleiter:in Projects Nordwest 100%|Region Brugg|Human Relations GmbH
+3257487a6c|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld (w/m) 100%|CH-8600 Dübendorf|Mooser & Partner AG Personalberatung
+3257457557|Geschäftsführer:in (80 - 100%)|8253 Diessenhofen|Verein Soziale Dienste Untersee & Rhein
+3257466e69|Geschäftsführer Porsche Zentrum Basel 100%|4142 Münchenstein|Batterman Consulting Basel AG
+325746616a|Geschäftsführer Porsche Zentrum Basel (m/w) 100%|Nordwestschweiz|Batterman Consulting Basel AG
+3257467533|Global Head of Business Development Director Oligonucleotides|Switzerland|Phaidon International Group
+3257444844|INHABER / GESCHÄFTSFÜHRER im erweiterten Automobil-Umfeld 80-100%|CH-8600 Dübendorf|Mooser & Partner AG Personalberatung
+3257444763|Bauführer Hochbau (a) mit Weiterenwicklung zum Geschäftsleiter Stv.|Bern, Bern-Mittelland, Bern|Gi Group SA
+3257443449|Elektroprojektleiter mit Entwicklung zum Geschäftsführer (m/w/d) 100%|CH-4001 Basel|das team ag
+3257427939|Geschäftsführung Fassade / Standort Winterthur (80-100 %) - Hinterlüftete Fassaden / Aussenwärmedämmung|CH-8400 Winterthur|sk consulting Unternehmensberatung im Personalmanagement
+3257414949|Gesamt- und Projektleiter/in Architektur 80-100 %|Zürich|Futuro Personal AG
+325742444f|Geschäftsführung Fassade / Standort Winterthur - Hinterlüftete Fassaden / Aussenwärmedämmung 80-100%|CH-8400 Winterthur|sk consulting Unternehmensberatung im Personalmanagement
+3257387945|Geschäftsführer:in (80%)|9000 St. Gallen|INSOS Schweiz
+3257424c6a|Direktor - Vorsitzende/r der Geschäftsleitung 100%|CH-8302 Kloten|p4p consulting GmbH
+325739316c|Global HR Transformation Director|Zürich|HODEL CAREER CONSULTING
+3257415451|Geschäftsführung|6283 Baldegg|Jörg Lienert AG
+325741776e|Geschäftsführung 80-100%|6283 Baldegg|Jörg Lienert AG
+3257375177|Direktor - Vorsitzende/r der Geschäftsleitung|8302 Kloten|p4p consulting GmbH
+3257374963|Country Head of HR Switzerland (m/f/d) [80-100%]|8045 Zurich|The Adecco Group
+3257347862|Geschäftsführer Schweiz (m/w/d)|Region Zürich|Nellen & Partner AG
+3257316649|Geschäftsführerin / Geschäftsführer|Basel|upConsult GmbH
+325732486a|Co-Direktor (a)|3715 Adelboden|Adecco
+3257325338|Geschäftsführung EXIT Deutsche Schweiz (m/w/d)|Zürich|Mercuri Urval AG
+3256745a63|Senior Marketing Manager|Zug|headcount AG
+3256707441|Director Group Accounting & Consolidation (m/w)|Basel|Batterman Consulting Basel AG
+3256714c66|CEO / Vorsitz der Geschäftsleitung|3390 Wangen an der Aare|Jörg Lienert AG
+3256714642|Hörsystemakustiker*in & Area Manager Berner Oberland 100% (m/w/d)|Bern|salessolution.ch GmbH
+325671596f|CEO / Vorsitz der Geschäftsleitung|3390 Wangen an der Aare|Jörg Lienert AG
+325672555a|Geschäftsführung 80% - 100% (alle)|Ostschweiz|Impulse-Group GmbH
+3256723950|Regionalleiter Vertrieb100% mit technischer Ausrichtung|Solothurn|yellowshark AG
+32566f4f77|Geschäftsführer/in Filiale Strassen- und Tiefbau 100%|Winterthur|Futuro Personal AG
+32566f4e62|Geschäftsführer:in (80-100%)|Steinhausen|Futuro Personal AG
+32566b4150|Gesamtleiterin / bauprojektleiterin 80-100% (w/m/d)|Zürich|progress personal ag
+32566b4937|Geschäftsführer / betriebsleiter im holzgewerbe|Rheineck|progress personal ag
+32566b4930|Geschäftsführer / betriebsleiter im holzgewerbe|Rheineck|progress personal ag
+325668706c|Direktor:in|4000 Basel|Wilhelm AG, Zürich
+32565a5873|Stv. Geschäftsführung & Fachperson Interessenvertretung|Zürich|da professionals ag
