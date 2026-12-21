@@ -1,4 +1,4 @@
-#RUN|2026-12-21|05:12
+#RUN|2026-12-21|05:33
 #scm1|D|page=1|headline=19 Jobs gefunden|count=10|next=NONE
 325778586e|Business Development Director - Industrial AI & SaaS / Supply Chain & Manufacturing|Zürich|addexpert GmbH
 325778586e|Business Development Director - Industrial AI & SaaS / Supply Chain & Manufacturing|Zürich|addexpert GmbH

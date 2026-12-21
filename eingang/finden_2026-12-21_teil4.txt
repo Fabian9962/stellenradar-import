@@ -1522,19 +1522,3 @@
 325668706c|Direktor:in|4000 Basel|Wilhelm AG, Zürich
 3256584c59|Stv. Geschäftsführung & Fachperson Interessenvertretung 80-100%|Deutschschweiz|da professionals ag
 3256524f4f|Geschäftsführer (m/w) 100%|Nordwestschweiz|PETRAG HR AG
-#gl3|W|page=2|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#prod2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#prod2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=100|jobs=6196
