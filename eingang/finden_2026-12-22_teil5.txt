@@ -870,8 +870,466 @@
 3153636f77|Stv. Produktionsleiter (m/w)|Säuliamt Kanton Aargau|Arban Personal AG
 3151307a74|Standortleiter|Zürich - Nord|LAGE A AG
 314e505363|Leiter*in Niederlassung HLKS - für ein brillantes Ingenieurbüro|Deutschschweiz|TEAMGOLD AG
-#scm3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#scm3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#scm3|D|page=1|headline=437 Jobs gefunden|count=105|next=2
+324f733841|Leiter Verpackung und Logistik Berner Jura Nähe Biel bilingue Französisch Deutsch|Biel/Bienne (2503 Biel/Bienne)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32576d4e5a|Strategischer Einkäufer (m/w/d) - Supply Specialist NPI (m/w)|9469 Haag SG|Job 4 You AG
+32576f6653|VP Corporate IT|Zürich|Flowable AG
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+3257416339|Leiter Logistik und Verpackung Lebensmittelindustrie Bilingue FR DE Region Biel|Biel/Bienne (2502 Biel/Bienne)|das team ag
+324f733841|Leiter Verpackung und Logistik Berner Jura Nähe Biel bilingue Französisch Deutsch|Biel/Bienne (2503 Biel/Bienne)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32577a5747|Geschäftsführer*in Stv. (a) 80-100%|Luzern|Familie Wiesner Gastronomie AG
+32576d4e5a|Strategischer Einkäufer (m/w/d) - Supply Specialist NPI (m/w)|9469 Haag SG|Job 4 You AG
+3258376b62|Schwerpunktleiter:in Nachhaltiges Supply Chain Management und Mobilität (Professur) 80-100 %|Winterthur|ZHAW Zürcher Hochschule für Angewandte Wissenschaften
+3258376854|Manager of Supply Chain Management. 100%.|CH-4600 Olten|EAO AG
+3258384d38|Head of Internal Logistics 100%|CH-8340 Hinwil|Audi Motorsport AG
+3258383875|Vice President ICT Security m/w/d 80-100%|Bern|RUAG AG
+3258377958|Stv. Leiter Kundenberatung (w/m/d) 80 - 100%|5036 Oberentfelden|Raiffeisen Schweiz Genossenschaft
+3258386733|Leitung Logistik 80-100%|5452 Oberrohrdorf|Publicare AG
+3258386a62|Supply Chain Manager, Europe|2504 Biel|Precipart SA
+3258387652|Stellvertretende Leitung Bildung (Bildungsverantwortliche/r BBV, Dipl. Pflegefachfrau/-mann HF/FH) 60%-80%|CH-4900 Langenthal|Haslibrunnen AG
+324f6f546c|Stellvertretender Leiter Kundendienst 100%|Seedorf|Gipo AG
+325838634d|Stellvertretende Leitung Finanzverwaltung (60 - 100%).|CH-3066 Stettlen|Gemeinde Stettlen
+3258394f59|Vice President Global Customer Service|3098 Köniz|Freiburger Nachrichten AG
+3258394f4e|Stv. Geschäftsführer:in 80-100%|8304 Glattzentrum|Two Spice AG
+32576f6653|VP Corporate IT|Zürich|Flowable AG
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+3258333167|Stv. Geschäftsführer 100% - BRASSERIE SÜD|8021 Zürich|Candrian Hospitality Holding AG
+3258333174|Stv. Geschäftsführer 100% - CENTER BAR AND KITCHEN|8058 Kloten|Candrian Hospitality Holding AG
+3258326645|Stellvertretende Leitung Wohnen, 80-100%|4528 Zuchwil|Stiftung Solothurnisches Zentrum Oberwald
+3258326c30|Supply Chain Manager (all gender)|St. Margrethen|ALPLA Gesellschaft
+3258357962|Intelligence Officer: Analyst/-in Russland & Stellvertreter/in 80-100%|Bern, Schweiz|Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)
+3258353153|VP Milk Procurement & Agricultural Affairs 100% (w/m/d)|Root D4|HOCHDORF Swiss Nutrition AG
+325833524a|Head of Logistics|Therwil|SenTec AG
+3258324a5a|Head of Supply Chain|CH-8180 Bülach|TORMAX Schweiz AG
+3258324b77|Teamleiter*in Spedition/Logistik (100%)|CH-8355 Aadorf|GRESSEL AG
+325833726e|Verkaufsberater Haustechnik / Stv. Leiter Logistik (m/w/d) 100 %|Rothenburg|Stocker Stahl AG
+3258333161|Stv. Leiter Candrian Catering 100% - CATERING & EVENTS|8001 Zürich|Candrian Hospitality Holding AG
+3258354474|Supply Chain Performance Management & Analytics Lead|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
+3258345345|Stellvertretende Geschäftsleiterin (60 %)|Luzern|pomodoro. quartierladen gmbh
+3258357654|Vice President of Footwear Merchandising|Zürich, ZH|On AG
+3258334132|Stellv. Leiter/-in Hauswirtschaft 50-80%|Luzern|Hotel des Balances AG Luzern
+325831374a|Stv Leiter Fertigung|CH-9246 Niederbüren|Alurex Soleda AG
+3258307767|Projektleiter / Stv. Leiter Realisierung (w/m/d) 80-100%|CH-8820 Wädenswil|Uster AG, Planer + Architekten, Immobilientreuhänder
+32577a5778|Projektleiter/in Supply Chain (80-100%)|Knutwil|Mineralquelle Bad Knutwil AG
+32577a4e34|Stabschef*in / Vizedirektor*in Sonderpädagogik, 80 - 100%|CH-8048 Zürich|Stadt Zürich
+32577a4e43|Teamleiter:in Logistik - 100%|Luzern|Emmi Schweiz AG
+325830594f|(Senior) Manager * Einkauf & Supply Chain|CH-8050 Zürich|UNITY Schweiz AG
+3258305a32|Stabschef*in / Vizedirektor*in Sonderpädagogik, 80 - 100%|8002 Zürich|Stadt Zürich
+3258305341|Lead Supply Chain|CH-8005 Zürich|Flink Robotics AG
+3258316a68|End to End Supply Chain Planner|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
+32577a7635|2. Stv. Geschäftsführer:in (Rayonleiter:in Nonfood) 80-100%|Amriswil|Coop Genossenschaft
+3258306f6c|Junior Product & Supply Chain Specialist (m/f/d) 100%|Baar, ZG|Amplifon AG
+3257786658|Préposé/e à la protection des objets II et supp chef/fe de la sécurité des biens 80-100%|CH-3003 Berne|Kommando Cyber
+3257786a37|Stv. Leitung Pflege - Anästhesie 80-100%|CH-6340 Baar|Zuger Kantonsspital AG
+3257794171|Stv. Geschäftsführer 100% - FLOATING SPOON|8021 Zürich|Candrian Hospitality Holding AG
+3257796865|Supply Chain Manager 90-100%|Sempach, LU 6204<br/>|B. Braun Medical AG
+32577a4b65|Stv. Leitung Pflege - Anästhesie 100%|Baar|Zuger Kantonsspital AG
+3257786950|Senior Coverage Specialist|Zürich Prime Tower|DWS CH AG
+3257786866|Vice President or Senior Vice President, Markets & Underwriting, Property & Casualty|CH-8002 Zürich|Peak Reinsurance AG
+3257786865|Vice President or Senior Vice President, Underwriting, Property & Casualty|CH-8002 Zürich|Peak Reinsurance AG
+3257793541|VP, Marketing Actuary|CH-8002 Zürich|SCOR Services Switzerland AG
+3257765a6c|Head of Logistics|Therwil|SenTec AG
+3257765243|Leiter:in Logistik & Infrastruktur 100%|2540 Grenchen|VEBO Genossenschaft
+3257776f43|Deputy Head of Inductive Operations 100% Stv Produktionsleiter|Zürcher Oberland|Werap AG
+3257776b70|Stellvertretender Leiter Analytik & Qualitätskontrolle|4852 Rothrist|Schaerer Schlaepfer AG
+3257767537|Team leader Logistics (f/m/d)|Baden, Aargau|Hitachi Energy AG
+3257775834|Project Manager*in Supply Chain (w/m/d)|CH-4153 Reinach BL|Endress+Hauser
+3257775068|Stellvertretende Leitung Hotellerie 80-100 %|Uetikon am See|averecura ag
+3257775130|Leitung Logistik 100%|CH-3715 Adelboden|Mineralquellen Adelboden AG
+3257775352|VP, EMEA Government Affairs|Zurich|salesforce.com Sàrl
+325778304c|Vice President/Director - Treasury Sales Officer - Global Commercial Banking Sales, Global Payments Solutions, Zurich|CH-8002 Zürich|Bank of America
+3257776a73|Stv. Leiter:in Kundenberatung Retail 80 - 100 %|3800 Interlaken|Bank EKI Genossenschaft
+3257773467|VP, CUO MGA|CH-8002 Zürich|SCOR Services Switzerland AG
+3257746b39|Learning & Development Spezialist/in mit Funktion als stellvertretende Leitung|4600 Olten|Movis AG
+3257756431|Teamleader Logistique et Distribution 100% pour les régions Fribourg, Neuchâtel, Bienne et Delémont|2555 Brügg|Derendinger AG
+3257756450|Teamleader Logistique et Distribution 100% pour les régions Fribourg, Neuchâtel, Bienne et Delémont|2555 Brügg|Derendinger AG
+3257745a35|Stv. Geschäftsführer/in|Zürich|Prokanal GmbH
+3257754f72|Stellvertretende Leitung Langzeitpsychiatrie 100%|Hombrechtikon|averecura ag
+3257754e4e|Teamleader Logistique et Distribution (h/f/d) 100% pour les régions Fribourg, Neuchâtel, Bienne et Delémont|Brügg|Derendinger AG
+3257763166|Teamleader Logistique et Distribution 100% pour les régions Fribourg, Neuchâtel, Bienne et Delémont|2555 Brügg|Derendinger AG, Zweigniederlassung Dietlikon
+3257743573|Teamleiter Transport 100%|6014 Luzern|Debrunner Acifer AG
+3257703934|Sous-directeur/trice Dangers naturels et forêts|3063 Ittigen|Bundesamt für Umwelt (BAFU)
+325771644e|Business Consultant / Finance & Supply Chain expert / EMEA|CH-4123 Allschwil|Swiss Aviation Software AG
+3257715835|Stv. Leiter:in Finanzbuchhaltung / Fachexperte/Fachexpertin Finanzen 80 - 100%|Spital Interlaken|Spitäler Frutigen Meiringen Interlaken AG
+3257724936|Stellvertrende Leiterin / Stellvertretender Leiter Ertragsmanagement 100%|CH-4056 Basel|Universitäre Psychiatrische Kliniken Basel
+3257723248|Teamlead Transport Logistics 100%|Pratteln|Schweizer Salinen AG
+3257725374|Associate Director Business Development|6006 Luzern|Monte Rosa Investments AG
+3257714c46|2. Stv. Geschäftsführer:in (Verkäufer:in Frischprodukte Brot) -60%|Sulgen|Coop Genossenschaft
+3257704a77|Teamleiter Transport Regensdorf 100%|8105 Reggensdorf|Debrunner Acifer AG
+3257707671|Stellvertretende Leitung Gemeindeammann- und Betreibungsamt (100%)|CH-8630 Rüti ZH|Gemeinde Rüti (ZH)
+32576e3062|Stv. Leitung Service 100%|CH-5616 Meisterschwanden|Seerose AG
+32576d7352|Leiter:in Logistik & Hausdienst|3250 Lyss|Evolon AG
+32576f6358|Associate Director of Health Economics and Outcomes Research (HEOR)|CH-3014 Bern|CSL Behring AG
+32576f6563|Stv. Leiterin / Leiter IMCU/ AWR und Schmerzdienst (a) 80-100%|Bern|Hirslanden Bern AG
+32576f7058|Vizedirektor/-in Naturgefahren und Wald 100%|CH-3063 Ittigen|Bundesamt für Umwelt (BAFU)
+32576f7042|Vicedirettore/trice Pericoli naturali e foreste 100%|CH-3063 Ittigen|Bundesamt für Umwelt (BAFU)
+32576f736b|Learning & Development Spezialist/in mit Funktion als stellvertretende Leitung (80%)|CH-8005 Zürich|Movis AG
+32576e7662|Leitung Logistik & Versand 100%|CH-4537 Wiedlisbach|Rudolf Krenger AG
+32576f6b59|Vizedirektor/-in Naturgefahren und Wald 100%|Ittigen, Schweiz|Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)
+32576d6a44|Stv. Leitung Restauration 80% - 100%|8487 Rämismühle|ZENTRUM RÄMISMÜHLE
+325770306a|Stv. Leitung Pflege & Betreuung|3706 Leissigen (BE)|SOLVIVA Care AG
+32576c4663|Senior Specialist - Supply Planner, Footwear (FTC until 31 October 2027)|Zürich, ZH|On AG
+32576c495a|Technische/r Leiter/in (oder Stv.)|CH-6467 Schattdorf|Remec AG
+32576c4170|Junior Supply Chain Manager|3303 Jegenstorf|Interdiscount / microspot.ch, Division der Coop Genossenschaft
+32576c5853|Stv. Leitung Service Restaurant Seerose|CH-5616 Meisterschwanden|Seerose AG
+32576d555a|Leiter Supply Chain 100% (m/w/d)|CH-8304 Wallisellen|Reishauer AG
+32576c6e66|Stv.Geschäftsführer Tres Amigos Spreitenbach ab 01.01.2027 100%|CH-8957 Spreitenbach|Tres Amigos Mexican Bar und Restaurant (Dine & Drink GmbH)
+#scm3|D|page=2|headline=437 Jobs gefunden|count=104|next=3
+3257416339|Leiter Logistik und Verpackung Lebensmittelindustrie Bilingue FR DE Region Biel|Biel/Bienne (2502 Biel/Bienne)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32576f6653|VP Corporate IT|Zürich|Flowable AG
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+32576d444d|Stv. Leitung Buffet und hintere Dienste 80-100% (a)|Zürich Stadt|Restaurant Kronenhalle AG
+32576a5a65|Supply Chain Manager / Leiter AVOR & Einkauf 100%|2540 Grenchen|Mecaplex AG
+325769416d|Supply Chain Manager / Leiter AVOR & Einkauf 100% (m/w/d)|Grenchen|Glas Trösch AG
+3257694837|Stv. Leiter Betriebsunterhalt 100%|CH-4127 Birsfelden|Alterszentrum Birsfelden
+3257694a45|Junior Supply Chain Manager 80-100%|Jegenstorf|Interdiscount / microspot.ch, Division der Coop Genossenschaft
+32576a3844|Head of Supply Chain Switzerland & Estonia 100% (m/w/d)|Switzerland, Estonia|Acino Pharma AG
+3257696674|Vice President, Global Head of Vendor Partnerships & Governance|Basel (City)|Novartis AG
+3257666631|Stv. Leiter AVOR|6037 Root|Fredag, Zweigniederlassung der ORIOR Food AG
+3257675377|Stv. Leiterin / Stv. Leiter Elektrophysiologie (a) 80-100%|Zürich|Hirslanden AG
+325767535a|Stv. Leiterin / Leiter Notfall (a) 70-100%|Bern|Hirslanden Bern AG
+325767566a|Stv. Leiterin / Leiter Bettenabteilung, Schwerpunkt interdisziplinäre Chirurgie Privé (a) 80-100%|Zürich|Hirslanden AG
+3257675677|Stv. Leiterin / Leiter (a) OP Klinik Permanence, 80-100%|Bern|Hirslanden Bern AG
+325768344c|Stellvertretende:r Leiter:in Verpflegung|CH-3252 Worben|Junaris AG
+3257676e7a|Verkaufsberater Haustechnik / Stv. Leiter Logistik 100 %|6023 Rothenburg|Stocker Stahl AG
+3257686441|Mgr, Logistics|Lucerne|MSD Merck Sharp & Dohme AG
+3257684c69|Associate Director, Project Controls Manager (m/w/d) (80-100%)|Stein|Lonza AG
+3257674c45|Associate Director, International Value & Access, Oncology|Basel (City)|Novartis AG
+3257677539|Stv. Leiter/in Liegenschaftsbuchhaltung 80-100 % - Nicht verwalten. Mitgestalten|3072 Ostermundigen|Niederer AG mobil in immobilien
+3257665067|Leiter Logistik / Ersatzteillager 100%|CH-8902 Urdorf|Contena-Ochsner AG
+325764674a|Director of Supply Chain (m/w/d) 100 %|CH-2504 Biel/Bienne|CMSA Biel/Bienne SA
+3257636c53|Gestalter Werbetechnik als Stv. Leiter Beschriftungen (m/w/d) 80 - 100%|CH-4512 Bellach|Carrosserie HESS AG
+3257646178|Teamleiter*in Logistik Standort Waid, 80-100 %|CH-8055 Zürich|Stadtspital Zürich
+325764546b|Teamleiter*in Logistik Standort Waid, 80-100 %|CH-8048 Zürich|Stadt Zürich
+3257644966|Stellvertretende Leitung Empfang und Bistro 80-100%|Luzern|Hallenbad Luzern AG
+3257644978|Switzerland Senior Procurement & Supply Chain Specialist (m/f/d)|Baar, ZG|Amplifon AG
+325763486a|Leiter Logistik & Transport, 100% (a)|CH-6260 Reiden|F. Borner AG
+325761786f|Stv. Leiter Logistik & Verkaufsberater (m/w/d)|Rothenburg|Stocker Stahl AG
+3257613375|Stellvertretende:r Leiter:in Pflege Onkologie 80-100%|Thun Berne|Spital STS AG
+3257623865|Stv. Leitung AVOR/Lager/Logistik 100% (m/w/d)|8045 Zürich|Tasted Food AG
+3257617a62|2. Stv. Geschäftsführer:in (Rayonleiter:in Grundnahrungsmittel) 80-100%|Obfelden|Coop Genossenschaft
+32575a745a|Teamleiter Transport 100%|8105 Regensdorf|Debrunner Acifer AG
+3257616476|Stellvertretender Geschäftsführer|8952 Schlieren|Proretail AG
+3257596477|SCM Manager Traction Switzerland|Baden, Aargau|ABB Schweiz AG
+32575a3363|Klärwerkfachperson / Stv. Leitung ARA|CH-8700 Küsnacht ZH|Gemeinde Küsnacht (ZH)
+3257596e4d|Leiter Spedition (m/w/d) 100%|Büren an der Aare|Bigler AG Fleischwaren
+3257575339|Teamleiter Transport 100%|CH-8105 Regensdorf|Debrunner Bewetec AG
+3257575730|Betriebsleiter Werkstatt & Administration - Stv. Geschäftsführer 100%|CH-2543 Lengnau BE|American Automobile GmbH
+3257576d36|Stv. Leitung Schulverwaltung 100%|CH-8197 Rafz|Gemeinde Rafz
+3257584365|Vice President, Global Air Logistics Aerospace & Defence (m/f/d)|Schindellegi|Kühne + Nagel International AG
+3257574451|Stv. Leiter/in Gewächshaus 80-100%|CH-8600 Dübendorf|Beerstecher AG
+325756434f|Associate Director, Global Regulatory Affairs CMC Devices and Drug-Devices Combination Products|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
+3257577073|Vizepräsident/in für Stiftungsrat der Stiftung Guyerweg 2 - 3%|5000 Aarau|Stiftung Guyerweg, therapeutisches Wohnen für psychisch Behinderte
+325754364b|Associate Director, Performance Management, BIR|Baar|Biogen Switzerland AG
+325754567a|Teamleiter:in Logistik 80 - 100 %|Zollikofen|GEWA Stiftung für berufliche Integration
+3257534b55|Teamleiter:in Logistik 80-100%|Arbon Textilstrasse|JUMBO, Division der Coop Genossenschaft
+3257503832|Associate Director (m/f/x), Primary Packaging Specialist|CH-3014 Bern|CSL Behring AG
+3257513443|Teamleiter:in Logistik|Oberriet|NeoVac ATA AG
+32574d4f39|Stv. Teamleiter*in Logistik 80-100%|CH-8005 Zürich|Migros-Genossenschafts-Bund
+32574d4154|Dipl. Pflegefachperson HF/FH als Stv. Leitung Pflege 80-100%|CH-4528 Zuchwil|SPITEX ZOE GmbH
+32574d346b|Disponentin / Stv. Leiterin Disposition Bautransport in Hasle b. Burgdorf BE 100%|CH-3415 Hasle b. Burgdorf|Mittelland Transport AG
+32574d374c|Stv. Leiter/in Pflege, Pensum 80% - 100%|CH-5116 Schinznach Bad|Bad Schinznach AG
+32574a4954|VP, Therapeutic Area Safety Head, Neuroscience & Cardiopulmonary|Allschwil|Johnson & Johnson AG
+32574b796d|Stellvertretende Leitung Qualitätsmanagement / Qualitätssicherung|4313 Möhlin|Louis Ditzler AG
+32574c4b44|VP Milk Procurement & Agricultural Affairs 100% (w/m/d)|6281 Hochdorf|HOCHDORF Swiss Nutrition AG
+32574a4965|Stellvertretende/r Leiter/in Betreibungsamt 100 % (alle)|CH-5415 Nussbaumen|Gemeinde Obersiggenthal
+32574c3273|Stv. Teamleiter*in Logistik 80 - 100%|8005 Zürich|Genossenschaft Migros Zürich
+3257495a6b|Stv. Leiter Lager 100 %|CH-4613 Rickenbach SO|Zibatra Geschäftshaus AG
+325748384f|Dipl. Pflegefachperson HF/FH als Stv. Leitung Pflege 80-100%|4528 Zuchwil|SPITEX ZOE GmbH
+325749736c|Leiter:in Logistik 100 %|CH-5325 Leibstadt|Kuratle Group
+3257476f5a|2. Stv. Geschäftsführer:in -100%|Bern|Coop Genossenschaft
+325747646d|Stellvertretender Direktor (m/w) Per sofort oder nach Vereinbarung|Olten|Astoria Gastronomie AG
+3257494c47|Stv. Leiter Candrian Catering 100% - CATERING & EVENTS|CH-8001 Zürich|Candrian Hotels AG
+3257485a76|Lead Supply Manager (Basel, unbefristet)|Basel, Basel-City|F. Hoffmann-La Roche AG
+3257457338|Aspirant:in Stv. Geschäftsführer:in 80-100%|Unterägeri Chilematt|Coop Genossenschaft
+3257457337|Aspirant:in Stv. Geschäftsführer:in 80-100%|Zug|Coop Genossenschaft
+3257457333|Aspirant:in Stv. Geschäftsführer:in 80-100%|Buochs|Coop Genossenschaft
+3257457336|Aspirant:in Stv. Geschäftsführer:in 80-100%|Sarnen|Coop Genossenschaft
+3257437477|Stv. Geschäftsführung 100%|CH-8004 Zürich|Bindella Terra Vite Vita SA
+325743744a|Stv. Leitung Personal & Bildung 100%|CH-3600 Thun|Stiftung WiA - Wohnen im Alter
+3257416639|Stellvertretende*r Leiter*in Bäckerei (Tag-oder Nachtschicht)|Gams, Haagerstrasse 4|LAVEBA LANDI AG
+3257415463|Elektroprojektleiter Installa on / Dipl. Elektroinstalla ons- und Sicherheitsexperte / 60-100% (m/w) als Stv. Geschä sführer|CH-8583 Sulgen|Powerpro AG
+3257415a50|Customer Supply Chain Specialist 100%|CH-8890 Flums|Bartholet Ropeways AG
+3257396369|Leitung Lager & Logistik 80 - 100%|CH-6064 Kerns|Kernser Pasta AG
+3257425563|Stellvertretender Geschäftsleiter oder Assistent (m/w/d) 100%|CH-3172 Niederwangen b. Bern|BAUHAUS Fachcentren AG, Zweigniederlassung Niederwangen
+325741647a|Stv. Leitung KidzClub 100%|Mönchaltorf|Schule Mönchaltorf
+3257415a33|Stv. Leitung Rezeption 80% - 100%|3645 Gwatt (Thun)|Hauenstein Hotel Gruppe
+3257416e73|Internship - SCM Data Analysis - 6 months|Basel, BS, 4030|Jet Aviation AG
+3257413972|Stv. Leitung Rezeption80% - 100%|3645 Gwatt (Thun)|Deltapark AG
+3257397373|Stv. Leitung Schülerbetreuung KidzClub (Hort) 100%|CH-8617 Mönchaltorf|Gemeinde Mönchaltorf
+3257416261|Aspirant:in (Stv. Geschäftsführer:in) 80-100%|Region Luzern|Coop Genossenschaft
+3257364b79|Stv. Leiterin / Stv. Leiter Information / Telefonzentrale -80%|CH-8400 Winterthur|Kantonsspital Winterthur
+325733784d|Leiter:in Supply Chain|CH-9442 Berneck|Oertli-Instrumente AG
+3257356943|Catering-Mitarbeiter:in mit Stv.- Funktion 100-100%|Bern|Genossenschaft ZFV-Unternehmungen
+3257327771|Teamleitung & Stv. Leitung Pflege und Bereuung Dipl. Pflegefachperson HF/FH/DNII 80-100%|8952 Schlieren|TERTIANUM AG
+3257354748|Vice President, Regulatory Affairs - CMC Large Molecule and Device Quality & Regulatory|Zurich|MSD Merck Sharp & Dohme AG
+3257354a76|Stv. Leiterin / Stv. Leiter Information / Telefonzentrale|8401 Winterthur|Kantonsspital Winterthur
+3257303833|Associate Director, Engineering Excellence 100%|CH-8212 Neuhausen am Rheinfall|Tyco Fire & Security GmbH
+3257316978|BAULEITER:IN / gesucht per sofort oder nach Vereinbarung MIT POTENTIAL STV. LEITER AUSFÜHRUNG Arbeitspensum 80-100%|CH-8400 Winterthur|Baumgartner Partner Architekten AG
+325731384a|Stv. Leiter Nachtreinigung|Root, LU|Fredag AG
+3257326c39|Associate Director, Study Site Engagement|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
+32567a5756|Associate Director, Engineering Excellence|Schaffhausen, Neuhausen|Johnson Controls
+325679475a|Associate Director Clinical Pharmacology|CH-4123 Allschwil|Alentis Therapeutics AG
+3256796b41|Teamleiter Logistik und Disposition (m/w/d) 100%|CH-4127 Birsfelden|RUBAG, Rollmaterial- & Baumaschinen AG
+3256745873|Teamleiter Logistik 100% (m/w/d)|CH-4614 Hägendorf|F. Murpf Handels AG
+3256745a58|Team Lead (m/f/d) Project Management, Operations & Supply Chain|Heerbrugg|Leica Geosystems AG
+3256746b5a|Teamleiter Logistik 100%|5464 Rümikon|F. Murpf AG, Transporte und Logistik
+3256714855|PRODUKTIONSSUPPORT TECHNIK UND PROZESSE / STV. LEITUNG PRODUKTION (60-100%)|CH-3415 Hasle b. Burgdorf|Phytomed AG
+3256714854|TEAMLEITUNG LOGISTIK (100 %)|CH-3415 Hasle b. Burgdorf|Phytomed AG
+3256715975|Teamleiter Logistik 100% (m/w/d)|CH-4614 Hägendorf|F. Murpf AG, Transporte und Logistik
+3256725343|Nachwuchskraft als Abteilungsleiter:in Logistik -100%|CH-6210 Sursee|OTTO'S AG
+#scm3|D|page=3|headline=437 Jobs gefunden|count=104|next=4
+324f733841|Leiter Verpackung und Logistik Berner Jura Nähe Biel bilingue Französisch Deutsch|Biel/Bienne (2503 Biel/Bienne)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32576f6653|VP Corporate IT|Zürich|Flowable AG
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+325671496c|Teamleiter/in mit VBV-Zertifizierung 100%|CH-6039 Root|Fähndrich Finanz GmbH
+3256715876|Stellvertretende Leitung oder Gruppenleitung|Niederbipp|Chelona GmbH
+325672536b|GCP Inspection Lead, EMEA, Associate Director|CH-4051 Basel|BeOne Medicines AG
+3256725342|Stv. Abteilungsleiter:in Logistik -100%|CH-6210 Sursee|OTTO'S AG
+3256727347|Associate Director, Global Regulatory Affairs, Advertising and Promotion|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
+32566b7658|Stellvertretender Geschäftsleiter oder Assistent 100%|3172 Niederwangen|BAUHAUS Fachcentren AG
+32566c7431|Associate Director, GE Life Cycle Engineering (m/w/d) (80%-100%)|Basel|Lonza AG
+32566d437a|Senior Coverage Specialist|Zurich|Deutsche Bank (Schweiz) AG
+3256693450|Dipl. Pflegefachperson HF/FH als Stv. Leitung Pflege|CH-8304 Wallisellen|Spitex Easy Care GmbH
+325669504e|Stationsleitung / Stellvertretende Leitung Pflegedienst|CH-8280 Kreuzlingen|Klinik Seeschau AG
+3256653471|Stv. Leiter AVOR|Root, LU|Fredag AG
+3256634638|Stv. Leiter/in OP 60%|3013 Bern|Hirslanden Bern AG
+3256634579|Stv. Leitung Notfall Permanence , 80-100%|3018 Bern|Hirslanden Bern AG
+3256634b46|Apotheker: in 20-30%|4055 Basel|Baselstädtischer Apotheker-Verband
+3256617356|VP, Medicine Development Leader, Oncology - GI|Zug|GlaxoSmithKline AG
+32565a6548|Stv. Leitung Küche m/w/d 80 %|CH-8260 Stein am Rhein|Alterszentrum Stein am Rhein
+325656324c|Teamleiter:in Logistik / Stv. Abteilungsleiter:in Logistik 100%|9430 St. Margrethen|Stadler Rail Group
+3256544c55|Stellvertretende Leitung Qualitäts- management/Qualitätssicherung (80-100 %)|CH-4313 Möhlin|Louis Ditzler AG
+325651415a|Stv. Leiter/in Fort- und Weiterbildung|CH-9200 Gossau SG|Rettung St.Gallen
+325652476f|Kundendienstberater/in Reparatur & Service / Stv. Leiter Reparaturcenter (80-100 %)|CH-4900 Langenthal|Calag Carrosserie Langenthal AG
+32564e504b|VP - Medical Science and Strategy - Cardiovscular|Remote|Thermo Fisher Scientific (Schweiz) AG
+32564b4759|Gärtner/in / Stv. Leiter/in Friedhof 100%|CH-2540 Grenchen|Stadt Grenchen
+3256486159|Abteilungsleiter Logistik 100% Arbeitsbeginn: 2:00 Uhr|CH-5415 Nussbaumen AG|Bäckerei-Konditorei Frei AG
+3256486676|Stv. Leitung AVOR/Lager/Logistik 100% (m/w/d)|CH-8045 Zürich|Tasted Food AG
+3256477162|Stv. Leiter Golf Shop 70%-90% (m/w/i)|CH-7310 Bad Ragaz|Grand Resort Bad Ragaz AG
+3256493377|Global Publications Lead, Immunology|Switzerland|Takeda Pharmaceuticals International AG
+3256493647|Vice President, Global Advisory Services|Basel|IQVIA AG
+3256453242|Associate Director, Plant (Black) Utilities (m/w/d) (80-100%)|Basel|Lonza AG
+325643794c|Stv. Leiterin/Leiter Ergotherapie/Physiotherapie Altersmedizin & Rehabilitation|4101 Bruderholz|Kantonsspital Baselland
+3256425634|Stv. Leiterin/Leiter Ergotherapie/Physiotherapie Altersmedizin & Rehabilitation (a)80-100%|Bruderholz|Kantonsspital Baselland
+3256444549|Senior VP Originator / Relationship Manager - Germany International coverage (f/m/x)|Zurich|Deutsche Bank (Schweiz) AG
+3256375136|Abteilungsleiter:in Logistik (100%)|Hinwil|BELIMO Automation AG
+3256316d49|Associate Director, Health Technology Assessment Operations|CH-4051 Basel|BeOne Medicines AG
+3256344235|Associate Director, Statistical Programming (w/m/d) 100%|CH-8152 Glattbrugg|CSL Behring AG
+32557a7568|Stellvertretende Leitung Hotellerie 100% mit Zusatzfunktion als Berufsbildner|9000 St. Gallen|Gemeinnützige und Hilfs-Gesellschaft der Stadt St. Gallen
+32557a3666|Vizedirektor (a) mit Verantwortung F&B|Weggis|Hospitality Visions Lake Lucerne AG
+32557a6370|Wohngruppenleitung und Stv. Leitung Pflege und Betreuung 80-100 %|9000 St. Gallen|Gemeinnützige und Hilfs-Gesellschaft der Stadt St. Gallen
+32557a6a61|Stellvertretende Leitung OperAvenir (m/w/d) Beschäftigung 100%|CH-4051 Basel|Theatergenossenschaft Basel
+3256304c71|Associate Director Ethics & Compliance|Switzerland - Remote|argenx Switzerland SA
+3255743357|Associate Director, Good Clinical Practice (GCP) Audits and Inspections|CH-4051 Basel|BeOne Medicines AG
+32556e3737|Associate Director; Global Value & Access; Hematology|CH-4051 Basel|BeOne Medicines AG
+32556a4b48|Global Product Lifecycle Supply Chain Manager - Electronics (f/m/d) - 100%|CH-8408 Winterthur|Kistler Instrumente AG
+3255646167|Leiter Logistik (100%)|Rümlang|Hugo Peters Inneneinrichtungen AG
+3255625259|LKW-Mechatroniker*in & Stv. Leiter*in Betriebsgarage 80 - 100%|3321 Urtenen-Schönbühl|Genossenschaft Migros Aare
+325563774a|Stv. Leitung Reinigung FEWO (w/m)|CH-3715 Adelboden|Schönegg Apartments AG
+3255625257|Teamleiter*in Logistik 80 - 100%|6036 Dierikon|Genossenschaft Migros Luzern, in Dierikon
+3255526951|Global Supply Chain Specialist 80-100% (m/w/d)|CH-9230 Flawil|Büchi Labortechnik AG
+325554416d|Associate Director, Global Value & Access, Hematology|CH-4051 Basel|BeOne Medicines AG
+325554316d|Stellvertretende:r Leiter:in Stewarding|CH 4058 Basel|Wassermann&Company AG
+325552505a|Leitung Einsatzzentrale & Logistik|CH-8006 Zürich|SOS Ärzte Turicum AG
+3255453465|Senior Management Consultant (m/f/d) in Supply Chain Planning|CH-8002 Zürich|Implement Consulting Group AG
+3255454930|Associate Director/ Director DMPK Project Leader|Basel, CH, Tech Park HB-C|Serac Biosciences AG
+325541464c|Teamleiter (a) 100%|Altishofen|Galliker Transport AG
+3255434861|Leitung Sach- und Fachbearbeitung oder eine Stellvertretende Leitung Sach- und Fachbearbeitung (80-100%)|CH-8707 Uetikon am See|Zweckverband Kindes- und Erwachsenenschutz Bezirk Meilen
+3255436d47|Vice President - Oncology Clinical Development, Disease Area Head- Hematology|Baar|GlaxoSmithKline AG
+3255374874|Drogistin / Stv.-Kurs (w/m/d)|8304 Wallisellen|Müller Handels AG Schweiz
+325536596e|Stv. Geschäftsführer:in Interlaken und Jungfrau-Region 80-100%|Bern|Coop Genossenschaft
+3255315577|Teamleiter / In Logistik und Services 100%|CH-8400 Winterthur|Büro Schoch Werkhaus AG
+3254713670|Associate Director / Director, Biology - Targeted Protein Degradation|Basel, CH, Tech Park HB-C|Serac Biosciences AG
+3254714176|Stv. Leiter/-in Heizung & Sanitär|CH-4800 Zofingen|StWZ Energie AG
+3254624372|Silochef/-in / Stv. Geschäftsführer/-in 100%|Busswil|Getreidezentrum Busswil
+3254595a68|Stv. Leiter Produktion Holzbau (m/w/d) 100%|CH-9466 Sennwald|Alpiger Holzbau AG
+3254535835|Stv. Leiter/in Verkaufsinnendienst - Mitarbeiter/in Verkaufsinnendienst (M/W) / Weisslingen (ZH) / 80-100%|CH-8484 Weisslingen|PlotFactory AG
+3254535543|Management Consultants in Supply Chain Planning (m/f/d) - Graduates 2027|CH-8002 Zürich|Implement Consulting Group AG
+325452764a|Vizedirektor - Operations (m/w) 100%|CH-6003 Luzern|Astoria-Betriebs AG
+325442614b|Vice President, Medical - IBD|Remote|Numab Therapeutics AG
+3254366b68|Translational Medicine Director/Associate*- Cardiovascular & Metabolic|Basel (City)|Novartis AG
+3253713048|Stv. Leitung Veranstaltungstechnik / Veranstaltungsbegleitung 50 %|Suhr|Bärenmatte Kultur- und Kongresszentrum
+32536e7a50|Principal Scientist/ (Associate) Director, Medicinal Chemistry|Basel, CH, Tech Park HB-C|Serac Biosciences AG
+32535a5075|Chief Revenue Officer (CRO)|Zürich|KUORI GmbH
+32534c6555|Stv. Leitung Bad & Sauna (m/w/d) 100%|CH-4133 Pratteln|aquabasilea AG
+3253385468|Stellvertretender Leiter Bau/HLKKS (m/w/d)|CH-5605 Dottikon|Dottikon Exclusive Synthesis AG
+32526f5079|Procurement & Supply Chain Spec. 100% (w/m/d) Bubikon|Bubikon, Zurich|Acutronic Schweiz AG
+32526a4874|Chef Logistik|Jegenstorf|Bevölkerungsschutz Grauholz Nord
+3252446755|Technischer Allrounder / Stv. Geschäftsführung|CH-8136 Gattikon|Home and Green GmbH
+325170626e|Stv. Leiter/in Pflege|CH-5116 Schinznach Bad|Bad Schinznach AG
+3251554364|Stellenbeschreibung: Stellvertretende/r Geschäftsführer/in (Gastronomie) (w/m/d) 100%|CH-3005 Bern|Restaurant Kirchenfeld
+32514c5053|Stellvertretender Leiter Produktion|CH-8608 Bubikon|Minnig Metzgerei AG
+3251493941|Teamleader Logistics (w/m/d) 80 - 100%|5610 Wohlen|Digitec Galaxus AG
+3250525461|Quality Specialist (m/f/d), (80-100%)|CH-5400 Baden|Accelleron Industries AG
+3250504f31|Stellvertretende/r Leiter/in Werkstatt und Vorfabrikation|St. Gallen|Hälg Group
+3250463345|Leiter/in Projekte und Verfahren 80 -100 % als Stellvertreter/in des Geschäftsführers|CH-5000 Aarau|Abwasserverband Aarau und Umgebung
+324f6f7634|Supply Chain Specialist|Schachen LU|SIGA AG
+324f656156|Stellvertretende Leitung Wohnbereich für den psychogeriatrischen Bereich (80 - 100%)|Basel|Bethesda Alterszentren AG
+324e654c4c|Teamleiter:in Logistik Leergutzentrale -100%|Verteilzentrale Bern-Brünnen|Coop Genossenschaft
+324e647448|Stv. Leiter Einkauf (m/w/d) 100%|CH-4512 Bellach|Carrosserie HESS AG
+324a7a5164|Stv. Leiter/in Staudenproduktion 80 - 100%|CH-4665 Oftringen|Haller AG
+3248775375|Praktikant Werkstudent|CH-8001 Zürich|Soltar AG
+32476c616b|TelefonistIn/DisponentIn 80-100%|dieci Solothurn|Dieci AG
+3243416a4d|Projektleitung Lüftung / Klima / Kälte - Stv. Geschäftsführer|CH-8952 Schlieren|Wälchli Lüftung / Klima AG
+3241635331|Spontanbewerbung|Dübendorf|Familie Wiesner Gastronomie AG
+3239633033|Corporate Vice President, Global Medical Affairs, Rare Disease|Zürich|Novo Nordisk Health Care AG
+3239627971|Manager - Supply Chain Transformation in Product Lifecycle Management|Zürich|Ernst & Young AG
+3239627a4d|Supply Chain Manager|Altstätten SG|Brav Switzerland AG
+323879456a|TelefonistIn für Wochenendeinsätze|dieci Zug-Baar|Dieci AG
+3238794569|TelefonistIn/DisponentIn 80-100%|dieci Zürich Hardbrücke|Dieci AG
+3238794567|Allrounder 100%|dieci Olten-Aarburg|Dieci AG
+3235677151|Auto- Mechaniker / Mechatroniker / Diagnostiker 100% (w/m) als Werkstattleiter, Stv. Geschäftsführer|Balsthal|Garage Falkenstein AG
+323061327a|Top Hairstylist/-in 100% als Stellvertretende Geschäftsführer/-in|CH-8008 Zürich|Coiffure Miracolo GmbH
+3177615251|Vikar:in / Stellvertreter:in|CH-8422 Pfungen|Schule Pfungen
+#scm3|D|page=4|headline=437 Jobs gefunden|count=5|next=NONE
+3257416339|Leiter Logistik und Verpackung Lebensmittelindustrie Bilingue FR DE Region Biel|Biel/Bienne (2502 Biel/Bienne)|das team ag
+3257453238|Betriebsassistent / Stv. Geschäftsführung 100 % (a)|3011 Bern|Adecco
+32576d4e5a|Strategischer Einkäufer (m/w/d) - Supply Specialist NPI (m/w)|9469 Haag SG|Job 4 You AG
+325755356e|Lead - D365 Functional Consultant (Supply Chain)|Zürich|On AG
+3170744f75|Teamleiter Lager/Logistik (f/m/d)|CH-4058 Basel|Celonic AG
+#scm3|W|page=1|headline=136 Jobs in der Websuche gefunden|count=100|next=2
+3258377748|Leiter Logistik (m/w/d) Ref: BJ942581|4900 Langenthal, Bern|ALMAAS Personal Consulting GmbH
+3258366473|Lead IT Auditor Manager Bank VP|Zürich|Coni & Partner AG
+3258327179|Front Office Leader & StV. Direktion - 80 bis 100 %|Oberägeri|salessolution.ch GmbH
+3258354e72|Teamleiter*in Spedition/Logistik 50-100%|8355 Aadorf|GRESSEL AG
+3258325057|Stv. Leitung 40%|Region Oberthurgau|colori Familienergänzende Betreuung Erlen
+3258327554|Head Supply Chain|Ostschweiz|da professionals ag
+325830444a|Stellvertretender Leiter Kommissionierung (m/w/d) Ref: BJ942581|4702 Oensingen, Solothurn|ALMAAS Personal Consulting GmbH
+3258316234|Teamleiter Logistik (m/w/d) 100%|CH-5325 Leibstadt|staff.ch Basel GmbH, Reinach
+3258315a45|Head Supply Chain 80-100%|Deutschschweiz|da professionals ag
+3257786d4c|Stv. Leitung Gastronomie|Stadt Zürich/Zürichsee|PermServ AG
+325778674a|Senior Account Manager|Region Zürich|kessler.vogler gmbh human capital management
+3257773577|Stellvertretender Leiter Kundendienst 100% (m/w/d)|Seedorf|salessolution.ch GmbH
+325775564e|Teamleiter Logistik 100% (m/w/d)|Rapperswil|Universal-Job AG
+3257754b77|Leiter (a) Einkauf / SCM / Logistik|Basel|persona service AG
+3257735443|Koch:Köchin mit Zusatzfunktion Stv. Geschäftsführer:in|8406 8406 Winterthur|Coop Genossenschaft
+3257703342|Leiter:in Wareneingang|9245 Oberbüren|Swiss Household Services AG
+3257714f72|Leiter Supply Management w/m/d|Schlieren (ZH)|Logjob AG
+3257714f6d|Leiter Supply Chain Management w/m/d|St. Galler Rheintal|Logjob AG
+3257705076|Stellvertretende Leitung Gemeindeammann- und Betreibungsamt (100%)|Rüti (ZH)|Steinmann & Partner GmbH
+32576c6241|VP Engineering & Development, Mitglied der Geschäftsleitung|Ostschweiz|Batterman Consulting Basel AG
+32576d4d79|Supply Chain Planning Director|Basel|EMEA Recruitment GmbH
+32576a7674|Leiter Lager & Logistik (m/w/d)|Zürich|Universal-Job AG
+32576b644e|Supply Chain Manager|Zürich|Gunia Consulting GmbH
+32576b4178|Chef d'équipe logisitque (m/w)|Region Bern|exedra ag
+3257674d36|Stellvertretende Leitung Empfang und Bistro 80-100%|Luzern|salessolution.ch GmbH
+3257685250|SAP Business Application Specialist - Supply Chain / Logistik (m/w/d)|Oftringen|Tempobrain AG
+3257663467|stv. Leiter/in Automation 100%|Schmerikon|Universal-Job AG
+3257653569|stv. Leiter/in Automation 100%|Uznach|Universal-Job AG
+3257644870|Stv. Leiter in der Instandhaltung 100% (m/w/d)|Luzern|Universal-Job AG
+3257617772|Stv. Leiter (a) AVOR 100 % - Produktionsplanung, SAP PP & zukünftige Bereichsleitung|Root LU|Work4you AG
+3257613652|Teamleiter Transport (w/m) 100%|8105 Regensdorf|Debrunner Koenig AG
+3257617770|Stv. Leiter (a) Nachtreinigung 100 % - Industriereinigung, Hygiene & Teamführung|Root LU|Work4you AG
+3257597977|Stv. Leiter Montage & Service (a)|6312 Steinhausen|Personal Knobel AG
+3257596775|Operativer Leiter Warenaufbereitung & Logistik 100% (m/w/d)|Dällikon|FoodTechScout AG
+32575a4579|Teamleiter/in Lager & Logistik 100%|CH-9403 Goldach|Trio Personalconsulting GmbH
+3257554938|Stellvertretender Leiter Produktion 100% (m/w/d)|Zürcher Oberland|Universal-Job AG
+3257575174|Sanitärinstallateur (a) als Logistikverantwortlicher 100 % - Lager & Disposition|CH-9542 Münchwilen|Work4you AG
+325753355a|Stv. Leiter in der Instandhaltung 100% (m/w/d)|Luzern|Universal-Job AG
+3257547a54|Logistikleiter 100% (m/w/d)|Fricktal|Universal-Job AG
+3257534c6a|Head of Logistics 100% (a)|Stäfa (ZH)|Consult & Pepper AG
+3257527434|Spezialist Einkauf & Supply Chain 100% (m/w/d)|Bubikon|Universal-Job AG
+325752346c|Logistikleiter (m/w/d)|7320 Sargans|Adecco
+3257514e69|Stv. Leiter Bettenabteilung, Schwerpunkt interdisziplinäre Chirurgie Privé (w/m/d) 80 - 100%|Zürich|Aris Personalberatung GmbH
+3257505077|Teamleiter:in Pflege mit Stv. Leitung Pflege und Betreuung 80 - 100 % Pensum|Muri|salessolution.ch GmbH
+3257516242|SAP Supply Chain Business Analyst (100%)|Bubendorf|FFI Advisory GmbH
+32574d444c|Logistikleiter:in 80-100%|CH-3005 Bern|swisselect ag
+32574d306b|Leiter Produktion und Logistik (m/w/d) 100%|CH-8197 Rafz|Flexsis SA
+32574f5878|Stv. Leiterin / Leiter Bettenabteilung - Interdisziplinäre Chirurgie Privatstation (m/w/d)|Region Zürich|Pharmy AG
+32574f344b|Leiter Logistik 100% (m/w/d)|Leibstadt|Universal-Job AG
+32574f3449|Teamleiter Logistik 100% (m/w/d)|Solothurn|Universal-Job AG
+32574f3444|Stellvertretende Leitung Pflegedienst 70 - 100% (m/w/d)|Bern|Universal-Job AG
+32574c6476|STATIONSLEITUNG / STELLVERTETENDE LEITUNG PFLEGEDIENST 90-100%|8280 Kreuzlingen|Klinik Seeschau AG
+3257495971|Logistiker/in Leiter Lager & Logistik 80 - 100%|CH-8422 Pfungen|Stellentreff Winterthur AG
+3257494e5a|Leiter Produktion und Logistik 100%|CH-8197 Rafz|Flexsis SA
+3257497879|Logistiker/in Leiter Lager & Logistik 80 - 100%|CH-8422 Pfungen|Fachkraft.ch GmbH
+3257457949|Leiter:in Logistik 100%|Jurasüdfuss|swisselect ag
+325678745a|Nah am Bett, stark im Team - Stv. Leitung Pflege 60-100 %|Berner Oberland|Careerplus SA
+3256787474|Produktionsplaner / Supply Chain Specialist (a)|Bern|PRIMARIS Personalberatung AG
+3256793878|Leiter Logistik|Langenthal|XOWA Personal GmbH
+32567a5738|Teamleiter Logistik (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+32566e4e65|Stellvertretende Leiterin des MPA-Teams|8032 Zürich|news Personal AG
+32566f4b6d|Projektleiter / Stv. Leiter Realisierung 100%|Wädenswil|Futuro Personal AG
+32566f6a4c|INITIATIVBEWERBUNG (a) Einkauf / Supply Chain|8808 Pfäffikon SZ|Personal Knobel AG
+32566d3759|Leiter Logistik (w/m)100%|Ostschweiz / Zürich / Deutschschweiz|asso jobs gmbh
+32566b5468|Stv. leiterin pflege psychiatrie & psychosomatik, teilzeit 80 - 90% (m/w/d)|St. Gallen|progress personal ag
+32566b4f37|Elektroingenieur für den schaltanlagen- und steuerungsbau / stv. geschäftsführer, 80-100% (w/m/d)|Wil|progress personal ag
+32566b5139|Stellvertretende leiterin pflege in der neurologischen rehabilitation, 80-100% (m/w/d)|Rapperswil|progress personal ag
+32566d374d|Leiter Supply Chain Management (w/m)100%|Ostschweiz|asso jobs gmbh
+325668656f|SAP Business Analyst - Handelsprozesse & Supply Chain (80-100%)|Basel|FFI Advisory GmbH
+3256697363|Leiter:in Logistik 100%|9400 Rorschach|HPV Rorschach
+3256696b4e|Teamleiter (m/w/d)|Region Luzern|mrm People AG
+32565a7752|Logistikleiter/in|8302 Kloten|Vistoria Group
+3256586d63|Konstrukteur / Stv. Leiter Konstruktion (m/w/d) 100 %|4144 Basel|Adecco
+3256586447|Responsable logistique et emballage industrie alimentaire bilingue FR DE région Bienne|Biel/Bienne (2502 Biel/Bienne)|das team ag
+32564b4247|Supply Manager (m/w/d)|Stäfa|Hays (Schweiz) AG
+3256476834|Procurement & Supply Chain Specialist 100% (w/m/d)|Bubikon|Work4you AG
+3256334c65|Leiter Produktion & Logistik (m/w/d) 100 %|8197 Rafz, Zurich|Flexsis SA
+32556a3774|Vizedirektor für Erstklasshotel, Adelboden|Berner Oberland|Hoga Notruf Personal & Marketing
+3255684a4a|Projektleiter / Stv. Geschäftsführer 80-100 %|Zug|Matthias Döll GmbH
+325569625a|Stv. Leiter Betriebselektrik (alle)100%|Solothurn Stadt und Umgebung Oensingen|Inside Personaldienstleistungs AG
+325561697a|Stellvertretender Leiter Sammelhöfe (m/w/d)|Luzern|Persigo AG
+325557534c|Supply Chain Manager|Zürich|Manpower
+3255464672|Associate Director Biostatistician|Basel|headcount AG
+3254663572|Associate Director - Health Economics & Outcomes Research (m/f/d)|Region Basel-Landschaft|Skilled - Recruitment Solutions GmbH
+3254614f39|Teamleitung / Stv. Leitung Pflege 80-100% (m/w/d)|4803 Vordemwald|news Personal AG
+3254534971|Stv. Leiter/in Verkaufsinnendienst - Mitarbeiter/in Verkaufsinnendienst (80-100%)|8484 Weisslingen ZH|Plan B Personal & Marketing GmbH
+32537a6e65|Abteilungsleitung, Stv. Leitung Pflege und Betreuung|Zürich · Zürich|Swiss-Care-Company GmbH
+3253784c38|Führung mit Nähe zur Praxis - Stv. Leitung Pflege 60-100 %|Berner Oberland|Careerplus SA
+3253794130|Network Supply Manager (m/f/d)|Basel Stadt|Hays (Schweiz) AG
+32536d6d31|Business Development Manager Logistics & Supply Chain 100% (m/w/d)|Zurich, Switzerland|The Adecco Group
+3253616641|Leiter Logistik (m/w/d)|Biel|Manpower
+32534f784b|Teamleiter/in Lager & Logistik 100%|Raum Arbon|Trio Personalmanagement AG
+3253306f42|Stellvertretende/r Geschäftsführer:in Gartenbau 100 % - 100 % Permanent|Rheinfelden|staff.ch
+3252735539|Procurement & Supply Chain Specialist|Bubikon|Manpower
+32526f5965|Teamleiter/in Logistik|Region: Langenthal|Barock Job AG
+32526d444e|Supply Chain Manager|Region: Solothurn|Barock Job AG
+3252657637|Stellvertretende Leitung Pflege und Betreuung (m/w/d)|6006 Luzern|news Personal AG
+325263326f|Manager SAP Strategy & SCM Lead (100%)|Zürich|FFI Advisory GmbH
+3252646737|Spezialisten Industrie & Technik 80-100% (all gender) (M/W/D)|Nidau|Impirio AG
+32524f4c76|Stv. Leitung OP Bereich und Interventionsräume Aarau|Aarau|SEIRO GmbH
+#scm3|W|page=2|headline=136 Jobs in der Websuche gefunden|count=36|next=NONE
+32524e5178|Stv. Leiter Produktion (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+3252306c63|Deputy System Engineering|Zug, ZG|ridgeline ag
+3251536837|Stv. Leitung Muskuloskelettale Rehabilitation oder Oberarzt/Oberärztin mbF für Orthopädie und Traumatologie (a) 80-100%|Ostschweiz|Aposto Personal GmbH
+3250474866|Vice President of Clinical (m/f/d)|Basel Land|Hays (Schweiz) AG
+3250324647|SAP Ariba Supply Chain Specialist|Mittelland AG & SO|Vangard AG
+324f526171|Leiter/in Verpackerei - Kommissionierung (m/w/d)|Solothurn (4500 Solothurn)|das team ag
+324f36666f|Stv. Leiter Realisierung (m/w/d)|Region Zürich|Nellen & Partner AG
+324f375943|SAP Management Consultant / SAP SCM Lead (m/w) 80-100%|Bern, Zürich|Brom Solutions AG
+324e56516d|Teamleiter Logistik / Staplerfahrer 100% (w/m/d)|Niederhasli|Manpower
+324e475938|Stv. Leitung Bar - Sonntag frei|Stadt Zürich|Active Gastro Eng GmbH
+324e453037|Projektleiter Dach & Wand / Stv. Geschäftsführer (m/w /d)|Nidwalden|Persigo AG
+324e31717a|Senior Manager / Stellvertretende Leitung Logistik (100%)|Aarau|Prime International Jobs by von Arx
+324d574d33|Logistikleiter (m/w)|Thayngen|Bellini Personal AG
+324d4e7332|Stv. Leiterin / Leiter Aufwachraum (70-100%) - Region Bern|Bern|SuisseKasse GmbH
+324c536a53|Stv. Leiter Feuerfestmaurerei (alle)100%|Solothurn Stadt und Umgebung|Inside Personaldienstleistungs AG
+3248726e4d|Dipl. Radiologiefachperson / Stv. Leitung Radiologie 90-100%|Region Zürichsee|Aposto Personal GmbH
+3248726e43|Teamleitung 80-100% und Stellvertretende Leitung Pflegedienst|Kanton Zürich|Aposto Personal GmbH
+3246384479|Stv. Leiter Abbundwerk 80-100% (Festanstellung)|Luzern Uri Schwyz Obwalden Nidwalden|DAS PERSONAL.
+3245636267|Stv. Leiter/in Informatik / System Engineer (m/w/d)|Zürich|Permjobs Sadiku
+3239494761|Inhouse Entwickler/in Dynamics D365 FO&SC|Grossraum Zürich, Ostschweiz, St. Gallen, Zürich|Humentum AG
+3236737877|Projektleiter Stahl- & Metallbau / Stv. Geschäftsführer (m/w/d)|Nidwalden|Persigo AG
+3235706636|Stv. Leitung Notfallpflege mit NDS Notfallpflege 90-100% (a)|Kanton Zürich|Aposto Personal GmbH
+3233633467|Teamleiter Logistik (m/w/d)|Nidwalden|Persigo AG
+3233344a41|Teamleiter:in Logistik Kälte 100% (M/W/D)|Schafisheim|das team ag
+31794b6c54|Managing Director, GM, Vice President, Geschäftsführer, Digitalisierung|Region Zürich (AG/SH/ZG/ZH)|Symbionix Management Consulting GmbH
+3170565278|Werkstattleiter Stellvertreter (80-100%) (m/w)|Region Bischofszell|Trio Personalmanagement AG
+316b514335|Leiter:in logistik & technik 80-100%|Stallikon|ACZENTA AG
+316a356849|Stellvertretende/r Leiter/in Energietechnik und Projektleiter/in|Schweiz|Rechsteiner Partners AG
+31586e444c|Dipl. Radiologiefachperson / Stv. Leitung Radiologie 90-100%|Region Zürichsee|Aposto Personal GmbH
+3158576374|Leiterin / Leiter oder Stv. Pflege Intensivstation 80-100%|Region Zürich|Aposto Personal GmbH
+3154534f61|Stv. Leitung Notfallpflege 80% - 100%|Region Zürich|Aposto Personal GmbH
+315234664c|Leiter/in Lieferkette DP Entwicklungsdienstleistungen 80-100%|Region Basel|Aposto Personal GmbH
+3151796755|Leiter Logistik 100% (m/w/d)|Innerschwyz|Aposto Personal GmbH
+3151754c67|Stv. Leitung Radiologie / Dipl. Radiologiefachperson 90-100%|Region Zürich|Aposto Personal GmbH
+314f71344c|Stv. Geschäftsführer/in|Region Zürich|ZÜRCHER Consulting
+314c734f45|Stv. Geschäftsführer|Region Zürich|ZÜRCHER Consulting
 #einkauf3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #einkauf3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #digital2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
@@ -882,4 +1340,4 @@
 #service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=107|jobs=7139
+#END|pages=111|jobs=7593
