@@ -1,0 +1,46 @@
+#projekt2|D|page=1|headline=43 Jobs gefunden|count=33|next=NONE
+3258466e6c|Programm Manager*in Weiterbildung 80%|8048 Altstetten|Miduca AG
+3258436c43|Senior Program Manager - Next Generation Load Cell Platforms|Zürich|Mettler-Toledo (Schweiz) GmbH
+325844646c|Responsable de projet et de programme stratégique Retail & Customer Experience 70-100%|Berne Berne BE Suisse CHE télétravail Suisse CHE|Die Schweizerische Post AG
+325844646e|Strategische:r Projekt- und Programmleiter:in Sales Excellence 70-100%|Bern Bern BE Homeoffice|Post CH AG
+3258446466|Responsable de projet et de programme stratégique Sales Excellence 70-100%|Berne Berne BE Suisse CHE télétravail Suisse CHE|Die Schweizerische Post AG
+3258444946|Strategische:r Projekt- und Programmleiter:in Sales Excellence 70-100%|CH-3000 Bern|Die Schweizerische Post AG
+3258444943|Strategische:r Projekt- und Programmleiter:in Retail & Customer Experience 70-100%|CH-3000 Bern|Die Schweizerische Post AG
+3258423741|Programm/Projekt Manager «Medizinische Innenraumausstattung für Rettungshubschrauber und Linienflugzeuge» (m/w/d)|CH-8117 Fällanden|Bucher Leichtbau AG
+3258384b5a|Program Director|Basel, BS, 4030|Jet Aviation AG
+325838734b|Junior Program Manager - Medtech & Pharma 100% (a)|CH-5607 Hägglingen|Flex Precision Plastics Solutions (Switzerland) AG
+3258394832|Program Director|Bezirk Zuerich|HCL Technologies Switzerland AG
+3258393050|Produktions- und Programmleiter:in|CH-8004 Zürich|Kanzlei Club GmbH
+325835426e|Programme Coordinator - EHA Impact Bridge80%-100%, Zurich, fixed-term|Zurich|ETH Zürich
+3258315346|Global Supply Chain Program Manager Electronics - 100%|8408 Winterthur|Kistler Instrumente AG
+3257776d35|Program Coordinator for Executive Courses / Professional Programs, 50%|8302 Kloten|SBS Swiss Business School GmbH
+3257775533|Lead programme IT Initiatives stratégiques 70-100%|Berne Berne BE Suisse CHE Bellinzone Tessin TI Suisse CHE télétravail Suisse CHE Lausanne Vaud VD Suisse CHE Neuchâtel Neuchâtel NE Suisse CHE|Die Schweizerische Post AG
+3257764544|Programme Manager (m/f) 100%|CH-3715 Adelboden|Internationales Pfadfinderinnenheim
+3257747468|Senior Programme Manager 100%|CH-8002 Zürich|HSBC Private Bank (Suisse) SA
+32576e4d45|Programme Director & Researcher Real Estate Management 60-100%|8021 Zürich|HWZ Hochschule für Wirtschaft Zürich AG
+32576c427a|Program Manager Luftfahrt - 80-100 %|4912 Aarwangen|Bunorm Maschinenbau AG
+3257694150|Programm- und Marketingkoordinator/-in 80-100%|Grenchen|Höhere Fachschule für Technik Mittelland AG
+32576b4f69|Job Advertisement: Senior Program Manager, Freedom in Practice|Schaffhausen|Rising Tide GmbH
+32575a3438|Head of Program - Circularity Customer Propositions|Zürich, ZH|On AG
+3257577141|Program Manager, Global Industrial Technology Cooperation Center (GITCC)100%, Zurich, fixed-term|Zurich|ETH Zürich
+32574f514d|Programmkoordinator:in CAS Regulatory Thinking (w/m/d) 30-50%|CH-8093 Zürich ETH-Hönggerberg|ETH Zürich
+3257416e32|Senior Program Manager(m/w/d) - Switzerland|Basel|Infosys Limited
+3257415a6f|Program Lead IT Integration (f/m/d)|Baden Hybrid|Axpo Group
+32567a5432|Business Program Director - Avaloq Harmonization|Zurich|Deutsche Bank (Schweiz) AG
+3256694c36|Senior Programm-/Projektleiter (m/w/d)|Basel|Sympany Versicherungen AG
+3256334d77|Product Owner / Program Manager Messsysteme m/w/d|Luzern|GWF AG
+325371747a|Teamleiter Mechanical Design & Programmleiter MFR-Wägezellen|Zürich|Mettler-Toledo (Schweiz) GmbH
+324e636274|Program Coordinator|Zurich, Zurich, Zurich|EF Education AG
+3239633054|Senior Program Officer working on Ceasefire Mediation|Zürich ETH-Zentrum|ETH Zürich
+#projekt2|W|page=1|headline=10 Jobs in der Websuche gefunden|count=10|next=NONE
+3258463153|Programm/Projekt Manager «Medizinische Innenraumausstattung für Rettungshubschrauber und|Fällanden|salessolution.ch GmbH
+3257796971|Project Manager - BSI CRM|Zurich|RM Group AG
+325777676e|Senior Programmleiter Künstliche Intelligenz (KI) (m/w/d)|Bern|Hays (Schweiz) AG
+3257753359|PMO Programmmanagement (m/w) 100%|Zürich|univativ Schweiz AG
+3257725649|Senior Programmleiter Künstliche Intelligenz (m/w/d)|Baden, Aargau|SThree Switzerland GmbH
+32576e4e78|Senior Programmleiter:in Künstliche Intelligenz (KI)|Bern|Coopers Group AG
+325647706f|Projektleiter (KI-gestützte Testautomatisierung / Agentic AI)|Zürich|RM Group AG
+3255366138|IT Program Manager HR 100%|Basel-Landschaft|myitjob GmbH
+3250324832|Senior SAP S/4HANA Program Manager (w/m/d)|Innerschweiz|Vangard AG
+324b377155|Programme Manager|Luzern|Summit Recruitment AG
+#END|pages=110|jobs=7967
