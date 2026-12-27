@@ -250,6 +250,37 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258435534",
+  "p": 91,
+  "e": "bewerben",
+  "plus": [
+   "Geschäftsführung mit Gesamtverantwortung für Strategie und operative Führung; Profil: COO und GL-Mitglied bei Truninger-Plot24.",
+   "KI-Initiativen im Betrieb umsetzen und Veränderungen führen; Profil: Head of Business Transformation bei mobilog.",
+   "Führung von Mitarbeitenden und Führungskräften; Profil: bei Truninger-Plot24 rund 100 indirekt geführte Mitarbeitende."
+  ],
+  "minus": [
+   "Kommerzieller Leistungsausweis in Verkauf, Beratung oder Geschäftsentwicklung verlangt; Vertrieb ist im Profil kein Schwerpunkt.",
+   "P&L-Gesamtverantwortung gehört zur Rolle; P&L-Verantwortung ist im Profil nicht belegt.",
+   "Arbeitgeber nur als Schweizer Softwaregesellschaft beschrieben; Bewerbung über den Vermittler."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://www.stellenwerk.ch/jobs/a0xVj000008G18P",
+  "fh": "Arbeitgeber nicht genannt. Schlanke Vermittlerseite stellenwerk.ch/jobs/slim/a0xVj000008G18P lädt nur per JavaScript; normale Seite stellenwerk.ch/jobs/a0xVj000008G18P vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, sachlich und unternehmerisch",
+  "sp": "de",
+  "kp": {
+   "name": "Maurice Locher und Jonas Buholzer",
+   "funktion": "",
+   "tel": "+41 44 365 77 44",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über «Jetzt Bewerben» auf stellenwerk.ch; Post wird nicht berücksichtigt",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258434865",
   "p": 75,
   "e": "pruefen",
@@ -607,7 +638,7 @@
   "pensum": "100%",
   "t": "2026-12-27",
   "fu": "",
-  "fh": "Greenhouse-Board von Ogilvy ohne Stelle in der Schweiz (frühere Stelle 404); ogilvy.com/careers/4685924005 antwortete mit 403; ogilvy.ch ohne Stellenliste. Beurteilung nach jobagent-Text.",
+  "fh": "Greenhouse-Board von Ogilvy ohne Stelle in der Schweiz (frühere Stelle 404); ogilvy.com/careers/4685924005 antwortete mit 403; ogilvy.ch ohne Stellenliste. Beurteilung nach jobagent-Text. Auch der Browser-Helfer fand auf ogilvy.com keinen Stellentext.",
   "an": "du",
   "ton": "dynamisch, per du, moderne Agentursprache",
   "sp": "de",
@@ -699,7 +730,7 @@
   "pensum": "80-100%",
   "t": "2026-12-27",
   "fu": "",
-  "fh": "baco.ch/karriere zeigt die Stellen nur eingebettet; das Dualoo-Portal von Badertscher + Co AG antwortete mit 403. Beurteilung nach jobagent-Text.",
+  "fh": "Arbeitgeber laut Inserat Badertscher + Co AG. baco.ch/karriere heute geprüft; Dualoo-Portal antwortete direkt mit 403, die vom Browser-Helfer gelesene Stellenliste enthält die Stelle nicht. Beurteilung nach jobagent-Text.",
   "an": "du",
   "ton": "persönlich, per du, handwerklich und unternehmerisch",
   "sp": "de",
@@ -745,7 +776,7 @@
  },
  {
   "id": "3258434d6e",
-  "p": 45,
+  "p": 55,
   "e": "lassen",
   "plus": [
    "Lager und Warenbewirtschaftung passen zu Head of Supply Chain Management bei Helion Energy.",
@@ -792,7 +823,7 @@
   "pensum": "80-100%",
   "t": "2026-12-27",
   "fu": "",
-  "fh": "Arbeitgeber laut Inserat Badertscher + Co AG (gleiches Inserat wie 325843636d). baco.ch/karriere geprüft; das eingebettete Dualoo-Portal antwortete heute mit 403. Beurteilung nach jobagent-Text.",
+  "fh": "Arbeitgeber laut Inserat Badertscher + Co AG. baco.ch/karriere heute geprüft; Dualoo-Portal antwortete direkt mit 403, die vom Browser-Helfer gelesene Stellenliste enthält die Stelle nicht. Beurteilung nach jobagent-Text.",
   "an": "du",
   "ton": "persönlich, per du, handwerklich und unternehmerisch",
   "sp": "de",
@@ -893,6 +924,280 @@
   },
   "weg": "Lösungsskizze (PDF) und Lebenslauf bis 12.01.2027 einreichen",
   "arbeitgeber": "Verein Swiss Diversity"
+ },
+ {
+  "id": "3258423234",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Einkauf und Lieferantensteuerung passen zu Head of Supply Chain Management bei Helion Energy (~60 Mio. CHF Einkaufsvolumen).",
+   "Artikelstamm und Mengenplanung passen zu Stammdaten und Bestandsmanagement bei Helion Energy.",
+   "Sortimentspolitik und Neuheiten passen zum Produktmanagement bei Regent und SensoPart."
+  ],
+  "minus": [
+   "Obergrenze 45: Einkaufsleitung in einem Kleinbetrieb mit viel operativer Mitarbeit, keine erkennbare Abteilungsleitung.",
+   "Erfahrung in der Lebensmittelbeschaffung und sichere InDesign-Kenntnisse im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "eggenschwiler.ch heute geprüft, keine Stellenseite verlinkt; die Unterseite Über uns zeigte eine automatische Prüfseite (Bot-Schutz). Beurteilung nach jobagent-Text.",
+  "an": "sie",
+  "ton": "sachlich, knapp, stichwortartig, per Sie in den Anforderungen",
+  "sp": "de",
+  "kp": {
+   "name": "Denis Eggenschwiler",
+   "funktion": "Kontakt",
+   "tel": "+41 32 685 76 76",
+   "mail": ""
+  },
+  "weg": "Bewerbungsweg nicht ausdrücklich genannt; Kontakt Denis Eggenschwiler, +41 32 685 76 76",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258306758",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Betriebliche Gesamtverantwortung passt zur Rolle als COO bei Truninger-Plot24 (11 Standorte).",
+   "Budgetverantwortung bei Helion Energy und Verantwortung für Qualität/Sicherheit bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 55: verlangte sozialwissenschaftliche Qualifikation und Praxiserfahrung in der Jugendarbeit fehlen.",
+   "Soziokulturelles Gemeinschaftszentrum statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Verlangt sind ein Hochschulabschluss in Sozialwissenschaften oder eine vergleichbare Qualifikation sowie Praxiserfahrung in der offenen Jugendarbeit, was im Profil fehlt.",
+  "pensum": "80%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "gz-zh.ch/stiftung/jobs heute geprüft; die Stellenliste lädt per JavaScript, die frühere Umantis-Detailseite /Vacancies/459 leitet auf die Jobs-Übersicht um. Beurteilung nach jobagent-Text.",
+  "an": "du",
+  "ton": "partizipativ, per du, soziokulturell und werteorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Ingrid Vannitsen",
+   "funktion": "Leiterin Soziokulturelle Betriebe",
+   "tel": "043 300 60 06",
+   "mail": ""
+  },
+  "weg": "Motivationsschreiben, CV und Zeugnisse über das Bewerbungsportal der Zürcher Gemeinschaftszentren",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258454d31",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Produktions- und Führungserfahrung als COO bei Truninger-Plot24 und in Operations bei Regent.",
+   "Technischer Hintergrund als Werkzeugmechaniker und Konstrukteur bei Vitra.",
+   "Stammdaten bei Helion Energy und Qualitätsverantwortung bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 45: Abteilungsleitung in Basel, keine Geschäfts- oder Bereichsleitung.",
+   "Ausbildung als Elektriker, Elektroinstallateur, Mechatroniker oder Automatiker plus Techniker HF verlangt, nicht belegt.",
+   "Viel operative Facharbeit wie Schaltpläne, Prüfmittel und Gebäudeunterhalt."
+  ],
+  "ko": "Verlangt ist eine Berufsausbildung als Elektriker, Elektroinstallateur, Mechatroniker oder Automatiker mit Weiterbildung, die im Profil nicht belegt ist.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://work4youag.ch/stelleninserat/work4-rr-12879-head-produktion-elektrotechnik-mechanik-100-a/",
+  "fh": "Arbeitgeber im Inserat nicht genannt; Seite des Vermittlers Work4you AG heute geöffnet und vollständig gelesen.",
+  "an": "du",
+  "ton": "direkt, per du, sachliche Vermittlersprache",
+  "sp": "de",
+  "kp": {
+   "name": "Ralf Riedel",
+   "funktion": "Berater",
+   "tel": "052 633 10 05",
+   "mail": "r.riedel@work4youag.ch"
+  },
+  "weg": "Nur über Vermittler: Online-Bewerbung auf der Stellenseite von Work4you AG",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258456943",
+  "p": 71,
+  "e": "pruefen",
+  "plus": [
+   "Technischer Betrieb passt zu COO bei Truninger-Plot24 (Produktion, IT, 11 Standorte).",
+   "Arbeitssicherheit passt zur Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog AG.",
+   "Technische Ausbildung als Werkzeugmechaniker und Bachelor of Engineering Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Gemeinsame Führung mit der kaufmännischen Betriebsleitung und überschaubares Team; Arbeitgeber nicht genannt.",
+   "Unterhalt und Investitionsprojekte gehören zur Stelle, sind im Profil aber nicht belegt.",
+   "Grossraum March mit 10 Ortspunkten."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://www.p4p-consulting.ch/betriebsleiter",
+  "fh": "Arbeitgeber im Inserat nicht genannt; Stellenseite des Vermittlers p4p consulting heute geöffnet und vollständig gelesen.",
+  "an": "sie",
+  "ton": "sachlich, per Sie, einladend und beratertypisch",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Bewerbung per E-Mail an info@p4p-consulting.ch mit Vermerk CH-2610-503",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258435037",
+  "p": 42,
+  "e": "lassen",
+  "plus": [
+   "Technische Grundausbildung passt zum früheren Beruf als Werkzeugmechaniker.",
+   "Spätere Betriebsleitung passt zur Erfahrung als COO bei Truninger-Plot24 und zum Lager bei Helion Energy."
+  ],
+  "minus": [
+   "Obergrenze 45: aktuell Mitarbeiter Technischer Dienst und Stellvertretung des Betriebsleiters.",
+   "Arbeitsort laut Inserat Rothenburg statt Luzern; Ortspunkte 12 statt 13.",
+   "Betriebsleitung erst nach 2–3 Jahren Einarbeitung, Team später nur zwei Mitarbeitende."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://schaetzle.ch/jobs/mitarbeiter-technischer-dienst-100-m-w-d-entwicklungsmoeglichkeit-zum-betriebsleiter/",
+  "fh": "Stellenseite von schaetzle.ch heute geöffnet und vollständig gelesen; Betrieb laut Inserat Tanklager Rothenburg AG in Rothenburg.",
+  "an": "du",
+  "ton": "familiär, per du, bodenständig",
+  "sp": "de",
+  "kp": {
+   "name": "Tanja Siegenthaler",
+   "funktion": "HR-Spezialistin",
+   "tel": "041 368 61 90",
+   "mail": "hr@schaetzle.ch"
+  },
+  "weg": "Online-Bewerbung auf der Firmenseite von Schätzle AG",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325833524a",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Lager, Logistik und Stammdaten passen zu Head of Supply Chain Management bei Helion Energy (SAP S/4HANA).",
+   "Kundenaufträge und Kundenservice passen zu Leiter Kundenauftragszentrum bei Regent und Customer Care bei mobilog AG.",
+   "Bachelor of Engineering Wirtschaftsingenieurwesen; Deutsch Muttersprache und Englisch C1."
+  ],
+  "minus": [
+   "Obergrenze 55: Head of Logistics ohne klare Verantwortung für Einkauf, Produktion oder gesamte Supply Chain.",
+   "Kleines Team; Führungserfahrung wird nur alternativ zu Führungsinteresse verlangt.",
+   "Medizintechnik mit ISO 13485 sowie Zoll- und Exportbestimmungen; Export/Zoll im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "global.sentec.com/careers und das Workable-Portal von SenTec antworteten heute mit 403. Beurteilung nach jobagent-Text (maschinelle Übersetzung des englischen Originals).",
+  "an": "en",
+  "ton": "sachlich, englisches Original, Medizintechnik, flache Hierarchien",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Direktbewerbung; Bewerbungsweg im gelesenen Text nicht genannt",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258436463",
+  "p": 42,
+  "e": "lassen",
+  "plus": [
+   "Technische Grundausbildung passt zum früheren Beruf als Werkzeugmechaniker.",
+   "Spätere Betriebsleitung passt zur Erfahrung als COO bei Truninger-Plot24 und zum Lager bei Helion Energy."
+  ],
+  "minus": [
+   "Obergrenze 45: aktuell Mitarbeiter Technischer Dienst und Stellvertretung des Betriebsleiters.",
+   "Betriebsleitung erst nach 2–3 Jahren Einarbeitung, Team später nur zwei Mitarbeitende.",
+   "Anfangs überwiegend Wartungs-, Unterhalts- und Reinigungsarbeiten sowie Entladen von Eisenbahnwagen."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://schaetzle.ch/jobs/mitarbeiter-technischer-dienst-100-m-w-d-entwicklungsmoeglichkeit-zum-betriebsleiter/",
+  "fh": "Stellenseite von schaetzle.ch heute erneut geöffnet und vollständig gelesen; gleiches Inserat wie 3258435037, Betrieb in Rothenburg.",
+  "an": "du",
+  "ton": "familiär, per du, bodenständig",
+  "sp": "de",
+  "kp": {
+   "name": "Tanja Siegenthaler",
+   "funktion": "HR-Spezialistin",
+   "tel": "041 368 61 90",
+   "mail": "hr@schaetzle.ch"
+  },
+  "weg": "Online-Bewerbung auf der Firmenseite von Schätzle AG",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258316f37",
+  "p": 76,
+  "e": "pruefen",
+  "plus": [
+   "Produktionserfahrung als COO bei Truninger-Plot24 und bei der Produktionsverlagerung Basel–Serbien bei Regent.",
+   "Lieferantenverhandlungen und Beschaffung passen zu Head of Supply Chain Management bei Helion Energy.",
+   "Produktentwicklung passt zum Produktmanagement bei Regent und zur Konstruktion bei Vitra."
+  ],
+  "minus": [
+   "Münchenstein und Biel-Benken in Basel-Landschaft, 11 Ortspunkte.",
+   "Zusammenarbeit mit der Geschäftsleitung, keine eigene Geschäftsleitungsfunktion genannt.",
+   "Kenntnisse in Lean Management gewünscht, im Profil nicht belegt; keine Erfahrung in der Matratzenbranche."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "robusta.ch und robusta.ch/de/aktuelles/ heute geprüft, keine Stellenausschreibung gefunden. Beurteilung nach jobagent-Text.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, traditionelles und familiäres Unternehmen",
+  "sp": "de",
+  "kp": {
+   "name": "Sven Hasenfratz",
+   "funktion": "Kontakt",
+   "tel": "+41 (0)61 416 37 16",
+   "mail": ""
+  },
+  "weg": "Bewerbung über das Inserat; telefonische Auskunft bei Sven Hasenfratz",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258387752",
+  "p": 34,
+  "e": "lassen",
+  "plus": [
+   "Führung eines kleinen Teams passt zur Führungserfahrung bei mobilog AG (5 direkt, ~20 indirekt).",
+   "Handwerkliche Berufsausbildung als Werkzeugmechaniker vorhanden.",
+   "Budgetierung und Koordination externer Dienstleister passen zur Budgetverantwortung bei Helion Energy."
+  ],
+  "minus": [
+   "Obergrenze 45: kleines Team mit viel operativer Mitarbeit bei täglichen Unterhaltsarbeiten.",
+   "Kommunaler Strassenunterhalt und Winterdienst sind fachfremd zu Operations, Supply Chain und Transformation.",
+   "Umfeld öffentliche Verwaltung statt Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://www.elgg.ch/politik-verwaltung/verwaltung/offene-stellen.html/221/news/1208",
+  "fh": "Arbeitgeber Gemeinde Elgg: Inserat auf elgg.ch (Offene Stellen) heute geöffnet und vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, kommunale Verwaltungssprache, per Sie",
+  "sp": "de",
+  "kp": {
+   "name": "Rolf Schüpbach",
+   "funktion": "Bereichsleiter Werke und Tiefbau",
+   "tel": "052 368 55 58",
+   "mail": "rolf.schuepbach@elgg.ch"
+  },
+  "weg": "Bewerbung per E-Mail an personal@elgg.ch",
+  "arbeitgeber": "Gemeinde Elgg"
  },
  {
   "id": "32577a4c59",
@@ -1088,33 +1393,64 @@
  },
  {
   "id": "325844776c",
-  "p": 79,
-  "e": "pruefen",
+  "p": 81,
+  "e": "bewerben",
   "plus": [
-   "Führung einer gesamten Organisation mit Budgetverantwortung passt zur Erfahrung als COO bei Truninger-Plot24 und bei Helion Energy.",
-   "Digitalisierung und kennzahlenorientierte Führung passen zur Rolle Head of Business Transformation bei mobilog AG (Customer Care Center, Reporting).",
-   "Qualitäts-, Sicherheits- und Umweltstandards passen zur Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog AG."
+   "Führung einer Serviceorganisation passt zur Verantwortung für das Customer Care Center als Head of Business Transformation bei mobilog AG.",
+   "EHS-Prozesse und Sicherheitsaudits passen zur Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog AG.",
+   "Führung über mehrere Standorte und Servicebereiche passt zur Erfahrung als COO bei Truninger-Plot24 (11 Standorte)."
   ],
   "minus": [
-   "Verlangt Grundausbildung in der Kältetechnik und mehrjährige Erfahrung im Service von Gross- und Industriekälteanlagen; beides nicht belegt.",
-   "Serviceleitung ist eine einzelne Funktion, nicht Gesamtverantwortung für Operations.",
-   "Ort laut Eingabe Wallisellen ist der Sitz des Vermittlers; Arbeitgeber Trane hat seinen Sitz in Dällikon."
+   "Arbeitsort Dällikon (Raum Zürich), 5 Tage vor Ort; Eingabe nannte Wallisellen (Sitz des Vermittlers).",
+   "Verlangt 10+ Jahre Erfahrung in Service Operations oder Field Service; das Vermittlerinserat verlangt zudem Kältetechnik-Ausbildung und -Erfahrung.",
+   "Service Operations ist eine einzelne Funktion; Doppelinserat derselben Trane-Stelle über CHRONOS."
   ],
   "ko": "",
-  "pensum": "100%",
+  "pensum": "nicht angegeben",
   "t": "2026-12-27",
-  "fu": "",
-  "fh": "Arbeitgeber Trane (Schweiz) GmbH: careers.tranetechnologies.com antwortete 403; Browser-Helfer angefragt. Beurteilt nach jobagent-Text (jobs.ch); Vermittlerseite CHRONOS ebenfalls gelesen.",
-  "an": "sie",
-  "ton": "werblich, Sie-Anrede, Vermittlerton",
-  "sp": "de",
+  "fu": "https://careers.tranetechnologies.com/global/en/job/JR-20350/Service-Operation-Leader",
+  "fh": "Arbeitgeber Trane (Schweiz) GmbH: careers.tranetechnologies.com antwortete direkt 403; Browser-Helfer öffnete dort als einzigen Treffer für Dällikon «Service Operation Leader» (JR-20350), vollständig gelesen.",
+  "an": "en",
+  "ton": "englisch, werblich, motivierende Konzernsprache",
+  "sp": "en",
   "kp": {
-   "name": "Philipp Brogle",
-   "funktion": "Inhaber, CHRONOS Personalberatung",
-   "tel": "+41 44 946 46 46",
+   "name": "",
+   "funktion": "",
+   "tel": "",
    "mail": ""
   },
-  "weg": "Kontakt über CHRONOS Personalberatung; nur über Vermittler",
+  "weg": "Online-Bewerbung über careers.tranetechnologies.com",
+  "arbeitgeber": "Trane (Schweiz) GmbH"
+ },
+ {
+  "id": "3258447679",
+  "p": 81,
+  "e": "bewerben",
+  "plus": [
+   "Führung einer Serviceorganisation passt zur Verantwortung für das Customer Care Center als Head of Business Transformation bei mobilog AG.",
+   "EHS-Prozesse und Sicherheitsaudits passen zur Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog AG.",
+   "Führung über mehrere Standorte und Servicebereiche passt zur Erfahrung als COO bei Truninger-Plot24 (11 Standorte)."
+  ],
+  "minus": [
+   "Arbeitsort Dällikon (Raum Zürich), 5 Tage vor Ort; Eingabe nannte Zürich Nord.",
+   "Verlangt 10+ Jahre Erfahrung in Service Operations oder Field Service; das Vermittlerinserat verlangt zudem Kältetechnik-Ausbildung und -Erfahrung.",
+   "Service Operations ist eine einzelne Funktion; Doppelinserat derselben Trane-Stelle über CHRONOS."
+  ],
+  "ko": "",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://careers.tranetechnologies.com/global/en/job/JR-20350/Service-Operation-Leader",
+  "fh": "Arbeitgeber Trane (Schweiz) GmbH: careers.tranetechnologies.com antwortete direkt 403; Browser-Helfer öffnete dort als einzigen Treffer für Dällikon «Service Operation Leader» (JR-20350), vollständig gelesen.",
+  "an": "en",
+  "ton": "englisch, werblich, motivierende Konzernsprache",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über careers.tranetechnologies.com",
   "arbeitgeber": "Trane (Schweiz) GmbH"
  },
  {
@@ -1147,6 +1483,68 @@
   },
   "weg": "Bewerbung per E-Mail an Janette Huber, personal@complemedis.ch",
   "arbeitgeber": ""
+ },
+ {
+  "id": "3258424445",
+  "p": 69,
+  "e": "pruefen",
+  "plus": [
+   "Führung eines Kundendienstes passt zur Verantwortung für das Customer Care Center als Head of Business Transformation bei mobilog AG.",
+   "Zusammenführung von Teams passt zur Führung von 5 direkten und ~20 indirekten Mitarbeitenden bei mobilog AG.",
+   "Weiterentwicklung von Prozessen mit digitalen Tools und Reporting passen zur Transformationsarbeit bei mobilog AG."
+  ],
+  "minus": [
+   "Kundendienstleitung mit Schwerpunkt Verkauf; eigenes Verkaufen am Telefon und im Shop.",
+   "Verlangt Erfahrung im Verkauf und nachweisliche Erfolge beim Aufbau von Sales im Service; nicht belegt.",
+   "Arbeitsort laut Inserat Schönenwerd (Shop in Aarau), weiterhin nahe Schafisheim; Doppelinserat."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Arbeitgeber Yetcom AG (Yetnet Quickline): yetnet.swiss ohne Stellenseite; jobs.quickline.ch antwortete direkt 403. Browser-Helfer fand dort nur «Head of Customer Services» in Nidau (andere Stelle); beurteilt nach jobagent-Text.",
+  "an": "du",
+  "ton": "direkt, per du, verkaufsorientiert, Vermittlerton",
+  "sp": "de",
+  "kp": {
+   "name": "Andreas Ott",
+   "funktion": "Inhaber / Mandatsleiter",
+   "tel": "+41 41 249 20 34",
+   "mail": "andreas.ott@s-p.ch"
+  },
+  "weg": "Bewerbung an Andreas Ott (Stier & Partner), Unterlagen auf Deutsch",
+  "arbeitgeber": "Yetcom AG (Yetnet Quickline)"
+ },
+ {
+  "id": "325838677a",
+  "p": 69,
+  "e": "pruefen",
+  "plus": [
+   "Führung von 8 bis 9 Vollzeitstellen im Kundendienst passt zur Leitung des Kundenauftragszentrums bei Regent.",
+   "Neuausrichtung des Kundendienstes passt zur Rolle Head of Business Transformation bei mobilog AG mit Customer Care Center.",
+   "Perfekte Deutschkenntnisse: Deutsch Muttersprache."
+  ],
+  "minus": [
+   "Kundendienstleitung mit Schwerpunkt Verkauf, direkt dem Leiter Verkauf unterstellt; eigenes Verkaufen im Shop.",
+   "Verlangt Erfahrung im Verkauf und nachweisliche Erfolge beim Aufbau von Sales im Service; nicht belegt.",
+   "Arbeitsort laut Inserat Schönenwerd (Shop in Aarau), weiterhin nahe Schafisheim; Doppelinserat."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Arbeitgeber Yetcom AG (Yetnet Quickline): yetnet.swiss ohne Stellenseite; jobs.quickline.ch antwortete direkt 403. Browser-Helfer fand dort nur «Head of Customer Services» in Nidau (andere Stelle); beurteilt nach jobagent-Text.",
+  "an": "du",
+  "ton": "direkt, per du, verkaufsorientiert, Vermittlerton",
+  "sp": "de",
+  "kp": {
+   "name": "Andreas Ott",
+   "funktion": "Inhaber / Mandatsleiter",
+   "tel": "+41 41 249 20 34",
+   "mail": ""
+  },
+  "weg": "Bewerbung an Andreas Ott (Stier & Partner), Unterlagen auf Deutsch",
+  "arbeitgeber": "Yetcom AG (Yetnet Quickline)"
  },
  {
   "id": "3258474667",
@@ -1429,6 +1827,36 @@
   "arbeitgeber": ""
  },
  {
+  "id": "325844514f",
+  "p": 42,
+  "e": "lassen",
+  "plus": [
+   "Führung mit Budgetverantwortung passt zu Head of Supply Chain Management bei Helion Energy mit rund 4 Mio. CHF Budget.",
+   "Aufgaben in Umwelt und Sicherheit passen zur Verantwortung für Qualität, Umwelt und Sicherheit bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 45: Leitung eines kleinen Bereichs mit viel eigener Bearbeitung von Baugeschäften.",
+   "Schwerpunkt Baugesuche und Bauverwaltung einer Gemeinde, fachfremd zu Operations und Supply Chain.",
+   "Pensum 60–100 %, eine Aufteilung auf zwei Personen ist möglich."
+  ],
+  "ko": "Verlangt wird eine abgeschlossene Fachausbildung im Bau- oder Verwaltungsbereich, die im Profil fehlt.",
+  "pensum": "60–100%",
+  "t": "2026-12-27",
+  "fu": "https://www.pfaffnau.ch/verwaltung/aktuelles-mitteilungen.html/160/news/2977",
+  "fh": "Direkter Abruf von pfaffnau.ch lieferte HTTP 403. Die Gemeindeseite und das verlinkte Inserat-PDF wurden heute über den Browser-Helfer vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, per du, nahbar und gemeindlich",
+  "sp": "de",
+  "kp": {
+   "name": "Michel Schärli",
+   "funktion": "Leiter Bau",
+   "tel": "062 747 30 90",
+   "mail": "michel.schaerli@pfaffnau.ch"
+  },
+  "weg": "Bewerbungsunterlagen per Mail an michel.schaerli@pfaffnau.ch",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258443045",
   "p": 44,
   "e": "lassen",
@@ -1490,6 +1918,37 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258436b44",
+  "p": 59,
+  "e": "lassen",
+  "plus": [
+   "Gesamtverantwortung für einen Bereich passt zur Erfahrung als COO und Geschäftsleitungsmitglied bei Truninger-Plot24.",
+   "Entwicklung neuer Angebote passt zum Produktmanagement bei Regent und SensoPart.",
+   "Digitale Transformation passt zur aktuellen Rolle Head of Business Transformation bei mobilog AG."
+  ],
+  "minus": [
+   "Hochschuldepartement mit Schwerpunkt Lehre und Forschung, fachfremd zu Operations und Supply Chain.",
+   "Erwartet werden ausgewiesene Forschungserfahrung und Erfahrung in der Hochschullehre, beides im Profil nicht belegt.",
+   "Umfeld Bildung."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://app.jobportal.abaservices.ch/job-advertisement/10a3109b-9167-40a1-9c5d-8de88e147b33/d9209826-7ff3-492c-af53-60e3a56eaa9b?jp=ABACUS",
+  "fh": "HWZ-Karriereseite listet die Stelle; die Detailseite im HWZ-Jobportal lädt nur mit JavaScript und wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, akademisch und unternehmerisch",
+  "sp": "de",
+  "kp": {
+   "name": "Prof. Dr. Michael Klaas",
+   "funktion": "Leiter Business Development",
+   "tel": "",
+   "mail": "jobs@fh-hwz.ch"
+  },
+  "weg": "Ausschliesslich über das Bewerbungsformular im Jobportal der HWZ",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258433056",
   "p": 27,
   "e": "lassen",
@@ -1519,6 +1978,101 @@
   },
   "weg": "Online-Bewerbung über jobs.biel-bienne.ch",
   "arbeitgeber": ""
+ },
+ {
+  "id": "325842414e",
+  "p": 70,
+  "e": "pruefen",
+  "plus": [
+   "Serviceverantwortung passt zur Leitung des Customer Care Center als Head of Business Transformation bei mobilog AG.",
+   "Führung einer internationalen Organisation passt zur COO-Rolle bei Truninger-Plot24 mit 11 Standorten und rund 100 indirekt Geführten.",
+   "Optimierung von Serviceprozessen passt zur Verantwortung für Qualität und Reporting bei mobilog AG.",
+   "Verhandlungssicheres Deutsch und Englisch passen zu Deutsch als Muttersprache und Englisch C1."
+  ],
+  "minus": [
+   "Globale Service- und Reparaturleitung statt Gesamtverantwortung für Operations, Supply Chain oder Unternehmen.",
+   "Erwartet wird Erfahrung in der Monetarisierung von Service- und Reparaturgeschäften, die im Profil nicht belegt ist.",
+   "Arbeitsort Köniz bei Bern; internationale Reisebereitschaft vorausgesetzt."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Arbeitgeber Haag-Streit laut jobagent-Text. Karriereseite haag-streit.com lieferte direkt HTTP 403; laut Browser-Helfer ist die Stelle dort nicht aufgeführt. Beurteilung nach jobagent-Text.",
+  "an": "sie",
+  "ton": "sachlich, per Sie, Executive-Search-Stil",
+  "sp": "de",
+  "kp": {
+   "name": "Lars Aeschbacher",
+   "funktion": "",
+   "tel": "+41 31 950 55 50",
+   "mail": ""
+  },
+  "weg": "Elektronisches Dossier über Meister Executive Search AG",
+  "arbeitgeber": "Haag-Streit"
+ },
+ {
+  "id": "3258416746",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Beschaffung und Lieferantensteuerung passen zu Head of Supply Chain Management bei Helion Energy mit rund 60 Mio. CHF Einkaufsvolumen.",
+   "Management-Reporting passt zur Verantwortung für Reporting bei mobilog AG.",
+   "Hochschulabschluss Wirtschaftsingenieurwesen ist eine vergleichbare technische und wirtschaftliche Ausbildung."
+  ],
+  "minus": [
+   "Obergrenze 45: Fach- bzw. Managerstelle ohne beschriebene Linienführung.",
+   "Erwartet werden fundierte Kenntnisse in Outsourcing, Informationssicherheit, Datenschutz und GRC.",
+   "Umfeld Bank und Versicherung; Ausschreibungen sind im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.helvetia.com/offene-stellen/senior-manager-third-party-risk-management-procurement-w-m-d/aa054a0d-487f-4fe7-b3a1-95343ba8cb18",
+  "fh": "Direkter Abruf von jobs.helvetia.com lieferte HTTP 403. Die Stellenseite der Baloise Bank auf jobs.helvetia.com wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "du",
+  "ton": "modern, per du, motivierend, Sprache eines Finanzdienstleisters",
+  "sp": "de",
+  "kp": {
+   "name": "Petra Fässler Wälti",
+   "funktion": "HR Business Partnerin",
+   "tel": "+41 58 285 3570",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung auf jobs.helvetia.com, keine Personalvermittlungen",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258394f59",
+  "p": 70,
+  "e": "pruefen",
+  "plus": [
+   "Serviceverantwortung passt zur Leitung des Customer Care Center als Head of Business Transformation bei mobilog AG.",
+   "Führung einer internationalen Organisation passt zur COO-Rolle bei Truninger-Plot24 mit 11 Standorten und rund 100 indirekt Geführten.",
+   "Optimierung von Serviceprozessen passt zur Verantwortung für Qualität und Reporting bei mobilog AG.",
+   "Verhandlungssicheres Deutsch und Englisch passen zu Deutsch als Muttersprache und Englisch C1."
+  ],
+  "minus": [
+   "Globale Service- und Reparaturleitung statt Gesamtverantwortung für Operations, Supply Chain oder Unternehmen.",
+   "Erwartet wird Erfahrung in der Monetarisierung von Service- und Reparaturgeschäften, die im Profil nicht belegt ist.",
+   "Arbeitsort Köniz bei Bern; internationale Reisebereitschaft vorausgesetzt."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Arbeitgeber Haag-Streit laut jobagent-Text. Karriereseite haag-streit.com lieferte direkt HTTP 403; laut Browser-Helfer ist die Stelle dort nicht aufgeführt. Beurteilung nach jobagent-Text.",
+  "an": "sie",
+  "ton": "sachlich, per Sie, Executive-Search-Stil",
+  "sp": "de",
+  "kp": {
+   "name": "Lars Aeschbacher",
+   "funktion": "",
+   "tel": "+41 31 950 55 50",
+   "mail": ""
+  },
+  "weg": "Elektronisches Dossier über Meister Executive Search AG",
+  "arbeitgeber": "Haag-Streit"
  },
  {
   "id": "3258385171",
@@ -1579,6 +2133,220 @@
    "mail": ""
   },
   "weg": "Online-Bewerbung über das Refline-Portal des Kantons Luzern",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258357145",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Beschaffung, Prozesse und ERP: Head of Supply Chain bei Helion mit Einkauf, Category Management und SAP S/4HANA.",
+   "Leitung fachübergreifender Veränderungsprojekte: Head of Business Transformation bei mobilog mit Projekten und Reporting.",
+   "Verlangter Hochschulabschluss, etwa Business Engineering: Bachelor of Engineering in Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: Projektrolle ohne Linienführung, direkt der Abteilungsleitung unterstellt.",
+   "Schwerpunkt auf Digitalisierung, Beschaffungscontrolling und internem Kontrollsystem; Erfahrung mit IKS nicht belegt.",
+   "Umfeld Hochschule statt Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ethz.ch/job/view/JOPG_ethz_QYknZwwPuK6BxEieIs",
+  "fh": "Stellenportal jobs.ethz.ch geprüft, «Procurement Excellence Manager (m/w/d)» Zürich gelistet und vollständig gelesen. Gleiche Stelle wie 325835426b.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, institutionell, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Patrick Müller-Grau",
+   "funktion": "Leiter Procurement Services VPIN",
+   "tel": "044 633 27 61",
+   "mail": "patrick.muellergrau@ethz.ch"
+  },
+  "weg": "Ausschliesslich Online-Bewerbungsportal der ETH Zürich; keine Bewerbung per E-Mail oder Post",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258354779",
+  "p": 30,
+  "e": "lassen",
+  "plus": [
+   "Gesamtverantwortung für die operative Führung: COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Führung von Bereichsleitenden: bei mobilog 5 direkte und rund 20 indirekte Mitarbeitende.",
+   "Weiterentwicklung von Prozess- und Qualitätsmanagement: Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog."
+  ],
+  "minus": [
+   "Obergrenze 30: Sozialinstitution mit Betreuung und betreutem Wohnen für Menschen mit Beeinträchtigungen.",
+   "Erfahrung in der Zusammenarbeit mit Behörden und im Subventionswesen ist im Profil nicht ausgewiesen."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://raz-stiftung.ch/stellenangebote/",
+  "fh": "Stellenseite raz-stiftung.ch/stellenangebote geprüft, «Geschäftsleiter/in RAZ (Pensum 100%)» in Herzogenbuchsee gelistet und vollständig gelesen.",
+  "an": "sie",
+  "ton": "sachlich, sozial engagiert, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Daniel Arn",
+   "funktion": "Stiftungsratspräsident",
+   "tel": "+41 79 330 31 75",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über «Jetzt bewerben» (join.com), verlinkt auf raz-stiftung.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325835426b",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Mehrjährige Beschaffungserfahrung und ERP: Head of Supply Chain bei Helion, Einkaufsvolumen rund 60 Mio. CHF, SAP S/4HANA.",
+   "Organisationale Veränderung und Kennzahlen: Head of Business Transformation bei mobilog mit Projekten und Reporting.",
+   "Hochschulabschluss: Bachelor of Engineering in Wirtschaftsingenieurwesen, Executive MBA HSG in Arbeit."
+  ],
+  "minus": [
+   "Obergrenze 45: Manager ohne Linienführung; leitet nur fachübergreifende Projektteams.",
+   "Kenntnisse im internen Kontrollsystem und Business-Intelligence-Werkzeugen sind im Profil nicht ausdrücklich belegt.",
+   "Umfeld Hochschule statt Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ethz.ch/job/view/JOPG_ethz_QYknZwwPuK6BxEieIs",
+  "fh": "Stellenportal jobs.ethz.ch geprüft, «Procurement Excellence Manager (m/w/d)» Zürich gelistet und vollständig gelesen. Gleiche Stelle wie 3258357145.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, institutionell, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Patrick Müller-Grau",
+   "funktion": "Leiter Procurement Services VPIN",
+   "tel": "044 633 27 61",
+   "mail": "patrick.muellergrau@ethz.ch"
+  },
+  "weg": "Ausschliesslich Online-Bewerbungsportal der ETH Zürich; keine Bewerbung per E-Mail oder Post",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258345053",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Leitung einer Geschäftsstelle mit Personal, Finanzen und Budget: COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Koordination übergreifender Projekte und Weiterentwicklung der Organisation: Head of Business Transformation bei mobilog."
+  ],
+  "minus": [
+   "Obergrenze 55: zweite Landessprache auf sehr gutem Niveau verlangt, im Profil nicht belegt.",
+   "Politisch-administrative Geschäftsstelle; Kenntnisse des Föderalismus und politischer Prozesse nicht belegt.",
+   "Umfeld Verwaltung/Politik in Bern statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Verlangt werden sehr gute Kenntnisse in mindestens zwei Landessprachen; neben Deutsch ist keine weitere Landessprache belegt.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://kdk.ch/fileadmin/redaktion/jobs/26.12.05_Inserat_Geschaeftsfuehrer_KdK_d.pdf",
+  "fh": "Website kdk.ch/jobs geprüft, Inserat als PDF «26.12.05_Inserat_Geschaeftsfuehrer_KdK_d.pdf» verlinkt und vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, politisch-institutionell, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Roland Mayer",
+   "funktion": "Geschäftsführer der chS",
+   "tel": "031 320 30 10",
+   "mail": ""
+  },
+  "weg": "Bewerbung bis 10. Januar 2027 an sandra.berther@ur.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258333134",
+  "p": 86,
+  "e": "bewerben",
+  "plus": [
+   "Gesamtverantwortung für technische, finanzielle und administrative Abläufe: COO und GL-Mitglied bei Truninger-Plot24.",
+   "Linienführung von knapp 20 Mitarbeitenden: bei mobilog 5 direkte und rund 20 indirekte Mitarbeitende.",
+   "Ingenieurstudium: Bachelor of Engineering in Wirtschaftsingenieurwesen.",
+   "Sicherheits- und Umweltvorgaben: Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog."
+  ],
+  "minus": [
+   "Schwerpunkt auf Instandhaltung und Erneuerung von Wasserkraftwerken; Instandhaltung im Profil nicht belegt.",
+   "Betrieb kritischer Infrastruktur und Kenntnisse der Stromerzeugung sind im Profil nicht ausgewiesen."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://www.stadt-zuerich.ch/jobs/de/ewz-52646.html",
+  "fh": "ewz.ch und stadt-zuerich.ch/jobs/de/ewz-52646.html geprüft; dieselbe Stelle «Betriebsleiter*in Kraftwerke an der Limmat», Arbeitsort Wettingen, auf der Stadtseite vollständig gelesen.",
+  "an": "du",
+  "ton": "locker-sachlich, per du, technisch und nachhaltigkeitsorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Rahel Struchen",
+   "funktion": "",
+   "tel": "+41 58 319 20 45",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über SuccessFactors der Stadt Zürich (Referenz 52646)",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258327049",
+  "p": 59,
+  "e": "lassen",
+  "plus": [
+   "Mitglied der Geschäftsleitung: COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Digitale Transformation sowie Prozess- und Qualitätsmanagement: Head of Business Transformation bei mobilog."
+  ],
+  "minus": [
+   "Schwerpunkt Finanzen, Controlling und Finanzierung; fundierte Kenntnisse in Finanzen und Controlling nicht ausdrücklich belegt.",
+   "Verständnis der öffentlichen Verwaltung und politischer Entscheidungsprozesse verlangt, im Profil nicht ausgewiesen.",
+   "Umfeld kantonale Verwaltung statt Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "80-90%",
+  "t": "2026-12-27",
+  "fu": "https://live.solique.ch/ktzh/job/details/4118809/",
+  "fh": "Stellenportal Kanton Zürich live.solique.ch geprüft, «Bereichsleitung Finanzen und Support (m/w/d)» Fachstelle Integration, Zürich, vollständig gelesen.",
+  "an": "du",
+  "ton": "per du, sachlich, verwaltungsnah, gesellschaftspolitisch",
+  "sp": "de",
+  "kp": {
+   "name": "Nina Gilgen",
+   "funktion": "Leiterin Fachstelle Integration",
+   "tel": "+41 43 259 25 31",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Stellenportal des Kantons Zürich; nur Direktbewerbungen",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258324a38",
+  "p": 86,
+  "e": "bewerben",
+  "plus": [
+   "Leitung des Betriebs dreier Kraftwerke: COO bei Truninger-Plot24 mit Verantwortung für Produktion, IT und 11 Standorte.",
+   "Finanzielle Verantwortung für den Betrieb: bei Helion Energy Budget von rund 4 Mio. CHF als Head of Supply Chain.",
+   "Verlangtes Ingenieurstudium und Linienführung: Bachelor of Engineering, aktuell Führung von 5 direkten Mitarbeitenden bei mobilog."
+  ],
+  "minus": [
+   "Arbeitsort laut Inserat Wettingen statt Zürich; bis 30 Minuten ab Schafisheim, daher 20 statt 16 Ortspunkte.",
+   "Schwerpunkt auf Instandhaltung und Erneuerung von Wasserkraftwerken; Instandhaltung im Profil nicht belegt.",
+   "Betrieb kritischer Infrastruktur und Kenntnisse der Stromerzeugung sind im Profil nicht ausgewiesen."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://www.stadt-zuerich.ch/jobs/de/ewz-52646.html",
+  "fh": "ewz.ch und stadt-zuerich.ch/jobs/de/ewz-52646.html geprüft; dieselbe Stelle «Betriebsleiter*in Kraftwerke an der Limmat», Arbeitsort Wettingen, auf der Stadtseite vollständig gelesen. Gleiche Stelle wie 3258333134.",
+  "an": "du",
+  "ton": "locker-sachlich, per du, technisch und nachhaltigkeitsorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Rahel Struchen",
+   "funktion": "",
+   "tel": "+41 58 319 20 45",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über SuccessFactors der Stadt Zürich (Referenz 52646)",
   "arbeitgeber": ""
  }
 ]
