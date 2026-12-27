@@ -3420,6 +3420,37 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258377159",
+  "p": 68,
+  "e": "pruefen",
+  "plus": [
+   "Gesamtverantwortung für Services und Mitglied der Schulleitung; Profil: COO und GL-Mitglied bei Truninger-Plot24.",
+   "Prozess- und Organisationsentwicklung sowie bereichsübergreifende Projekte; Profil: Head of Business Transformation bei mobilog.",
+   "Hochschulabschluss und Führungserfahrung; Profil: Bachelor Wirtschaftsingenieurwesen, bei mobilog 5 direkt und ~20 indirekt geführt."
+  ],
+  "minus": [
+   "Umfeld Berufsfachschule und öffentliche Verwaltung statt Industrie, Handel oder Technik.",
+   "Verständnis für den Bildungsauftrag einer Berufsfachschule und Erfahrung im Schulbetrieb nicht belegt.",
+   "Interne Schuldienstleistungen, keine Verantwortung für Supply Chain, Einkauf oder Produktion."
+  ],
+  "ko": "",
+  "pensum": "80–100 %",
+  "t": "2026-12-27",
+  "fu": "https://www.zg.ch/jobs/offene-stellen/leiterin-leiter-services-und-mitglied-der-schulleitung/6ef8de3b-fd0f-4154-a0ad-8dd0e43eeb7d",
+  "fh": "zg.ch lieferte beim direkten Abruf HTTP 403; Inserat «Leiterin / Leiter Services und Mitglied der Schulleitung» auf zg.ch durch Browser-Helfer gelesen und vollständig geprüft.",
+  "an": "sie",
+  "ton": "sachlich, wertschätzend, per Sie, Bildungsinstitution",
+  "sp": "de",
+  "kp": {
+   "name": "Patrick Stalder",
+   "funktion": "Amtsleiter & Rektor",
+   "tel": "041 594 13 23",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über den Bewerbungslink auf zg.ch",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258353661",
   "p": 44,
   "e": "lassen",
@@ -3539,6 +3570,66 @@
    "mail": "hr@ivbe.ch"
   },
   "weg": "Online-Bewerbung über stellen.ivbe.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325776524a",
+  "p": 54,
+  "e": "lassen",
+  "plus": [
+   "Führung des Kundendienstes und Weiterentwicklung von Serviceprozessen; Profil: Customer Care Center bei mobilog.",
+   "Kundenzufriedenheit und Servicequalität; Profil: Leiter Kundenauftragszentrum bei Regent.",
+   "Digitalisierung und Prozessoptimierung; Profil: Head of Business Transformation bei mobilog."
+  ],
+  "minus": [
+   "KO: Führungserfahrung in beruflicher Vorsorge oder Versicherung fehlt im Profil.",
+   "Umfeld Pensionskasse und Finanzwesen statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Zwingend ist mehrjährige Führungserfahrung in der beruflichen Vorsorge oder im Versicherungsumfeld; diese fehlt im Profil.",
+  "pensum": "80–100 %",
+  "t": "2026-12-27",
+  "fu": "https://bvk.ch/de/jobs/job-detail/leiter-in-kundendienst-80-100",
+  "fh": "Direkter Abruf von bvk.ch scheiterte wiederholt an Verbindungsfehlern; Inserat «Leiter/in Kundendienst (80-100%)» auf bvk.ch durch Browser-Helfer gelesen und vollständig geprüft.",
+  "an": "sie",
+  "ton": "sachlich, professionell, per Sie, Finanzdienstleister",
+  "sp": "de",
+  "kp": {
+   "name": "Sabine Nossa",
+   "funktion": "Leiterin Vorsorge | Mitglied der Geschäftsleitung",
+   "tel": "058 470 44 12",
+   "mail": "sabine.nossa@bvk.ch"
+  },
+  "weg": "Nur Direktbewerbung über das Bewerbungstool der BVK",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257756262",
+  "p": 54,
+  "e": "lassen",
+  "plus": [
+   "Führung des Kundendienstes und Weiterentwicklung von Serviceprozessen; Profil: Customer Care Center bei mobilog.",
+   "Kundenzufriedenheit und Servicequalität; Profil: Leiter Kundenauftragszentrum bei Regent.",
+   "Digitalisierung und Prozessoptimierung; Profil: Head of Business Transformation bei mobilog."
+  ],
+  "minus": [
+   "KO: Führungserfahrung in beruflicher Vorsorge oder Versicherung fehlt im Profil.",
+   "Umfeld Pensionskasse und Finanzwesen statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Zwingend ist mehrjährige Führungserfahrung in der beruflichen Vorsorge oder im Versicherungsumfeld; diese fehlt im Profil.",
+  "pensum": "80–100 %",
+  "t": "2026-12-27",
+  "fu": "https://bvk.ch/de/jobs/job-detail/leiter-in-kundendienst-80-100",
+  "fh": "Direkter Abruf von bvk.ch scheiterte wiederholt an Verbindungsfehlern; Inserat «Leiter/in Kundendienst (80-100%)» auf bvk.ch durch Browser-Helfer gelesen und vollständig geprüft. Gleiche Stelle wie 325776524a.",
+  "an": "sie",
+  "ton": "sachlich, professionell, per Sie, Finanzdienstleister",
+  "sp": "de",
+  "kp": {
+   "name": "Sabine Nossa",
+   "funktion": "Leiterin Vorsorge | Mitglied der Geschäftsleitung",
+   "tel": "058 470 44 12",
+   "mail": "sabine.nossa@bvk.ch"
+  },
+  "weg": "Nur Direktbewerbung über das Bewerbungstool der BVK",
   "arbeitgeber": ""
  },
  {
@@ -3876,6 +3967,36 @@
    "mail": "norina.frey@economiesuisse.ch"
   },
   "weg": "per E-Mail an personal@economiesuisse.ch bis 10. Januar 2027",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258315471",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Transformation und Projekte als Head of Business Transformation bei mobilog AG.",
+   "IT-Verantwortung als COO bei Truninger-Plot24; Bachelor of Engineering Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: Pensum nur 40–50 % und Projektstelle ohne Linienführung.",
+   "IT-Fachapplikationen und EDV-Support statt Gesamtverantwortung.",
+   "Öffentliche Verwaltung im Justizvollzug."
+  ],
+  "ko": "",
+  "pensum": "40-50%",
+  "t": "2026-12-27",
+  "fu": "https://www.zg.ch/jobs/offene-stellen/projektleiterin-projektleiter-digitalisierung-und-fachapplikationsverantwortung/475d0adf-c618-40fc-8b52-ffb277c3727b",
+  "fh": "jobagent.ch meldet das Inserat als offline. Direkter Abruf von zg.ch lieferte HTTP 403; der Browser-Helfer erfasste die weiterhin vorhandene Stelle auf zg.ch vollständig.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, wertschätzende Verwaltungssprache",
+  "sp": "de",
+  "kp": {
+   "name": "Simon Miethlich",
+   "funktion": "Leiter des Amts für Justizvollzug",
+   "tel": "041 595 60 00",
+   "mail": ""
+  },
+  "weg": "Online über den Bewerbungslink auf zg.ch",
   "arbeitgeber": ""
  },
  {
@@ -4485,6 +4606,67 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258304d73",
+  "p": 87,
+  "e": "bewerben",
+  "plus": [
+   "Operative Gesamtverantwortung passt zur COO-Rolle bei Truninger-Plot24 mit Produktion, IT und 11 Standorten.",
+   "Budget- und Kostensteuerung ist belegt als Head of Supply Chain bei Helion Energy mit rund 4 Mio. CHF Budget.",
+   "Bachelor Wirtschaftsingenieurwesen und laufender Executive MBA HSG passen zur gewünschten betriebswirtschaftlichen Ausbildung."
+  ],
+  "minus": [
+   "Fundierte Branchenerfahrung und ein Netzwerk in der Lebensmittelindustrie sind im Profil nicht belegt.",
+   "Ergebnis-, Liquiditäts- und Investitionsverantwortung sowie ausgewiesene Vertriebserfahrung sind nicht belegt.",
+   "Arbeitsort Marbach LU im Entlebuch; regionale Verbundenheit wird erwartet."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Arbeitgeber laut Inserat: Bergkäserei Marbach AG. Direkter Abruf von kaeserei-marbach.ch lieferte HTTP 403; nicht umgangen. Browser-Helfer prüfte die Arbeitgeberseite «Stellen & Ausbildung»; die Geschäftsführerstelle ist dort nicht ausgeschrieben. Beurteilung anhand des heutigen jobagent-Texts.",
+  "an": "sie",
+  "ton": "sachlich, per Sie, unternehmerisch und regional verwurzelt",
+  "sp": "de",
+  "kp": {
+   "name": "Manuel Lanz",
+   "funktion": "",
+   "tel": "",
+   "mail": "manuel.lanz@foodtechscout.com"
+  },
+  "weg": "Online-Bewerbung über den Vermittler FoodTechScout AG",
+  "arbeitgeber": "Bergkäserei Marbach AG"
+ },
+ {
+  "id": "32577a4c70",
+  "p": 26,
+  "e": "lassen",
+  "plus": [
+   "Aufbau von Prozessen und Teamführung passen zur COO-Rolle bei Truninger-Plot24 mit 11 Standorten.",
+   "Qualitätsmanagement passt zum aktuellen Verantwortungsbereich Qualität/Umwelt/Sicherheit bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 30: Leitung einer Apothekenfiliale mit Teamleitung und Mitarbeit im Tagesgeschäft.",
+   "Eidgenössisches Apothekerdiplom und selbständige Berufsausübungsbewilligung fehlen im Profil.",
+   "Arbeitsort Uster-Ost im Zürcher Oberland."
+  ],
+  "ko": "Zwingend sind der Abschluss als eidg. dipl. Apotheker/in und eine selbständige Berufsausübungsbewilligung; beides fehlt im Profil.",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://wd502.myworkdaysite.com/recruiting/medbase/Medbase_jobs/job/Uster-Ost-Apo/Geschftsfhrende-r-Apotheker-in--a--80---100-_JR07160",
+  "fh": "Workday-Portal von Medbase lädt das Inserat nur mit JavaScript; «Geschäftsführende:r Apotheker:in (a) 80 - 100%» in Uster-Ost heute vom Browser-Helfer vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, motivierend, per du, kundenorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Workday-Portal von Medbase",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258423675",
   "p": 45,
   "e": "lassen",
@@ -4530,8 +4712,8 @@
   "ko": "",
   "pensum": "100%",
   "t": "2026-12-27",
-  "fu": "",
-  "fh": "Karriereseite der Raiffeisenbank Schänis-Amden verweist auf jobs.raiffeisen.ch; dieses Portal lieferte HTTP 403; nicht umgangen. Browser-Helfer angefragt. Beurteilung anhand des heutigen jobagent-Texts.",
+  "fu": "https://jobs.raiffeisen.ch/offene-stellen/leitung-services-mitglied-der-bankleitung-w-m-d/a13ec24e-2281-45c3-8baa-6e6cb7e555aa",
+  "fh": "Direkter Abruf von jobs.raiffeisen.ch lieferte HTTP 403; nicht umgangen. «Leitung Services, Mitglied der Bankleitung (w/m/d)» der Raiffeisenbank Schänis-Amden in Schänis heute vom Browser-Helfer auf jobs.raiffeisen.ch vollständig gelesen.",
   "an": "du",
   "ton": "persönlich, per du, familiär und werteorientiert",
   "sp": "de",
@@ -4541,7 +4723,7 @@
    "tel": "+41 (55) 6192023",
    "mail": ""
   },
-  "weg": "Online-Bewerbung",
+  "weg": "Online-Bewerbung über jobs.raiffeisen.ch",
   "arbeitgeber": ""
  },
  {
@@ -4723,6 +4905,35 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258447075",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Führung mehrerer Standorte: als COO und Mitglied der Geschäftsleitung bei Truninger-Plot24 11 Standorte verantwortet.",
+   "Produktmanagement für Konsumgüter: Product Manager bei Regent Beleuchtungskörper; Deutsch Muttersprache und Englisch C1."
+  ],
+  "minus": [
+   "Obergrenze 55: fliessend Französisch ist unerlässlich und im Profil nicht belegt.",
+   "Verlangt werden über zehn Jahre im Vertrieb oder Retail sowie P&L-Verantwortung; P&L-Verantwortung ist nicht belegt."
+  ],
+  "ko": "Fliessend Französisch ist ausdrücklich unerlässlich, im Profil ist Französisch nicht belegt.",
+  "pensum": "Festanstellung (Pensum nicht angegeben)",
+  "t": "2026-12-27",
+  "fu": "https://luxuryexperts.zohorecruit.com/jobs/Careers/371743000024879090/Country-Retail-Director-Switzerland-Premium-Accessories?source=CareerSite",
+  "fh": "Vermittler Luxury Experts; Arbeitgeber nicht genannt. Die Jobseite luxuryexperts.ch lädt per JavaScript; eingebundenes Zoho-Portal über den Browser-Helfer geöffnet und vollständig gelesen.",
+  "an": "en",
+  "ton": "englisch, kommerziell, dynamisch, leistungsorientiert",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Bewerbung mit Lebenslauf über den Vermittler Luxury Experts",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258446b74",
   "p": 45,
   "e": "lassen",
@@ -4751,6 +4962,65 @@
    "mail": ""
   },
   "weg": "Nur Online-Bewerbung auf jobs.migros.ch, keine Bewerbung per Post",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258445665",
+  "p": 69,
+  "e": "pruefen",
+  "plus": [
+   "Abteilungs- und Budgetverantwortung: bei Helion Energy Einkauf, Lager und Logistik mit rund 4 Mio. CHF Budget geführt.",
+   "Handwerklich-technische Grundlage als Werkzeugmechaniker und Konstrukteur bei Vitra; Deutsch Muttersprache."
+  ],
+  "minus": [
+   "Viel operative Mitarbeit: AVOR, Ausmass, Abrechnung und selbständige Führung von Ausführungsprojekten.",
+   "Verlangt wird eine Ausbildung als Maler, Gipser-Trockenbauer, Maurer oder in einem verwandten Beruf; Erfahrung im Baunebengewerbe fehlt."
+  ],
+  "ko": "",
+  "pensum": "100 %",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Vermittler Impirio; Arbeitgeber im Inserat nicht genannt. Jobsuche auf impirio.ch nach «Abteilungsleiter» und «Trockenbau» geprüft, Stelle nicht gefunden. Beurteilung nach jobagent-Text.",
+  "an": "du",
+  "ton": "direkt, per du, etwas unredigiert und werblich",
+  "sp": "de",
+  "kp": {
+   "name": "Jürg Zenger",
+   "funktion": "Personalberater",
+   "tel": "044 204 55 40",
+   "mail": ""
+  },
+  "weg": "Nur über Vermittler Impirio: Unterlagen per E-Mail an Jürg Zenger oder telefonisch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258444c46",
+  "p": 65,
+  "e": "pruefen",
+  "plus": [
+   "Geschäftsleitung und Betrieb mehrerer Standorte: COO bei Truninger-Plot24 mit 11 Standorten und rund 100 indirekten Mitarbeitenden.",
+   "Weiterentwicklung von Organisationen: seit 2026 Head of Business Transformation bei mobilog AG."
+  ],
+  "minus": [
+   "Langjährige Erfahrung im Schweizer Asyl- und Migrationsbereich sowie Kenntnisse des Migrationsrechts fehlen im Profil.",
+   "Verlangt werden sehr gute Kenntnisse zweier Amtssprachen und gute Kenntnisse der dritten; Französisch ist nicht belegt.",
+   "Bundesverwaltung, ausserhalb des Zielumfelds Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "80–100 %",
+  "t": "2026-12-27",
+  "fu": "https://jobs.admin.ch/offene-stellen/vizedirektor-in-und-chef-in-direktionsbereich-bundesasylzentren/4263becd-f80c-43fe-94a5-650648f11eb6",
+  "fh": "Direkter Abruf von jobs.admin.ch lieferte 403; Stellenseite des Bundes über den Browser-Helfer geöffnet und vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, Sprache der Bundesverwaltung",
+  "sp": "de",
+  "kp": {
+   "name": "Jenny Hutter",
+   "funktion": "",
+   "tel": "+41 58 46 58604",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung auf jobs.admin.ch, Anmeldeschluss 22. Januar 2027",
   "arbeitgeber": ""
  },
  {
@@ -4783,6 +5053,36 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258436856",
+  "p": 35,
+  "e": "lassen",
+  "plus": [
+   "Führung und Entwicklung von Teams: bei mobilog AG 5 direkte und rund 20 indirekte Mitarbeitende.",
+   "Verhandlungen und Handel: Einkauf und Category Management bei Helion Energy, Produktmanagement bei Regent Beleuchtungskörper."
+  ],
+  "minus": [
+   "Obergrenze 35: Arbeitsort laut Firmeninserat Neuchâtel oder Lausanne, weiter entfernt als der allgemeine Eingabeort Schweiz.",
+   "Vertriebsführung im Aussendienst; mehrere Jahre Erfahrung im Aussendienst sind im Profil nicht belegt.",
+   "Französischsprachiges Einsatzgebiet; Französisch im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "100 %",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Berner-Workday-Portal lieferte direkt 429; über den Browser-Helfer eine entsprechende Regionalstelle in Neuchâtel/Lausanne gefunden, deren Text aber nur Aufgaben und keine Anforderungen enthält. Beurteilung nach dem vollständigen jobagent-Text.",
+  "an": "du",
+  "ton": "motivierend, locker, per du, vertriebsorientiert",
+  "sp": "fr",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über «Postuler», mit Angaben zu Lohnvorstellung und Eintrittstermin",
+  "arbeitgeber": ""
+ },
+ {
   "id": "325843666e",
   "p": 30,
   "e": "lassen",
@@ -4812,6 +5112,35 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258435a33",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Transformation: seit 2026 Head of Business Transformation bei mobilog AG mit Projekten und Reporting.",
+   "IT- und ERP-Bezug: als COO bei Truninger-Plot24 auch für IT verantwortlich, bei Helion Energy SAP S/4HANA; Englisch C1."
+  ],
+  "minus": [
+   "Obergrenze 45: Beratungs- und Projektrolle ohne erkennbare Linienführung; zudem IT- und Datenschwerpunkt.",
+   "Verlangt werden über zehn Jahre als Software Engineer, Technologiearchitekt oder Technology Leader; im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80–100 %",
+  "t": "2026-12-27",
+  "fu": "https://jobs.pwc.ch/offene-stellen/senior-manager-director-cloud-data-ai-ai-native-business-applications/cf94327d-6e1e-4df9-b250-e1f101a87878",
+  "fh": "Direkter Abruf von jobs.pwc.ch lieferte 403; Arbeitgeberportal über den Browser-Helfer geöffnet und die Stellenseite in Zürich vollständig gelesen.",
+  "an": "en",
+  "ton": "englisch, professionell, technologieorientiert, Beratungssprache",
+  "sp": "en",
+  "kp": {
+   "name": "Robert Jacsman",
+   "funktion": "",
+   "tel": "+41 58 792 16 24",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung auf dem Karriereportal jobs.pwc.ch",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258434a77",
   "p": 55,
   "e": "lassen",
@@ -4838,6 +5167,472 @@
    "mail": "luzern@joerg-lienert.ch"
   },
   "weg": "Online-Bewerbungsformular beim Vermittler Jörg Lienert AG",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258426c33",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Budget- und Reporting-Erfahrung: Budget von rund 4 Mio. CHF bei Helion Energy, heute Reporting bei mobilog AG.",
+   "Automobilumfeld: seit 2026 Head of Business Transformation bei mobilog AG (AMAG); Deutsch Muttersprache, Englisch C1."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachstelle im Paid-Media-Reporting ohne Linienführung.",
+   "Fünf Jahre Erfahrung in Paid Media oder Mediaagentur sowie Kenntnisse von Werbeplattformen sind nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "Vollzeit",
+  "t": "2026-12-27",
+  "fu": "https://jobs.emilfrey.ch/Paid-Media-Performance-Manager-de-j2210.html",
+  "fh": "Stellenportal jobs.emilfrey.ch geprüft, «Paid Media Performance Manager» der Emil Frey Digital AG in Zürich vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, per du, sachlich und strukturiert",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über «Jetzt bewerben!» auf jobs.emilfrey.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258425761",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "SAP-Erfahrung: SAP S/4HANA als Head of Supply Chain Management bei Helion Energy.",
+   "Führung und Transformation: als COO bei Truninger-Plot24 Produktion und IT verantwortet, heute Head of Business Transformation bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 55: IT-Schwerpunkt auf SAP-Plattformen, Basis und AI.",
+   "Fundiertes SAP-Basis-Wissen, IT-Architektur und Platform Engineering sind im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80–100 %",
+  "t": "2026-12-27",
+  "fu": "https://www.careers-page.com/ffi-advisory/job/4R7W4697",
+  "fh": "Vermittler FFI Advisory: eigenes Portal careers-page.com/ffi-advisory geprüft, Stelle in Zürich gelistet und vollständig gelesen; Arbeitgeber im Inserat nicht namentlich genannt.",
+  "an": "du",
+  "ton": "sachlich, knapp, technisch, per du",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Portal des Vermittlers FFI Advisory",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258423953",
+  "p": 30,
+  "e": "lassen",
+  "plus": [
+   "Führung mehrerer Einheiten: als COO bei Truninger-Plot24 11 Standorte und rund 100 indirekte Mitarbeitende verantwortet.",
+   "Kosten- und Qualitätssteuerung: Budget von rund 4 Mio. CHF bei Helion Energy, heute Qualität und Sicherheit bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 30: Gastronomie am Flughafen Zürich.",
+   "Verlangt werden mindestens fünf Jahre Führungserfahrung in der Gastronomie und eine gastronomische Weiterbildung; beides fehlt im Profil."
+  ],
+  "ko": "",
+  "pensum": "100 %",
+  "t": "2026-12-27",
+  "fu": "https://careers.avoltaworld.com/job/Unit-Manager-Multi-Brands-&-Coffee-Bars-%28mwd%29-100/1467296833/",
+  "fh": "autogrill.ch verweist auf das Karriereportal careers.avoltaworld.com; «Unit Manager Multi Brands & Coffee Bars» am Flughafen Zürich dort vollständig gelesen.",
+  "an": "du",
+  "ton": "unternehmerisch, dynamisch, per du, internationale Konzernsprache",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung auf dem Karriereportal von Avolta",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258423848",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Lieferantenmanagement und Konditionen: Einkauf und Category Management bei Helion Energy mit rund 60 Mio. CHF Einkaufsvolumen.",
+   "Portfolio und Produktmanagement: Product Manager bei Regent Beleuchtungskörper und zuvor bei SensoPart."
+  ],
+  "minus": [
+   "Obergrenze 45: Managerrolle im Sales-Team ohne erkennbare Linienführung.",
+   "Erfahrung im indirekten IT-Vertrieb sowie mit Partnerprogrammen und Lizenzmodellen von IT-Herstellern nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://recruitingapp-2726.umantis.com/Vacancies/977/Description/1",
+  "fh": "Karriereseite itris.ch und eingebundenes Umantis-Portal geprüft; «Strategic Vendor Manager (w/m)» an den genannten Standorten vollständig gelesen.",
+  "an": "gemischt",
+  "ton": "freundlich, überwiegend per du, sachlich",
+  "sp": "de",
+  "kp": {
+   "name": "Erika Rodrigues",
+   "funktion": "HR Recruiting Assistent",
+   "tel": "+41 56 418 65 65",
+   "mail": "personal@itris.ch"
+  },
+  "weg": "Nur Online-Bewerbung über ITRIS mit Foto, Lebenslauf und Zeugnissen; keine externen Vermittler",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258417765",
+  "p": 73,
+  "e": "pruefen",
+  "plus": [
+   "Führung eines Bereichs mit Budget: bei Helion Energy Einkauf, Lager und Logistik sowie ein Budget von rund 4 Mio. CHF verantwortet.",
+   "Technisch-handwerkliche Grundlage als Werkzeugmechaniker und Konstrukteur bei Vitra; ERP-Erfahrung mit SAP S/4HANA."
+  ],
+  "minus": [
+   "Verlangt werden eine Grundausbildung im Baugewerbe und tiefgründige Erfahrung in der Kalkulation von Gipser- und Trockenbauprojekten.",
+   "Viel operative Mitarbeit (AVOR, Ausmass, Abrechnung, Ausführungsprojekte); Ausschreibungen im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "100 %",
+  "t": "2026-12-27",
+  "fu": "https://groupe-egli.ch/content/uploads/2026/12/Abteilungsleiter-Gipser_TB_dez26-1.pdf",
+  "fh": "Karriereseite groupe-egli.ch geprüft; Stelleninserat «Abteilungsleiter*in Gipserei und Trockenbau» der Egli AG Zürich als PDF verlinkt und vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, sachlich, per du, gewerblich",
+  "sp": "de",
+  "kp": {
+   "name": "Isabel Edelmann",
+   "funktion": "",
+   "tel": "+41 32 331 99 19",
+   "mail": ""
+  },
+  "weg": "Per E-Mail an HR@groupe-egli.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258416965",
+  "p": 33,
+  "e": "lassen",
+  "plus": [
+   "Reporting und Kennzahlen: seit 2026 als Head of Business Transformation bei mobilog AG unter anderem für Reporting und Qualität zuständig.",
+   "Technisches Hochschulstudium: Bachelor of Engineering Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachstelle für Verfahrenstechnik und Datenanalyse ohne Linienführung.",
+   "Abwassertechnik, SQL sowie Programmierung in Python oder R sind im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "60–80 %",
+  "t": "2026-12-27",
+  "fu": "https://gvrz.ch/wp-content/uploads/2026/12/Stelleninserat-Verfahren-und-Datenanalyse.pdf",
+  "fh": "Website gvrz.ch geprüft; Stelleninserat «Ingenieur/in für Verfahrenstechnik und Datenanalyse (60-80%)» als PDF verlinkt und vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, sachlich, per du, sinnorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Thomas Klaus",
+   "funktion": "Betriebsleiter",
+   "tel": "041 784 11 60",
+   "mail": "thomas.klaus@gvrz.ch"
+  },
+  "weg": "Bewerbungsunterlagen an info@gvrz.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258416661",
+  "p": 41,
+  "e": "lassen",
+  "plus": [
+   "Technisches Grundverständnis durch Bachelor Wirtschaftsingenieurwesen und frühere Tätigkeit als Konstrukteur bei Vitra.",
+   "Kennzahlen und Reporting gehören zu Fabians Aufgaben als Head of Business Transformation bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachstelle ohne Führungsverantwortung, zudem Schwerpunkt Datenanalyse.",
+   "Verlangt werden Verfahrenstechnik der Abwasserreinigung, SQL sowie Python oder R; diese Kenntnisse sind nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "60–80%",
+  "t": "2026-12-27",
+  "fu": "https://gvrz.ch/wp-content/uploads/2026/12/Stelleninserat-Verfahren-und-Datenanalyse.pdf",
+  "fh": "Offene Stellen auf gvrz.ch geprüft; aktuelles PDF-Stelleninserat des GVRZ heute vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, persönlich per du, sachlich und gemeinwohlorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Thomas Klaus",
+   "funktion": "Betriebsleiter",
+   "tel": "041 784 11 60",
+   "mail": "thomas.klaus@gvrz.ch"
+  },
+  "weg": "per Mail an info@gvrz.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258414d67",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Technische Ausbildung als Werkzeugmechaniker, Konstrukteur bei Vitra und Bachelor Wirtschaftsingenieurwesen.",
+   "Deutsch als Muttersprache und Englisch C1; Industrieerfahrung bei Regent Beleuchtungskörper."
+  ],
+  "minus": [
+   "Obergrenze 45: technische Fachstelle ohne Führungsverantwortung.",
+   "Auslegung und Inbetriebsetzung von Zentrifugen sind nicht belegt; bis zu 25 % Reisetätigkeit."
+  ],
+  "ko": "",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ferrum.net/job/Schafisheim-Verfahrensingenieur/1381974355/",
+  "fh": "Stellenportal jobs.ferrum.net der Ferrum Gruppe: Verfahrensingenieur in Schafisheim heute vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, persönlich per du, familienunternehmenstypisch und sachlich",
+  "sp": "de",
+  "kp": {
+   "name": "Corina Loosli",
+   "funktion": "HR Business Partner",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Formular auf jobs.ferrum.net oder Unterlagen an Corina Loosli",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258397834",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Projekte gehören zu Fabians Aufgaben als Head of Business Transformation bei mobilog AG.",
+   "SAP S/4HANA-Erfahrung als Head of Supply Chain Management bei Helion Energy; IT-Verantwortung als COO bei Truninger-Plot24."
+  ],
+  "minus": [
+   "Obergrenze 45: Projektleitung ohne Linienführung, zudem IT-Schwerpunkt.",
+   "Mindestens fünf Jahre ERP-Projektmanagement verlangt; diese spezifische Erfahrung ist nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.yellowshark.com/job/sa069741/",
+  "fh": "Arbeitgeber nicht genannt (internationales Industrieunternehmen); daher Stellenseite des Vermittlers yellowshark in Baden heute vollständig gelesen.",
+  "an": "gemischt",
+  "ton": "sachlich, strukturiert, wechselt zwischen du und Sie",
+  "sp": "de",
+  "kp": {
+   "name": "Michael Demir",
+   "funktion": "Ansprechpartner",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Formular auf jobs.yellowshark.com",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258395479",
+  "p": 59,
+  "e": "lassen",
+  "plus": [
+   "Führungserfahrung als COO bei Truninger-Plot24 mit rund 100 indirekt geführten Mitarbeitenden.",
+   "Produktmanagement bei SensoPart und Regent Beleuchtungskörper; Englisch C1 für ein internationales Umfeld."
+  ],
+  "minus": [
+   "Fachfremde Kreativ- und Marketingfunktion; Führung internationaler Kreativteams ist nicht belegt.",
+   "Keine Verantwortung für Operations, Supply Chain oder Produktion."
+  ],
+  "ko": "",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://jobs.on.com/careers/job/563980770758040",
+  "fh": "Offizielles Stellenportal jobs.on.com: Stelle in Zürich gefunden und heute vollständig gelesen.",
+  "an": "en",
+  "ton": "markenorientiert, inspirierend, werblich und kreativ",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über jobs.on.com",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258387859",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Führungserfahrung als Head of Supply Chain Management bei Helion Energy mit Budgetverantwortung von rund 4 Mio. CHF.",
+   "Technische Ausbildung als Konstrukteur bei Vitra und Bachelor Wirtschaftsingenieurwesen; Qualität gehört zu den Aufgaben bei mobilog AG."
+  ],
+  "minus": [
+   "Obergrenze 55: Ausbildung in Architektur fehlt.",
+   "Mehrjährige Projektleitung über alle Bauplanungsphasen und Kenntnisse des Schweizer Bauwesens sind nicht belegt.",
+   "Nachfolgeplanung mit schrittweiser Entwicklung in die Führungsrolle."
+  ],
+  "ko": "Eine Ausbildung in Architektur ist erforderlich, Fabian hat einen Abschluss in Wirtschaftsingenieurwesen.",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://joerg-lienert.ch/fuer-arbeitnehmende/offene-stellen/leiter-in-abteilung-architektur-planung-6-abe-45-b-989-f-32-e-77-da-75-b-2-aa",
+  "fh": "Arbeitgeber vertraulich; daher Stellen-Sitemap des Vermittlers Jörg Lienert geprüft und die Stelle in der Region Mittelland heute vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich per Sie, sachlich und professionell",
+  "sp": "de",
+  "kp": {
+   "name": "Dr. Nathalie Ramel",
+   "funktion": "Leiterin Niederlassung Aarau, Mandatsleiterin",
+   "tel": "062 832 82 10",
+   "mail": "aarau@joerg-lienert.ch"
+  },
+  "weg": "Online-Formular bei Jörg Lienert AG",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258325177",
+  "p": 33,
+  "e": "lassen",
+  "plus": [
+   "Kundenorientierung: Leitung des Kundenauftragszentrums bei Regent Beleuchtungskörper.",
+   "Deutsch als Muttersprache und Englisch C1 für die Kommunikation mit verschiedenen Anspruchsgruppen."
+  ],
+  "minus": [
+   "Fachfremde Kundenberatung im Private Banking ohne Führungsverantwortung.",
+   "Finanzwirtschaftliche Aus- und Weiterbildung sowie Aufbau eines eigenen Kundenportfolios verlangt; beides nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://www.pensador.ch/fileadmin/user_upload/Dokumente/Stelleninserate/pensador_stelleninserat_zuerich_senior_relationship_partner_2026.pdf?v=1767347845",
+  "fh": "Offene Stellen auf pensador.ch/ueber-uns geprüft; PDF «Senior Relationship Manager Private Banking – Direktor (m/w) in Zürich» vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, kundenorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Rolf Bär",
+   "funktion": "geschäftsführender Partner",
+   "tel": "+41 44 267 31 25",
+   "mail": "rolf.baer@pensador.ch"
+  },
+  "weg": "Bewerbungsunterlagen als PDF per Mail an rolf.baer@pensador.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258307764",
+  "p": 42,
+  "e": "lassen",
+  "plus": [
+   "Englisch C1 entspricht der geforderten professionellen Arbeitssprache.",
+   "Budget- und Lieferantenverantwortung als Head of Supply Chain Management bei Helion Energy (Budget ~4 Mio. CHF)."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachstelle ohne direkte Führungsverantwortung (individual contributor).",
+   "Fachfremder Schwerpunkt auf medizinischen Schulungen und Coaching."
+  ],
+  "ko": "Verlangt sind ein Hochschulabschluss in einer wissenschaftlichen oder Gesundheitsdisziplin sowie substanzielle Pharma- oder Biotech-Erfahrung; beides fehlt im Profil.",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://careers.novonordisk.com/job/Zurich-Associate-Medical-Frontline-Director-Swit/1467345033/",
+  "fh": "Karriereportal careers.novonordisk.com geprüft; «Associate Medical Frontline Director» in Zürich vollständig gelesen.",
+  "an": "en",
+  "ton": "professionell, sachlich, konzernüblich, auf Wirkung ausgerichtet",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Karriereportal von Novo Nordisk",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257794475",
+  "p": 75,
+  "e": "pruefen",
+  "plus": [
+   "Gesamtverantwortung passt zur Erfahrung als COO und Geschäftsleitungsmitglied bei Truninger-Plot24.",
+   "Hochschulabschluss vorhanden: Bachelor of Engineering Wirtschaftsingenieurwesen; Executive MBA HSG in Arbeit.",
+   "Führung von Personen und Betrieb: aktuell 5 direkte und rund 20 indirekte Mitarbeitende bei mobilog AG."
+  ],
+  "minus": [
+   "Museum und Kulturinstitution statt Industrie, Handel oder Technik.",
+   "Führungserfahrung in einem publikumsorientierten Umfeld sowie Fundraising und Vermarktung sind nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "100 %",
+  "t": "2026-12-27",
+  "fu": "https://gletschergarten.ch/PDFs/Stellen%20Inserate/Inserat_Direktion.pdf",
+  "fh": "Jobseite gletschergarten.ch/de/ueber-uns/jobs listet «Direktor:in» in Luzern; verlinktes PDF vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, kulturbewusst und unternehmerisch",
+  "sp": "de",
+  "kp": {
+   "name": "Stephanie Briner",
+   "funktion": "",
+   "tel": "041 227 80 30",
+   "mail": "luzern@joerg-lienert.ch"
+  },
+  "weg": "per E-Mail an luzern@joerg-lienert.ch (Jörg Lienert AG)",
+  "arbeitgeber": "Gletschergarten Luzern"
+ },
+ {
+  "id": "3257786f34",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Technische Grundlagen durch Bachelor of Engineering Wirtschaftsingenieurwesen und frühere Tätigkeit als Konstrukteur bei Vitra.",
+   "Beschaffungserfahrung aus der Leitung Supply Chain Management bei Helion Energy; Deutsch als Muttersprache."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachstelle als Projektingenieur ohne Linienführung.",
+   "Fachschwerpunkt Verfahrenstechnik; Erfahrung in der Planung von Prozessanlagen nicht belegt."
+  ],
+  "ko": "Verlangt werden mindestens 5 Jahre Erfahrung in der Planung, Realisierung und Inbetriebnahme von Prozessanlagen, davon 2 Jahre als Engineering-Dienstleister.",
+  "pensum": "80–100 % (laut Titel; Umfang als Vollzeit angegeben)",
+  "t": "2026-12-27",
+  "fu": "https://www.vtu.com/karriere/unsere-offenen-stellen/stellenangebot/2825",
+  "fh": "Ältere Adresse stellenangebot/1799 liefert 404; auf vtu.com/karriere/unsere-offenen-stellen aktuelle Stelle 2825 in Muttenz gefunden und vollständig gelesen.",
+  "an": "du",
+  "ton": "locker, per du, technisch und teamorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Valeria Navarretta",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Portal von VTU (umantis)",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257786a7a",
+  "p": 31,
+  "e": "lassen",
+  "plus": [
+   "Quantitativer Hochschulabschluss vorhanden: Bachelor of Engineering Wirtschaftsingenieurwesen.",
+   "Reporting-Erfahrung als Head of Business Transformation bei mobilog AG; Englisch C1."
+  ],
+  "minus": [
+   "Obergrenze 45: aktuarielle Fachstelle ohne Linienführung.",
+   "Rückversicherung statt Industrie, Handel oder Technik; Aktuariat nicht im Profil."
+  ],
+  "ko": "Verlangt werden ACAS sowie 5–10 Jahre aktuarielle Erfahrung in Schaden- und Unfallversicherung.",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "https://wd5.myworkdaysite.com/recruiting/everestre/careers/job/Warren-NJ/Director--Global-Reserving-Actuary_R7480-1",
+  "fh": "Von everestglobal.com verlinktes Workday-Portal geprüft; «Director, Global Reserving Actuary» mit Zürich als einem von fünf Arbeitsorten vollständig gelesen.",
+  "an": "en",
+  "ton": "sachlich, formell, konzernüblich mit Fokus auf Werte und Inklusion",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Workday-Portal von Everest",
   "arbeitgeber": ""
  }
 ]
