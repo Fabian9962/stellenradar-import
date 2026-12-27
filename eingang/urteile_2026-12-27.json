@@ -713,6 +713,36 @@
   "arbeitgeber": ""
  },
  {
+  "id": "325846376a",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Gesamtführung passt zur Rolle als COO und Mitglied der Geschäftsleitung bei Truninger-Plot24 (11 Standorte).",
+   "Veränderungsprozesse passen zu Head of Business Transformation bei mobilog AG; Budgeterfahrung bei Helion Energy."
+  ],
+  "minus": [
+   "Obergrenze 55: sehr gute Französischkenntnisse verlangt, Französisch im Profil nicht belegt.",
+   "Politischer Interessenverband; Kenntnisse des politischen Systems und Mittelbeschaffung im Profil nicht belegt.",
+   "Arbeitsort laut Inserat Bern statt Hinterkappelen; Ortspunkte bleiben 6."
+  ],
+  "ko": "Verlangt sind sehr gute Französischkenntnisse, Französisch ist im Profil nicht belegt.",
+  "pensum": "80%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "pro-velo.ch/de/ueber-uns/jobs listet die Stelle (direkter Abruf 403; Browser-Helfer erfasste nur den Kurztext). Die Detailseite des Vermittlers ZfV zeigt nur Platzhaltertext; der vollständige aktuelle Text steht in der Stellenliste von ZfV/KampaHire und wurde dafür verwendet. fu leer, da keine direkte Arbeitgeberadresse.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, sachlich und engagiert",
+  "sp": "de",
+  "kp": {
+   "name": "Nina Prochazka",
+   "funktion": "KampaHire",
+   "tel": "076 501 76 85",
+   "mail": "nprochazka@verbandsfuehrung.com"
+  },
+  "weg": "Bewerbung über das Bewerbungsportal von KampaHire bis 17.01.2027",
+  "arbeitgeber": "Pro Velo Schweiz"
+ },
+ {
   "id": "325843636d",
   "p": 55,
   "e": "lassen",
@@ -942,7 +972,7 @@
   "pensum": "80-100%",
   "t": "2026-12-27",
   "fu": "",
-  "fh": "eggenschwiler.ch heute geprüft, keine Stellenseite verlinkt; die Unterseite Über uns zeigte eine automatische Prüfseite (Bot-Schutz). Beurteilung nach jobagent-Text.",
+  "fh": "eggenschwiler.ch heute geprüft; Über uns zeigte direkt eine Prüfseite. Laut Browser-Helfer enthalten Über uns, Aktuelles und Downloads kein Stelleninserat. Beurteilung nach jobagent-Text.",
   "an": "sie",
   "ton": "sachlich, knapp, stichwortartig, per Sie in den Anforderungen",
   "sp": "de",
@@ -970,8 +1000,8 @@
   "ko": "Verlangt sind ein Hochschulabschluss in Sozialwissenschaften oder eine vergleichbare Qualifikation sowie Praxiserfahrung in der offenen Jugendarbeit, was im Profil fehlt.",
   "pensum": "80%",
   "t": "2026-12-27",
-  "fu": "",
-  "fh": "gz-zh.ch/stiftung/jobs heute geprüft; die Stellenliste lädt per JavaScript, die frühere Umantis-Detailseite /Vacancies/459 leitet auf die Jobs-Übersicht um. Beurteilung nach jobagent-Text.",
+  "fu": "https://gz-zh.ch/stiftung/jobs/",
+  "fh": "gz-zh.ch/stiftung/jobs lädt die Stellen per JavaScript; der Browser-Helfer hat das vollständige Inserat dort gelesen. Keine separate Detailadresse verfügbar.",
   "an": "du",
   "ton": "partizipativ, per du, soziokulturell und werteorientiert",
   "sp": "de",
@@ -1087,16 +1117,16 @@
   ],
   "minus": [
    "Obergrenze 55: Head of Logistics ohne klare Verantwortung für Einkauf, Produktion oder gesamte Supply Chain.",
-   "Kleines Team; Führungserfahrung wird nur alternativ zu Führungsinteresse verlangt.",
+   "Kleines Team mit hands-on-Ausrichtung; Führungserfahrung nur alternativ zu Führungsinteresse verlangt.",
    "Medizintechnik mit ISO 13485 sowie Zoll- und Exportbestimmungen; Export/Zoll im Profil nicht belegt."
   ],
   "ko": "",
   "pensum": "100%",
   "t": "2026-12-27",
-  "fu": "",
-  "fh": "global.sentec.com/careers und das Workable-Portal von SenTec antworteten heute mit 403. Beurteilung nach jobagent-Text (maschinelle Übersetzung des englischen Originals).",
+  "fu": "https://apply.workable.com/sentec/j/3FFBADF33B/",
+  "fh": "Direkter Abruf von global.sentec.com/careers und Workable antwortete mit 403; der Browser-Helfer hat das englische Originalinserat im Workable-Portal von SenTec vollständig gelesen.",
   "an": "en",
-  "ton": "sachlich, englisches Original, Medizintechnik, flache Hierarchien",
+  "ton": "sachlich, englisch, Medizintechnik, flache Hierarchien",
   "sp": "en",
   "kp": {
    "name": "",
@@ -1104,7 +1134,7 @@
    "tel": "",
    "mail": ""
   },
-  "weg": "Direktbewerbung; Bewerbungsweg im gelesenen Text nicht genannt",
+  "weg": "Online-Bewerbung über das Workable-Portal von SenTec",
   "arbeitgeber": ""
  },
  {
@@ -1264,6 +1294,37 @@
    "mail": ""
   },
   "weg": "Online-Bewerbung über das Workday-Portal von Roche",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258357164",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Strategische Transformation des Kundendienstes passt zur Rolle Head of Business Transformation bei mobilog AG (Customer Care Center, Projekte).",
+   "Steuerung von Projektportfolio, Budget und Reporting passt zu Management Office und Reporting bei mobilog AG.",
+   "ERP-Transformation passt zur Erfahrung mit SAP S/4HANA bei Helion Energy; Deutsch Muttersprache und Englisch C1."
+  ],
+  "minus": [
+   "Obergrenze 45: Manager-Rolle ohne Linienführung, Stufe unter Abteilungsleitung.",
+   "Arbeitsort laut Inserat Mägenwil & Zürich; Mägenwil liegt näher an Schafisheim (20 Punkte).",
+   "Arbeitgeberseite meldet die Stelle als besetzt; keine Führung eines eigenen Teams genannt."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Karriereportal career.electroluxgroup.com: Stelle meldet 410 (besetzt); Suchen nach Zürich und Mägenwil ohne passende Stelle. Beurteilt nach jobagent-Text (jobs.ch).",
+  "an": "du",
+  "ton": "freundlich, per du, modern, mitarbeiterorientierte Konzernsprache",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Nur über das Online-Tool von Electrolux, keine Bewerbung per E-Mail oder Post",
   "arbeitgeber": ""
  },
  {
@@ -1545,6 +1606,37 @@
   },
   "weg": "Bewerbung an Andreas Ott (Stier & Partner), Unterlagen auf Deutsch",
   "arbeitgeber": "Yetcom AG (Yetnet Quickline)"
+ },
+ {
+  "id": "325843507a",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Transformationsprogramme und Operating Models passen zur Rolle Head of Business Transformation bei mobilog AG.",
+   "Englisch C1 und Deutsch als Muttersprache erfüllen die Sprachanforderung.",
+   "Bachelor of Engineering Wirtschaftsingenieurwesen entspricht einem der genannten Studienabschlüsse."
+  ],
+  "minus": [
+   "Obergrenze 45: Beratungsrolle als Senior Associate / Manager ohne Linienführung.",
+   "Cyber-Risk- und Cybersecurity-Beratung ist fachfremd; IT-/Fachschwerpunkt.",
+   "Verlangt 3–5 Jahre Erfahrung in Cybersecurity-Strategie oder Cyber Governance; Beratungserfahrung stark bevorzugt."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.pwc.ch/offene-stellen/senior-associate-manager-cyber-risk-strategy-and-transformation/2ab5c8d0-e3d7-40c0-81b1-8f51bb885f41",
+  "fh": "Arbeitgeberportal jobs.pwc.ch antwortete direkt 403; Browser-Helfer öffnete die Stellenseite, dort vollständig gelesen.",
+  "an": "en",
+  "ton": "englisch, beratungstypisch, sachlich, werblich",
+  "sp": "en",
+  "kp": {
+   "name": "Patricia Santos",
+   "funktion": "Recruitment Team",
+   "tel": "+41 58 792 15 78",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über «Apply now» auf jobs.pwc.ch",
+  "arbeitgeber": ""
  },
  {
   "id": "3258474667",
@@ -1980,6 +2072,67 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258427862",
+  "p": 37,
+  "e": "lassen",
+  "plus": [
+   "Projektkoordination passt zur Verantwortung für Projekte als Head of Business Transformation bei mobilog AG.",
+   "Aufgaben in Umwelt passen zur Verantwortung für Qualität, Umwelt und Sicherheit bei mobilog AG."
+  ],
+  "minus": [
+   "Fach- und Projektrolle ohne erkennbare Personalführung, trotz des Titels Bereichsleitung.",
+   "Verlangt werden eine kaufmännische Ausbildung mit Immobilienweiterbildung und Erfahrung in der Immobilienbewirtschaftung.",
+   "Umfeld öffentliche Verwaltung."
+  ],
+  "ko": "Verlangt werden eine kaufmännische Grundausbildung mit Immobilienweiterbildung und mehrjährige Erfahrung in der Immobilienbewirtschaftung, die im Profil fehlen.",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://www.hoeri.ch/politik-verwaltung/verwaltung/arbeiten-ausbildung-bei-der-gemeinde.html/48",
+  "fh": "Direkter Abruf von hoeri.ch lieferte HTTP 403. Die Gemeindeseite und das verlinkte Inserat-PDF wurden heute über den Browser-Helfer vollständig gelesen.",
+  "an": "sie",
+  "ton": "sachlich, per Sie, freundlich und verwaltungsnah",
+  "sp": "de",
+  "kp": {
+   "name": "Roland Stadler",
+   "funktion": "Abteilungsleiter Bau und Infrastruktur a.i.",
+   "tel": "044 872 77 20",
+   "mail": ""
+  },
+  "weg": "Vollständige Bewerbung als ein PDF per Mail an bewerbung@hoeri.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258424471",
+  "p": 43,
+  "e": "lassen",
+  "plus": [
+   "Geschäftsleitungsfunktion passt zur Erfahrung als COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Organisation und effiziente Abläufe passen zur Rolle Head of Business Transformation bei mobilog AG.",
+   "Deutsch als Muttersprache und Englisch C1 erfüllen einen Teil der Sprachanforderungen."
+  ],
+  "minus": [
+   "Filmpolitik und Filmförderung sind fachfremd zu Operations, Supply Chain und Industrie.",
+   "Verlangt werden Führungserfahrung im audiovisuellen Bereich und sehr gute Kenntnisse der Filmbranche.",
+   "Verlangt werden sehr gute aktive Kenntnisse zweier Amtssprachen; Französisch ist im Profil nicht belegt."
+  ],
+  "ko": "Verlangt werden eine mehrjährige Führungsposition im audiovisuellen Bereich und sehr gute Kenntnisse einer zweiten Amtssprache, die im Profil fehlen.",
+  "pensum": "80–100% (Jobsharing möglich)",
+  "t": "2026-12-27",
+  "fu": "https://jobs.admin.ch/offene-stellen/leiter-in-foerderbereich-film-und-mitglied-der-geschaeftsleitung/ec22db7a-5352-4bc8-8fad-55f7679a8b6e",
+  "fh": "Direkter Abruf von jobs.admin.ch lieferte HTTP 403. Die Stellenseite des BAK auf jobs.admin.ch wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, sachliche Bundesverwaltungssprache",
+  "sp": "de",
+  "kp": {
+   "name": "Carine Bachmann",
+   "funktion": "Direktorin Bundesamt für Kultur",
+   "tel": "+41 58 46 96907",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung auf jobs.admin.ch",
+  "arbeitgeber": ""
+ },
+ {
   "id": "325842414e",
   "p": 70,
   "e": "pruefen",
@@ -2075,6 +2228,73 @@
   "arbeitgeber": "Haag-Streit"
  },
  {
+  "id": "3258393032",
+  "p": 50,
+  "e": "lassen",
+  "plus": [
+   "Mitgliedschaft in der Geschäftsleitung passt zur Erfahrung als COO und Geschäftsleitungsmitglied bei Truninger-Plot24.",
+   "Führung von rund 60 Mitarbeitenden passt zur Führung von rund 100 indirekten Mitarbeitenden bei Truninger-Plot24.",
+   "Entwicklungsprojekte und strategische Weiterentwicklung passen zur Rolle Head of Business Transformation bei mobilog AG."
+  ],
+  "minus": [
+   "Agrarpolitik, Forschung und natürliche Ressourcen sind fachfremd zu Operations und Supply Chain.",
+   "Verlangt werden ein Studium und eine Promotion in Naturwissenschaften oder Agronomie.",
+   "Erwartet wird Kommunikationsfähigkeit in zwei Landessprachen; Französisch ist im Profil nicht belegt."
+  ],
+  "ko": "Verlangt werden ein Studium und eine Promotion in Naturwissenschaften oder Agronomie mit starkem Bezug zur Agrarbranche, die im Profil fehlen.",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.admin.ch/offene-stellen/direktionsbereichsleiter-in-produktionsgrundlagen-natuerliche-ressourcen-und-forschung/239a7402-1281-4cdd-bc52-ab5109a4f4bd",
+  "fh": "Direkter Abruf von jobs.admin.ch lieferte HTTP 403. Die Stellenseite des BLW auf jobs.admin.ch wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, sachliche Bundesverwaltungssprache",
+  "sp": "de",
+  "kp": {
+   "name": "Christian Hofer",
+   "funktion": "Direktor",
+   "tel": "+41 58 46 22501",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung mit komplettem Dossier auf jobs.admin.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258386535",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Gruppenweite Transformationsagenda passt zur aktuellen Rolle Head of Business Transformation bei mobilog AG.",
+   "Prozessverständnis und Digitalisierung passen zur Verantwortung für Produktion und IT als COO bei Truninger-Plot24.",
+   "Industrieumfeld passt zur Produktionserfahrung bei Regent und zum Bachelor Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: Stabsstelle ohne Linienführung, direkt dem CEO unterstellt.",
+   "Hands-on-Schwerpunkt auf KI-Werkzeugen und Automatisierung; praktische KI-Projekte sind im Profil nicht ausdrücklich belegt.",
+   "Keine Gesamtverantwortung für Operations, Supply Chain oder Produktion."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://app.jobportal.abaservices.ch/job-advertisement/2084e061-28eb-4fe2-9682-036f52a75eb5/09d8d2a6-29b6-3d1b-71f7-b80e72822d42",
+  "fh": "Lamello-Karriereseite verweist auf das Abacus-Jobportal, das nur mit JavaScript lädt. Die Stellenseite in Bubendorf wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "du",
+  "ton": "locker, per du, persönlich und praxisnah",
+  "sp": "de",
+  "kp": {
+   "name": "Marco Schweizer",
+   "funktion": "Group CEO",
+   "tel": "",
+   "mail": "m.schweizer@lamello.com"
+  },
+  "weg": "Online-Bewerbung über «Jetzt bewerben» im Jobportal von Lamello",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258386230",
+  "p": 0,
+  "e": "offline"
+ },
+ {
   "id": "3258385171",
   "p": 23,
   "e": "lassen",
@@ -2133,6 +2353,68 @@
    "mail": ""
   },
   "weg": "Online-Bewerbung über das Refline-Portal des Kantons Luzern",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258364c68",
+  "p": 52,
+  "e": "lassen",
+  "plus": [
+   "Geschäftsleitungsfunktion passt zur Erfahrung als COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Führung mehrerer Standorte passt zur Verantwortung für 11 Standorte als COO bei Truninger-Plot24.",
+   "Organisationsentwicklung und Veränderungsprozesse passen zur Rolle Head of Business Transformation bei mobilog AG."
+  ],
+  "minus": [
+   "Schulführung in der Volksschule ist fachfremd zu Operations, Supply Chain und Produktion.",
+   "Verlangt wird mehrjährige Erfahrung in der Schulleitung.",
+   "Umfeld Bildung und öffentliche Verwaltung."
+  ],
+  "ko": "Verlangt wird mehrjährige Erfahrung in der Schulleitung, die im Profil fehlt.",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://job.stadtluzern.ch/stellen/stadtluzern/offene-stellen/bereichsleiter-in-schulfuehrung/bed488d0-ba8b-49a6-8088-563952a18116",
+  "fh": "Direkter Abruf von job.stadtluzern.ch lieferte HTTP 403. Die Stellenseite der Stadt Luzern wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, per du, offen und entwicklungsorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Lukas Keiser",
+   "funktion": "Prorektor bis Ende Juli 2027",
+   "tel": "041 208 70 58",
+   "mail": ""
+  },
+  "weg": "Bewerbung über das Stellenportal der Stadt Luzern; genauer Bewerbungsweg im erfassten Text nicht angegeben",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325836485a",
+  "p": 43,
+  "e": "lassen",
+  "plus": [
+   "Geschäftsleitungsfunktion passt zur Erfahrung als COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Organisation und effiziente Abläufe passen zur Rolle Head of Business Transformation bei mobilog AG.",
+   "Deutsch als Muttersprache und Englisch C1 erfüllen einen Teil der Sprachanforderungen."
+  ],
+  "minus": [
+   "Filmpolitik und Filmförderung sind fachfremd zu Operations, Supply Chain und Industrie.",
+   "Verlangt werden Führungserfahrung im audiovisuellen Bereich und sehr gute Kenntnisse der Filmbranche.",
+   "Verlangt werden sehr gute aktive Kenntnisse zweier Amtssprachen; Französisch ist im Profil nicht belegt."
+  ],
+  "ko": "Verlangt werden eine mehrjährige Führungsposition im audiovisuellen Bereich und sehr gute Kenntnisse einer zweiten Amtssprache, die im Profil fehlen.",
+  "pensum": "80–100% (Jobsharing möglich)",
+  "t": "2026-12-27",
+  "fu": "https://jobs.admin.ch/offene-stellen/leiter-in-foerderbereich-film-und-mitglied-der-geschaeftsleitung/ec22db7a-5352-4bc8-8fad-55f7679a8b6e",
+  "fh": "Direkter Abruf von jobs.admin.ch lieferte HTTP 403. Die Stellenseite des BAK auf jobs.admin.ch wurde heute über den Browser-Helfer vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, per Sie, sachliche Bundesverwaltungssprache",
+  "sp": "de",
+  "kp": {
+   "name": "Carine Bachmann",
+   "funktion": "Direktorin Bundesamt für Kultur",
+   "tel": "+41 58 46 96907",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung auf jobs.admin.ch",
   "arbeitgeber": ""
  },
  {
@@ -2197,6 +2479,37 @@
   "arbeitgeber": ""
  },
  {
+  "id": "325835476e",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Einkauf, Logistik und Disposition für ganz Stadtgrün: Head of Supply Chain bei Helion Energy mit Einkauf, Lager und Logistik.",
+   "Führung eines Ressorts mit rund 30 Mitarbeitenden und Budget: bei Helion Energy Budget von rund 4 Mio. CHF.",
+   "Verantwortung für eine Produktion: COO bei Truninger-Plot24 mit Verantwortung für Produktion und IT."
+  ],
+  "minus": [
+   "Obergrenze 55: gärtnerische Fachqualifikation und Vertrautheit mit Pflanzenproduktion fehlen im Profil.",
+   "Arbeitsort laut Inserat Ebikon (Raum Luzern) statt Luzern, daher 12 statt 13 Ortspunkte.",
+   "Umfeld Stadtverwaltung und Grünflächenunterhalt statt Industrie oder Handel."
+  ],
+  "ko": "Verlangt wird eine Qualifikation als Gärtnermeister*in, Gartenbautechniker*in oder gleichwertig sowie Vertrautheit mit der Pflanzenproduktion.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://job.stadtluzern.ch/stellen/stadtluzern/offene-stellen/leiter-in-produktion-und-zentrale-dienste-stadtgruen/7d7dece4-e10f-4d1b-860f-91af8ce7192b",
+  "fh": "Direkter Abruf von job.stadtluzern.ch lieferte HTTP 403; Stelleninserat derselben Arbeitgeberseite über den Browser-Helfer vollständig gelesen. Arbeitsort Ebikon.",
+  "an": "du",
+  "ton": "per du, nahbar, naturverbunden, wertschätzend",
+  "sp": "de",
+  "kp": {
+   "name": "Reto Zimmermann",
+   "funktion": "Leiter Stadtgrün",
+   "tel": "041 208 76 25",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Stellenportal job.stadtluzern.ch",
+  "arbeitgeber": ""
+ },
+ {
   "id": "325835426b",
   "p": 45,
   "e": "lassen",
@@ -2226,6 +2539,36 @@
   },
   "weg": "Ausschliesslich Online-Bewerbungsportal der ETH Zürich; keine Bewerbung per E-Mail oder Post",
   "arbeitgeber": ""
+ },
+ {
+  "id": "3258345878",
+  "p": 47,
+  "e": "lassen",
+  "plus": [
+   "Mitglied der Geschäftsleitung und strategische Weiterentwicklung: COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Führung und Entwicklung von Mitarbeitenden: bei mobilog 5 direkte und rund 20 indirekte Mitarbeitende."
+  ],
+  "minus": [
+   "Obergrenze 55: Facharzttitel Psychiatrie und Psychotherapie fehlt im Profil.",
+   "Medizinisch-fachliche Verantwortung für die psychiatrische Versorgung, fachfremd zu Operations und Supply Chain.",
+   "Umfeld Gesundheitswesen statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Verlangt wird ein Facharzttitel in Psychiatrie und Psychotherapie, der im Profil fehlt.",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Stellenportal der Klinik Südhang jobs.suedhang.ch lädt nur per JavaScript; Prüfung durch den Browser-Helfer: Stelle dort nicht ausgeschrieben. Innopool AG ist Vermittler. Beurteilt nach jobagent-Text.",
+  "an": "sie",
+  "ton": "sachlich, fachlich-medizinisch, wertschätzend, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Michèle Etienne",
+   "funktion": "Innopool AG",
+   "tel": "031 872 00 25",
+   "mail": "suedhang@innopool.ch"
+  },
+  "weg": "Bewerbungsdossier per E-Mail bis 10. Januar 2027 an suedhang@innopool.ch (Innopool AG)",
+  "arbeitgeber": "Klinik Südhang"
  },
  {
   "id": "3258345053",
@@ -2319,6 +2662,36 @@
   "arbeitgeber": ""
  },
  {
+  "id": "3258326f66",
+  "p": 33,
+  "e": "lassen",
+  "plus": [
+   "Koordination und Erarbeitung von Entscheidungsgrundlagen: Management Office und Reporting bei mobilog.",
+   "Verlangtes Hochschulstudium: Bachelor of Engineering in Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: Stabs- und Projektfunktion im dreiköpfigen Team in Bern, ohne Geschäfts- oder Bereichsleitung.",
+   "Arbeitsort laut Inserat Haus der Kantone in Bern statt Aarau, daher 6 statt 20 Ortspunkte.",
+   "Agrarpolitik; Erfahrung in der kantonalen Verwaltung und ein landwirtschaftliches Netzwerk fehlen im Profil."
+  ],
+  "ko": "Verlangt werden sehr gute Französischkenntnisse, Erfahrung in der kantonalen Verwaltung und ein Netzwerk in Landwirtschaft und Verwaltung.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ag.ch/offene-stellen/geschaeftsfuehrerin-geschaeftsfuehrer-kolas/f602c4ce-77a9-49d9-a647-03ab1d45603a",
+  "fh": "Direkter Abruf von jobs.ag.ch lieferte HTTP 403; Stelleninserat derselben Arbeitgeberseite über den Browser-Helfer vollständig gelesen. Arbeitsort Haus der Kantone, Bern.",
+  "an": "sie",
+  "ton": "sachlich, freundlich, Verwaltungssprache, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Matthias Müller",
+   "funktion": "Präsident KOLAS, Leiter Landwirtschaft Aargau",
+   "tel": "062 835 28 01",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Stellenportal jobs.ag.ch",
+  "arbeitgeber": ""
+ },
+ {
   "id": "3258324a38",
   "p": 86,
   "e": "bewerben",
@@ -2347,6 +2720,554 @@
    "mail": ""
   },
   "weg": "Online-Bewerbung über SuccessFactors der Stadt Zürich (Referenz 52646)",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258324766",
+  "p": 49,
+  "e": "lassen",
+  "plus": [
+   "Bereichsleitung mit mehreren Teams und Mitglied der Geschäftsleitung: COO und GL-Mitglied bei Truninger-Plot24, auch verantwortlich für IT.",
+   "Budgetverantwortung: bei Helion Energy Budget von rund 4 Mio. CHF als Head of Supply Chain.",
+   "Veränderungsprozesse und Digitalisierung: Head of Business Transformation bei mobilog."
+  ],
+  "minus": [
+   "Obergrenze 55: Funktion mit IT-Schwerpunkt (Cloud, digitale Arbeitsplätze, Applikationsmanagement).",
+   "Verlangt wird ein abgeschlossenes Informatikstudium sowie Erfahrung im Business Service Management.",
+   "Arbeitsort Bern; Umfeld Stadtverwaltung statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Verlangt wird ein abgeschlossenes Studium im Bereich Informatik, das im Profil fehlt.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.bern.ch/offene-stellen/bereichsleiter-in-business-services-mitglied-der-geschaeftsleitung/eeef7f27-a3be-44c2-ac40-5e7d36cf059f",
+  "fh": "Direkter Abruf von jobs.bern.ch lieferte HTTP 403; Stelleninserat derselben Arbeitgeberseite über den Browser-Helfer vollständig gelesen.",
+  "an": "du",
+  "ton": "per du, wirkungsorientiert, serviceorientiert, städtisch",
+  "sp": "de",
+  "kp": {
+   "name": "Beat Oesch",
+   "funktion": "Leiter Informatik Stadt Bern",
+   "tel": "+41 31 321 7401",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Jobportal jobs.bern.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258317967",
+  "p": 33,
+  "e": "lassen",
+  "plus": [
+   "Planung, Koordination und Vertretung in Gremien: über 20 Jahre Berufserfahrung, aktuell Head of Business Transformation bei mobilog.",
+   "Deutsch als Muttersprache: erfüllt eine der beiden möglichen Muttersprachen."
+  ],
+  "minus": [
+   "Obergrenze 45: Stabs- und Projektfunktion im dreiköpfigen Team in Bern, ohne Geschäfts- oder Bereichsleitung.",
+   "Agrarpolitik an der Schnittstelle von Kantonen und Bund; Erfahrung in der kantonalen Verwaltung und landwirtschaftliches Netzwerk fehlen.",
+   "Sehr gute Französischkenntnisse verlangt, im Profil nicht belegt; Umfeld Verwaltung."
+  ],
+  "ko": "Verlangt werden sehr gute Französischkenntnisse, Erfahrung in der kantonalen Verwaltung und ein Netzwerk in Landwirtschaft und Verwaltung.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ag.ch/offene-stellen/geschaeftsfuehrerin-geschaeftsfuehrer-kolas/f602c4ce-77a9-49d9-a647-03ab1d45603a",
+  "fh": "Direkter Abruf von jobs.ag.ch lieferte HTTP 403; Stelleninserat derselben Arbeitgeberseite über den Browser-Helfer vollständig gelesen. Arbeitsort Haus der Kantone, Bern. Gleiche Stelle wie 3258326f66.",
+  "an": "sie",
+  "ton": "sachlich, freundlich, Verwaltungssprache, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Matthias Müller",
+   "funktion": "Präsident KOLAS, Leiter Landwirtschaft Aargau",
+   "tel": "062 835 28 01",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Stellenportal jobs.ag.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258316a66",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Führung von rund 23 Mitarbeitenden mit Budgetkontrolle: bei Helion Energy Budget von rund 4 Mio. CHF als Head of Supply Chain.",
+   "Technischer Betrieb und Sicherheit: Werkzeugmechaniker, später Verantwortung für Qualität/Umwelt/Sicherheit bei mobilog."
+  ],
+  "minus": [
+   "Obergrenze 45: Wila liegt im Zürcher Oberland; keine Geschäfts- oder Bereichsleitung.",
+   "Strassenunterhalt mit Winterdienst und Pikett; Erfahrung im Strassenunterhalt und Weiterbildung Bauführung nicht belegt.",
+   "Umfeld kantonale Verwaltung; Stelle ist deutlich operativer als die angestrebte Gesamtverantwortung."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://live.solique.ch/ktzh/job/details/4112957/",
+  "fh": "Stellenportal Kanton Zürich live.solique.ch geprüft, «Betriebsleiter/-in kantonaler Strassenunterhalt» Wila vollständig gelesen.",
+  "an": "du",
+  "ton": "per du, bodenständig, kollegial, dienstleistungsorientiert",
+  "sp": "de",
+  "kp": {
+   "name": "Novica Knezevic",
+   "funktion": "Leiter Strassenregion",
+   "tel": "043 257 93 01",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über refline für den Kanton Zürich; nur Direktbewerbungen",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258313854",
+  "p": 25,
+  "e": "lassen",
+  "plus": [
+   "Führung eines Fachbereichs mit 3 Mitarbeitenden: bei mobilog 5 direkte und rund 20 indirekte Mitarbeitende.",
+   "Leitung von Projekten, unter anderem zur Digitalisierung: Projektverantwortung als Head of Business Transformation bei mobilog."
+  ],
+  "minus": [
+   "Obergrenze 45: kleiner Fachbereich mit 3 Mitarbeitenden in Bern, ohne Geschäfts- oder Bereichsleitung.",
+   "Juristische Rechtsetzung im Gesundheits- und Datenschutzrecht; juristischer Abschluss und Französisch auf C1 fehlen.",
+   "Umfeld kantonale Verwaltung und Gesundheitswesen."
+  ],
+  "ko": "Verlangt werden ein juristischer Abschluss mit Erfahrung im Verwaltungsrecht sowie sehr gute Französischkenntnisse (C1).",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://www.jobs.apps.be.ch/offene-stellen/fachbereichsleitung-gesundheit-und-datenschutz-in-der-rechtsabteilung/8fa8c172-f33e-4aff-9cc5-4da054bb8ea7",
+  "fh": "Direkter Abruf von jobs.apps.be.ch lieferte HTTP 403; Stelleninserat derselben Arbeitgeberseite über den Browser-Helfer vollständig gelesen.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, juristisch-verwaltungssprachlich, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Angelika Van der Kleij",
+   "funktion": "Leiterin Rechtsabteilung",
+   "tel": "+41 31 633 79 41",
+   "mail": "angelika.vanderkleij@be.ch"
+  },
+  "weg": "Online-Bewerbung über das Stellenportal jobs.apps.be.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258313741",
+  "p": 67,
+  "e": "pruefen",
+  "plus": [
+   "Führung der gesamten Verwaltung mit rund 100 Mitarbeitenden: COO bei Truninger-Plot24 mit rund 100 indirekt Geführten.",
+   "Projektleitung und Koordination: Head of Business Transformation bei mobilog mit Management Office und Projekten."
+  ],
+  "minus": [
+   "Gemeindeverwaltung mit Geschäftsführung des Gemeinderates und rechtlichen Fragen; keine Operations in Industrie oder Handel.",
+   "Diplom bernische Gemeindeschreiber*in und Führungserfahrung in der öffentlichen Verwaltung nicht belegt; Alternativen sind zulässig.",
+   "Umfeld Verwaltung in Kirchberg BE."
+  ],
+  "ko": "",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://www.kirchberg-be.ch/stellen/124789",
+  "fh": "Website kirchberg-be.ch/stellen/124789 geprüft, «Geschäftsleiter*in 100%» mit Aufgaben und Erwartungen vollständig gelesen. Das zusätzlich verlinkte PDF war nach mehreren Versuchen wegen Verbindungsfehlern nicht abrufbar.",
+  "an": "sie",
+  "ton": "sachlich, freundlich, bürgernah, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Andreas Wyss",
+   "funktion": "Gemeinderatspräsident",
+   "tel": "079 744 79 82",
+   "mail": "praesidiales@kirchberg-be.ch"
+  },
+  "weg": "Bewerbung an zube GmbH, Hölzlistrasse 40, 3475 Riedtwil oder an martin@zube.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258305272",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Operative Gesamtverantwortung und Vorsitz der Geschäftsleitung: COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Führung der Geschäftsleitungsmitglieder: bei mobilog Führung von 5 direkten und rund 20 indirekten Mitarbeitenden."
+  ],
+  "minus": [
+   "Obergrenze 55: verlangter Abschluss CAS Öffentliches Gemeinwesen – Fachkompetenz Gemeindeschreiber/in fehlt im Profil.",
+   "Stadtverwaltung mit Kanzlei-, Rats-, Wahl- und Abstimmungsaufgaben statt Operations in Industrie oder Handel.",
+   "Umfeld öffentliche Verwaltung; Erfahrung dort wäre ideal und ist nicht belegt."
+  ],
+  "ko": "Verlangt wird der Abschluss CAS Öffentliches Gemeinwesen – Fachkompetenz Gemeindeschreiber/in, der im Profil fehlt.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://www.laufenburg.ch/_docn/7432894/Inserat_Stadtschreiber_und_Vorsitzender_der_Gesch%C3%A4ftsleitung_%28m_w%29_2026.pdf",
+  "fh": "Website laufenburg.ch geprüft, Mitteilung zur Stellenausschreibung Stadtschreiber geöffnet und das dort verlinkte Inserat-PDF vollständig gelesen.",
+  "an": "du",
+  "ton": "per du, motivierend, bürgernah, sachlich",
+  "sp": "de",
+  "kp": {
+   "name": "Andrea Keller",
+   "funktion": "Personalberaterin, Almo AG",
+   "tel": "056 222 12 33",
+   "mail": ""
+  },
+  "weg": "Ausschliesslich Online-Bewerbung über Almo AG (jobalino), verlinkt im Inserat-PDF",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257796d44",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Budgetierung und Mehrjahresplanung: bei Helion Energy Verantwortung für ein Budget von rund 4 Mio. CHF.",
+   "Führung eines kleinen Bereichs und Berichte: bei mobilog 5 direkte Mitarbeitende sowie Verantwortung für Reporting."
+  ],
+  "minus": [
+   "Obergrenze 45: kleines Team mit drei Mitarbeitenden, teilweise operative Mitarbeit, der Abteilungsleitung unterstellt.",
+   "Immobilien-, Gebäude- und Facility-Management; verlangte Ausbildung in diesem Bereich fehlt.",
+   "Umfeld Gemeindeverwaltung statt Industrie, Handel oder Technik."
+  ],
+  "ko": "Verlangt wird eine höhere Aus- oder Weiterbildung im Immobilienwesen oder Facility Management, die im Profil fehlt.",
+  "pensum": "100%",
+  "t": "2026-12-27",
+  "fu": "https://www.zg.ch/behoerden/gemeinden/risch-rotkreuz/jobs-1/copy2_of_stellenangebote/bereichsleiter-in-immobilien-100-1",
+  "fh": "Stellenseite der Gemeinde Risch (zg.ch) geprüft, «Bereichsleiter/in Immobilien (100%)» vollständig gelesen.",
+  "an": "sie",
+  "ton": "sachlich, wertschätzend, dienstleistungsorientiert, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "André Keusch",
+   "funktion": "Stabstelle Führungsunterstützung BRI und TUS",
+   "tel": "+41 41 554 27 79",
+   "mail": "andre.keusch@rischrotkreuz.ch"
+  },
+  "weg": "Online-Bewerbung über das Abacus-Jobportal der Gemeinde Risch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257796b59",
+  "p": 55,
+  "e": "lassen",
+  "plus": [
+   "Mitglied der Geschäftsleitung mit rund 110 Mitarbeitenden: COO und GL-Mitglied bei Truninger-Plot24 mit rund 100 indirekt Geführten.",
+   "Führung über mehrere Stufen und Weiterentwicklung des Betriebs: Head of Business Transformation bei mobilog.",
+   "Interdisziplinäre Projekte: Produktionsverlagerung Basel–Serbien bei Regent als stv. Leiter Operations."
+  ],
+  "minus": [
+   "Obergrenze 55: mehrjährige Erfahrung in öffentlicher Infrastruktur mit Schwerpunkt Wasserwirtschaft fehlt.",
+   "Verlangt wird ein Masterabschluss in Ingenieurwesen; vorhanden sind ein Bachelor of Engineering und ein laufender Executive MBA.",
+   "Schwerpunkt Instandhaltung, Asset Management und Infrastrukturprojekte; Instandhaltung und Investitionsprojekte nicht belegt."
+  ],
+  "ko": "Verlangt wird mehrjährige Erfahrung in Projektierung, Ausführung und Betrieb öffentlicher Infrastruktur mit Schwerpunkt Wasserwirtschaft.",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://www.stadt-zuerich.ch/jobs/de/wvz-52608.html",
+  "fh": "Stadt Zürich Jobs stadt-zuerich.ch/jobs/de/wvz-52608.html geprüft, «Leiter*in Verteilung, Mitglied der Geschäftsleitung, 80–100 %» Wasserversorgung vollständig gelesen.",
+  "an": "du",
+  "ton": "per du, technisch, zukunftsorientiert, sachlich",
+  "sp": "de",
+  "kp": {
+   "name": "Dominik Suter",
+   "funktion": "beauftragter Partner (witena)",
+   "tel": "+41 44 247 76 76",
+   "mail": ""
+  },
+  "weg": "Bewerbungsunterlagen per Mail an info@witena.com oder Online-Bewerbung über SuccessFactors",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257795464",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Analyse, Standardisierung und Digitalisierung von Geschäftsprozessen: Head of Business Transformation bei mobilog.",
+   "Schnittstelle zu IT: als COO bei Truninger-Plot24 Verantwortung für Produktion und IT."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachrolle mit Mitarbeit in Digitalisierungsprojekten, keine personelle Führung genannt.",
+   "Schwerpunkt Business Analysis und Anforderungsmanagement in der Hochschulweiterbildung.",
+   "Umfeld Bildung statt Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ethz.ch/job/view/JOPG_ethz_cOrG5PoQC6ocF866KR",
+  "fh": "Stellenportal jobs.ethz.ch geprüft, «Business and Operations Manager:in Weiterbildung (m/w/d)» Zürich vollständig gelesen. Gleiche Stelle wie 3257794941.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, prozessorientiert, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Stefan Küenzi",
+   "funktion": "",
+   "tel": "",
+   "mail": "stefan.kueenzi@sce.ethz.ch"
+  },
+  "weg": "Ausschliesslich Online-Bewerbungsportal der ETH Zürich; keine Bewerbung per E-Mail oder Post",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257794941",
+  "p": 44,
+  "e": "lassen",
+  "plus": [
+   "Prozess- und Wissensmanagement sowie operative Abläufe: Verantwortung für Qualität und Reporting bei mobilog.",
+   "Verlangte Deutsch- und Englischkenntnisse: Deutsch Muttersprache, Englisch C1.",
+   "Hochschulabschluss in verwandtem Fachgebiet: Bachelor of Engineering in Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: Fachstelle ohne Linienführung; die Aufgaben umfassen Analyse und Mitarbeit in Projekten.",
+   "Anforderungsmanagement und Systemanforderungen sind ein Schwerpunkt; Erfahrung im Hochschul- oder Weiterbildungsumfeld nicht belegt.",
+   "Umfeld Bildung statt Industrie, Handel oder Technik."
+  ],
+  "ko": "",
+  "pensum": "80-100%",
+  "t": "2026-12-27",
+  "fu": "https://jobs.ethz.ch/job/view/JOPG_ethz_cOrG5PoQC6ocF866KR",
+  "fh": "Stellenportal jobs.ethz.ch geprüft, «Business and Operations Manager:in Weiterbildung (m/w/d)» Zürich vollständig gelesen. Gleiche Stelle wie 3257795464.",
+  "an": "sie",
+  "ton": "förmlich, sachlich, prozessorientiert, Sie-Form",
+  "sp": "de",
+  "kp": {
+   "name": "Stefan Küenzi",
+   "funktion": "",
+   "tel": "",
+   "mail": "stefan.kueenzi@sce.ethz.ch"
+  },
+  "weg": "Ausschliesslich Online-Bewerbungsportal der ETH Zürich; keine Bewerbung per E-Mail oder Post",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257734841",
+  "p": 48,
+  "e": "lassen",
+  "plus": [
+   "Geschäftsleitungserfahrung als COO und Mitglied der Geschäftsleitung bei Truninger-Plot24.",
+   "Budgetverantwortung bei Helion Energy (Budget ~4 Mio. CHF) und Reporting bei mobilog AG.",
+   "Produktmanagement bei Regent und SensoPart als Grundlage für Preisgestaltung und Markteinführung."
+  ],
+  "minus": [
+   "Schwerpunkt auf Fundraising, Finanzplanung und Investorengesprächen; keine belegte Fundraising-Erfahrung.",
+   "Digital-Health-Start-up in Basel; MedTech-Erfahrung wäre ideal, ist aber nicht belegt.",
+   "Pensum im Inserat nicht angegeben."
+  ],
+  "ko": "",
+  "pensum": "nicht angegeben",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Website sefit.ch und deren Seitenübersicht geprüft; keine Karriereseite und keine entsprechende Stelle gefunden. Websuche ohne Treffer auf der Arbeitgeberseite. Beurteilung nach jobagent.ch.",
+  "an": "en",
+  "ton": "knapp, unternehmerisch, Start-up-Ton mit Beteiligungsangebot",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Bewerbungsweg im gelesenen Inserat nicht angegeben",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257785672",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Verantwortung für Qualität, Umwelt und Sicherheit als Head of Business Transformation bei mobilog AG.",
+   "Produktionserfahrung als COO bei Truninger-Plot24 und stv. Leiter Operations bei Regent.",
+   "Führungserfahrung bei mobilog AG mit 5 direkt und rund 20 indirekt unterstellten Mitarbeitenden."
+  ],
+  "minus": [
+   "Obergrenze 45: Führung eines kleinen, operativ mitarbeitenden Q-Teams (2 Personen).",
+   "Lebensmitteltechnologie und HACCP/IFS-Erfahrung sind nicht belegt.",
+   "Reiner Qualitätsschwerpunkt statt Gesamtverantwortung für Operations."
+  ],
+  "ko": "Abgeschlossene Aus- und Weiterbildung im Bereich Lebensmitteltechnologie ist zwingend und fehlt im Profil.",
+  "pensum": "60-80%",
+  "t": "2026-12-27",
+  "fu": "https://www.knutwiler.ch/offene-stellen/leitung-qm/",
+  "fh": "Offene Stelle auf knutwiler.ch geöffnet; Leitung Qualitätsmanagement in Bad Knutwil vollständig gelesen.",
+  "an": "du",
+  "ton": "freundlich, per du, regional und bodenständig",
+  "sp": "de",
+  "kp": {
+   "name": "Manuel Lanz",
+   "funktion": "",
+   "tel": "",
+   "mail": "manuel.lanz@foodtechscout.com"
+  },
+  "weg": "Vollständige Bewerbung per Mail an manuel.lanz@foodtechscout.com",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3257774444",
+  "p": 82,
+  "e": "bewerben",
+  "plus": [
+   "Operations-Gesamtverantwortung als COO bei Truninger-Plot24 (Produktion, IT, 11 Standorte).",
+   "Leitung des Kundenauftragszentrums und stv. Leitung Operations bei Regent (~120 Mitarbeitende).",
+   "Technische und betriebswirtschaftliche Ausbildung: Bachelor of Engineering Wirtschaftsingenieurwesen; Deutsch Muttersprache, Englisch C1."
+  ],
+  "minus": [
+   "Lean Management und 5S werden verlangt; Lean/Six-Sigma-Zertifikat nicht belegt.",
+   "Bis zu einem Tag pro Woche operative Mitarbeit; Entwicklung zum Head of ASSIWELL erst als Perspektive.",
+   "Kalkulation und Vertragsadministration sind im Profil nicht ausdrücklich belegt."
+  ],
+  "ko": "",
+  "pensum": "Vollzeit",
+  "t": "2026-12-27",
+  "fu": "https://jobs.angst-pfister.com/jobs/68685283/Production-Operations-Manager-all-genders-/",
+  "fh": "Karriereportal jobs.angst-pfister.com: dieselbe Stelle in Embrach unter dem Titel «Production Operations Manager» (Head of Operations) vollständig gelesen.",
+  "an": "en",
+  "ton": "direkt, leistungsorientiert, internationale Konzernsprache",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über die Karriereseite von Angst+Pfister (softgarden)",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325845326d",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Head of Supply Chain Management bei Helion Energy mit SAP S/4HANA und Bestandsreduktion von 42 auf 2.5 Mio. CHF.",
+   "Transformation und Projekte als Head of Business Transformation bei mobilog AG.",
+   "Bachelor of Engineering Wirtschaftsingenieurwesen."
+  ],
+  "minus": [
+   "Obergrenze 45: unterstützende Associate-Rolle ohne Linienführung.",
+   "Deutlich unter dem Ziel einer Gesamtverantwortung im oberen Kader.",
+   "Arbeitgeber und Branche sind nicht genannt."
+  ],
+  "ko": "",
+  "pensum": "Festanstellung (Pensum nicht angegeben)",
+  "t": "2026-12-27",
+  "fu": "",
+  "fh": "Arbeitgeber nicht genannt; es gilt der Vermittler DSJ Global (Phaidon International). Stellenseite dsjglobal.com lieferte HTTP 429 (Sicherheitsprüfung). Beurteilung nach jobagent.ch.",
+  "an": "en",
+  "ton": "sachlich, allgemein gehaltene Vermittlersprache",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online über den Vermittler DSJ Global («Apply now»)",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325844376c",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Transformation, Projekte und Qualität als Head of Business Transformation bei mobilog AG.",
+   "Verantwortung für Stammdaten und SAP S/4HANA als Head of Supply Chain Management bei Helion Energy.",
+   "Führung über 11 Standorte als COO bei Truninger-Plot24."
+  ],
+  "minus": [
+   "Obergrenze 45: Prozessrolle ohne disziplinarische Führung.",
+   "Anderer Arbeitsort: Kaiseraugst (Region Basel), vor Ort; Eingabe nannte nur Schweiz.",
+   "GMP/Pharma und GxP sind nicht belegt."
+  ],
+  "ko": "Mehrjährige Erfahrung in einem regulierten Laborumfeld sowie fundierte Kenntnisse von Laborabläufen und LIMS sind erforderlich und fehlen im Profil.",
+  "pensum": "Vollzeit",
+  "t": "2026-12-27",
+  "fu": "https://iabxas.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303/",
+  "fh": "Bewerbungsportal von Solvias (Oracle) geöffnet; Stelle 303 in Kaiseraugst über die öffentlichen Stellendaten des Portals vollständig gelesen.",
+  "an": "en",
+  "ton": "sachlich, strukturiert, internationale Konzernsprache",
+  "sp": "en",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das Karriereportal von Solvias",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325834574e",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Führung eines Fachbereichs mit Budget passt zu Head of Business Transformation bei mobilog (5 direkt, rund 20 indirekt).",
+   "IT-Verantwortung als COO bei Truninger-Plot24 und SAP S/4HANA bei Helion Energy bieten eine technische Grundlage.",
+   "Deutsch Muttersprache und Englisch C1 decken die geforderten Deutsch- und Englischkenntnisse."
+  ],
+  "minus": [
+   "Obergrenze 45: Arbeitsort Bern/Wabern ohne Geschäfts- oder Bereichsleitung; zudem IT-Fachschwerpunkt (höchstens 55).",
+   "Langjährige IT-Erfahrung mit Infrastruktur, Cloud und ITIL sowie Französisch B2 sind im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://rexx.redcross.ch/Fachbereichsleitung-IT-Operations-de-j1758.html",
+  "fh": "Arbeitgeberportal rexx.redcross.ch heute geprüft; «Fachbereichsleitung IT Operations» in Bern/Wabern vollständig gelesen.",
+  "an": "du",
+  "ton": "persönlich, per du, werteorientiert und sozial",
+  "sp": "de",
+  "kp": {
+   "name": "Petra Loser",
+   "funktion": "",
+   "tel": "",
+   "mail": ""
+  },
+  "weg": "Online-Bewerbung über das SRK-Jobportal rexx.redcross.ch",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "3258313852",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Qualität und Arbeitssicherheit gehören bei mobilog AG zu Fabians aktuellem Verantwortungsbereich Qualität/Umwelt/Sicherheit.",
+   "Stammdatenpflege im ERP passt zur Verantwortung für Stammdaten und SAP S/4HANA bei Helion Energy.",
+   "Schnittstellen zu Produktion und Logistik kennt er als COO bei Truninger-Plot24 und Head of Supply Chain bei Helion Energy."
+  ],
+  "minus": [
+   "Obergrenze 45: QM-Fachstelle mit Leitung des HACCP-Teams, unterhalb der Abteilungsleitung.",
+   "Lebensmittelwissenschaftliche Ausbildung sowie QM-Erfahrung mit HACCP und IFS-Food sind im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "60–100%",
+  "t": "2026-12-27",
+  "fu": "https://panesano.ch/wp-content/uploads/2026/12/Qualitaetsmanagement-Verantwortliche-20261217.pdf",
+  "fh": "Karriereseite panesano.ch/karriere heute geprüft; verlinktes PDF «Qualitätsmanagement Verantwortliche 60-100%» in Zürich vollständig gelesen (gescanntes Dokument).",
+  "an": "sie",
+  "ton": "freundlich, per Sie, handwerklich und familiär",
+  "sp": "de",
+  "kp": {
+   "name": "",
+   "funktion": "",
+   "tel": "",
+   "mail": "apisha.balasubramaniam@panesano.ch"
+  },
+  "weg": "Bewerbung per E-Mail an apisha.balasubramaniam@panesano.ch oder per Post",
+  "arbeitgeber": ""
+ },
+ {
+  "id": "325830526d",
+  "p": 45,
+  "e": "lassen",
+  "plus": [
+   "Transformationsprojekte passen zur aktuellen Rolle als Head of Business Transformation bei mobilog AG.",
+   "Organisationsveränderungen kennt er aus der Produktionsverlagerung Basel–Serbien als Stv. Leiter Operations bei Regent.",
+   "Englisch C1 und Bachelor Wirtschaftsingenieurwesen decken die Sprach- und Studienanforderungen weitgehend ab."
+  ],
+  "minus": [
+   "Obergrenze 45: Beratungs- und Projektrolle ohne Linienführung, unterhalb der Abteilungsleitung.",
+   "Mindestens 4 Jahre in einer Beratungsfirma und Erfahrung mit HR-Transformationsprogrammen sind im Profil nicht belegt."
+  ],
+  "ko": "",
+  "pensum": "80–100%",
+  "t": "2026-12-27",
+  "fu": "https://apply.deloitte.ch/CHCareers/JobDetail/Senior-Consultant-Manager-Human-Capital-Consulting-HR-Strategy-HR-Transformation/26052",
+  "fh": "Karriereportal apply.deloitte.ch heute geprüft; «Senior Consultant / Manager – Human Capital Consulting – HR Strategy & HR Transformation» in Zürich vollständig gelesen.",
+  "an": "en",
+  "ton": "professionell, englisch, konzern- und beratungstypisch",
+  "sp": "en",
+  "kp": {
+   "name": "Pieter-Jan",
+   "funktion": "",
+   "tel": "",
+   "mail": "talent@deloitte.ch"
+  },
+  "weg": "Online-Bewerbung über apply.deloitte.ch mit CV, Motivationsschreiben, Referenzen und Diplomen",
   "arbeitgeber": ""
  }
 ]
