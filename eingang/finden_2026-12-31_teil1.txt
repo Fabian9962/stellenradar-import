@@ -1,4 +1,4 @@
-#RUN|2026-12-31|04:46
+#RUN|2026-12-31|05:06
 #scm1|D|page=1|headline=18 Jobs gefunden|count=7|next=NONE
 3258324a5a|Head of Supply Chain|CH-8180 Bülach|TORMAX Schweiz AG
 3258354474|Supply Chain Performance Management & Analytics Lead|Zurich, Canton of Zurich|Takeda Pharmaceuticals International AG
