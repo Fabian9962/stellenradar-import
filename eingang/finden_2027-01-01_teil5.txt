@@ -1,0 +1,9 @@
+#digital2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#digital2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#strategie3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#END|pages=100|jobs=6222
