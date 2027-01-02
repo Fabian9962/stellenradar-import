@@ -1397,9 +1397,135 @@
 3254754a66|Head of Business Development & Growth, Mitglied der Geschäftsleitung (w/m/d) 80-100%|Herisau / Winterthur / remote|clavis IT ag
 325173316d|Prozessleiter Sprühtrocknung (w/m/d) 100 %|8583 Sulgen|HOCHDORF Swiss Nutrition AG
 3176515751|Head Business Development Digital Finance / 80-100% / Zürich (hybrid)|CH-6300 Zug|Pragmatica AG
-#strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=109|jobs=7528
+#strategie3|W|page=1|headline=9 Jobs in der Websuche gefunden|count=9|next=NONE
+3258486c75|Head of Finance, Controlling & Business Processes|Zürich|headcount AG
+3258305476|Business Development Executive - Sales Representative B2B / B2C 100%|CH-3014 Bern|Manpower
+3257755346|Head of Business Development Advanced Materials 80-100%|9240 Uzwil|Bühler AG
+3257467533|Global Head of Business Development Director Oligonucleotides|Switzerland|Phaidon International Group
+325741384c|Leiter Verkauf und Business Development|Oensingen SO|JobTalente GmbH
+3257376141|Vice President of Business Development (m/f/d)|Basel Land|Hays (Schweiz) AG
+32566b5237|Prozessleiter in der nahrungsmittelbranche (w/m/d)|Weinfelden|progress personal ag
+3256686a71|Leiter Business Development Wärmeversorgung (m/w/d)|Region Churer Rheintal|Müntener & Thomas AG
+325661504a|(Exklusiv) Leiter/in Prozesse & Organisationsentwicklung Spitex 100%|Zürich|Evergreen Human Resources AG
+#service2|D|page=1|headline=78 Jobs gefunden|count=62|next=NONE
+3257713553|Leiter Service-Center Nord 100% (m/w/d)|Biel|Universal-Job AG
+32584b4779|Leiter Customer Service|Uster|yellowshark AG
+3258447449|Stellvertretung Leiter/in Customer Service 80 - 100%|Baden|Universal-Job AG
+3257713553|Leiter Service-Center Nord 100% (m/w/d)|Biel|Universal-Job AG
+3257796f47|Teamleiter Support & Services 100% (m/w/d)|Burgdorf|Universal-Job AG
+32584b4779|Leiter Customer Service|Uster|yellowshark AG
+3258327748|Leiter Kundenzentrum|8166 Niederweningen|Bucher Municipal AG
+32584d4865|Leitung Kundendienst Alter und Pflege (m/w/d)|CH-8400 Winterthur|Stadt Winterthur
+32567a445a|Stellvertretung Leiter:in Customer Service 80% - 100%|5405 Dättwil|Oertli Ophthalmedic Schweiz AG
+3258424445|Leiterin oder Leiter Kundendienst (100 %)|Aarau|Yetcom AG
+32584d3238|Verkäufer*in Blumen und Kundendienst|8952 Schlieren|Genossenschaft Migros Zürich
+325844544f|Kundendienstberater / Stv. Leiter Kundendienst 100%|8902 Urdorf|Hans Eigenmann AG
+32574e6647|Teamleiter:in Customer Care|3400 Burgdorf|mylife Diabetes Care AG
+3258457064|Kundendienstleiter:in / Kundendienstberater:in|8463 Benken ZH|Auto Bolli AG, Benken ZH
+3257467879|Head of Customer Services|2560 Nidau|Quickline AG
+32584a754f|Sachbearbeiter Technischer Kundendienst- Kundenservice min.CHF 34.00 / Temporär|8302 Kloten|Employ Me AG
+325838677a|Leiterin oder Leiter Kundendienst|5000 Aarau|Stier & Partner GmbH
+3258336137|Leitung Service und Kundendienst 100 %|Mittelland|FutureHR GmbH
+3258466768|Responsable Service Après-Vente 100%|CH-2563 Ipsach|Marcel Aubert SA
+3258457935|Teamleiter:in Kundendienst|Mägenwil|Brack.Alltron Holding AG
+3258445244|Teamleiter*in Kundendienst (80-100%)|CH-5453 Remetschwil|REAP AG Haushaltapparate
+3258377a4e|Teamleitung Kundendienst 80-100%|Spreitenbach|SIBIRGroup AG
+325830716f|Leiter/in Kundenservice 80-100%|3001 Bern|Gewerkschaft Unia
+3257785235|Global Head of Client Service, Financing & Clearing, Managing Director|CH-8045 Zürich|State Street Global Advisors AG
+3257796239|Head Service Center IT|Zürich|Vontobel Beteiligungen AG
+325776524a|Leiter/in Kundendienst (80-100%)|CH-8006 Zürich|BVK Personalvorsorge des Kantons Zürich
+32576f5178|Teamleiter/in Kundendienst 100% (m/w/d)|CH-4562 Biberist|Rosmerta AG
+32576f4444|Leiter Service Center 70-100% (m/w/d)|Kloten ZH|AMAG Group AG
+32576b545a|Verantwortliche/r Kundendienst und Vertrieb 60 - 100 %|Schwanden und Näfels|Genossenschaft Glarner Krankenversicherung
+325767377a|Co-Head of Sales & Customer Service 100% (w/m/d)|CH-6122 Menznau|SWISS KRONO AG
+3257633756|Kundendienstleiter|CH-6005 Luzern|Epper an der Autobahn AG
+3257645967|Kundendienst Vaduz - Betriebliche Vorsorge (50-100%)|CH-8152 Opfikon|PFS Pension Fund Services AG
+32574e7465|LEITER:IN KUNDENDIENST, MITGLIED DER GESCHÄFTSLEITUNG|CH-6056 Kägiswil|Wolfisberg Tor-Technik AG
+32574f4a53|Leiter:in Kundendienst, Mitglied der Geschäftsleitung 100%|CH-6056 Kägiswil|Wolfisberg Tor-Technik AG
+32574d7367|Head of Customer Experience (w/m/d) 100%|8050 Oerlikon|movemi AG
+325745716f|Head of Customer Services|CH-2560 Nidau|Quickline AG
+3257395353|Fachleiter*in Blumen / Kundendienst Migros Drachen 80 - 100%|4051 Basel|Genossenschaft Migros Basel
+3257414d6a|Fachleiter*in Blumen/Kundendienst 40 - 60%|6010 Kriens|Genossenschaft Migros Luzern, in Dierikon
+325735374f|Leiter:in Service-Center Nord (alle) 100%|Biel-Benken|Hinni AG
+32566f354a|Leitung Customer Service & Insurance Management (m/w/d), 100%|CH-6010 Kriens|Fresenius Kabi (Schweiz) AG
+32566c6b38|Event Services Team Leader|Zürich|Hyatt International
+3256637148|Fachleiter*in Blumen/Kundendienst 80 - 100%|6010 Kriens|Genossenschaft Migros Luzern, in Dierikon
+3256576b32|Leiter/in Kundendienst 100%|5200 Brugg|IBB Energie AG
+3256554742|Teamleiter/in Kundendienst 100% (m/w/d)|CH-4562 Biberist|Keller Fahnen AG
+3256354561|Kundendienst/Werkstattleiter Automobilfachmann/frau, Automobilmechatroniker/in|CH-6440 Brunnen|Garage Brunnen GmbH
+32557a5476|Leiter:in Kundendienst/Vertrieb & Marketing 80%|Bern|CoOpera Sammelstiftung PUK
+3255777164|Fachleiter / Fachleiterin Kundendienst 80% - 100%|Hindelbank|BernaRoof AG
+3255767979|Leitung Kundendienst / Werkstatt|Brügg|Thomann Nutzfahrzeuge AG
+3255736e70|Serviceleiter / Leiter Kundendienst 100%.|CH-4142 Münchenstein|Nef Sportwagen AG
+3255653951|Leiter/in Kundendienst 100 %|CH-2557 Studen BE|FORS Immobilien AG
+32554d3233|Leiter Customer Service (a) 80 - 100%|CH-4702 Oensingen|Swiss Nutrivalor AG
+32554a4b52|Responsable soutien clientèle (h/f/x) 80-100%|Biel, BE|VAUDOISE ASSURANCES HOLDING SA
+3255434b35|Leitung Kundencenter & Stellvertretung Bereichsleiter Erneuerbare Energien 100%|8953 Dietikon|Limeco
+3254754a67|Head of Customer Services & Operations, Mitglied der Geschäftsleitung (w/m/d) 80-100%|Herisau / Winterthur / remote|clavis IT ag
+3254723964|Head of Customer Service|CH-6072 Sachseln|Maxon Motor AG
+3253715245|Verkäuferin Blumen/Kundendienst 20 - 30%|6060 Sarnen|Genossenschaft Migros Luzern, in Dierikon
+3250787372|Leiter Kundendienst (a)|Laufen BL|Stöcklin Logistik AG
+3250695949|Customer Service Manager|Basel|Regus Business Centers AG
+3250445338|Leiter/in Kundensupport (m/w/d) 80-100%|Solothurn, SO|VAUDOISE ASSURANCES HOLDING SA
+324851575a|Leiter Werkstatt / Kundendienst (m/w)|CH-6370 Stans|Klingler Fahrzeugtechnik AG
+323844566f|Kundendienst|CH-3627 Heimberg|Gyger Flachdachbau AG
+317836644d|Client Director / Gesamtprojektleiter/in Ladenbau / Innenausbau|CH-5242 Lupfig|Killer Interior AG
+#service2|W|page=1|headline=18 Jobs in der Websuche gefunden|count=18|next=NONE
+32584e6941|Verkäufer*in Blumen und Kundendienst|Schlieren|Migros-Genossenschafts-Bund
+3258364252|Leiterin oder Leiter Kundendienst (100 %)|Region Mittelland (AG, SO)|Stier & Partner GmbH
+3258326568|Client Service Executive - Eastern Europe Market H/F|Zurich|Performance Consultant SA
+3258353951|Leiter:in Kundencenter Holz/Metall, Ernst Schweizer AG|4313 Möhlin AG|TRE innova AG
+325774754d|Allrounder Verkauf, Kundenservice & Administration 100%|CH-8575 Istighofen|Thür Personal
+3257753151|Allrounder Verkauf, Kundenservice & Administration (M/W/D) Weinfelden|Weinfelden|Thür Personal
+32576f5633|Head of Customer Experience & Design (m/w) 100%|Basel-Stadt|myitjob GmbH
+32576c584f|Befristet Leiter*in Kundendienst 80-100 %, Region Olten Temporär|Region Olten|absolutLIV AG
+3257637735|Leiter Kundendienst 100% (m/w/d)|Zentralschweiz|Persigo AG
+32574c4a6a|Leiter technischer Kundendienst / Head of Customer Service|Dällikon|humanik AG
+32574b3450|Leiter:in Kundendienst, Mitglied der Geschäftsleitung|6056 Kägiswil|Jörg Lienert AG
+3257313366|Stv. Kundendienstleiter / Werkstatt NFZ|Region Frauenfeld|Atlantis Personal AG
+3256707458|Head of Customer Service|Dällikon|humanik AG
+32566b5763|Leiter Customer Service / Export|Rafz|Manpower
+32565a764f|Teamleiter/in Verkaufsinnendienst|8105 Regensdorf|Vistoria Group
+3255784a5a|Leiter Kundendienst (a)|Basel-Landschaft|Work4you AG
+324e494b62|Leiter Kundendienst Festanstellung|Luzern|Chrampfcheibe Dommen Nadig AG
+3238337264|Servicetechniker / Kundenservice - (-a-) 100%|Romanshorn|Myjob GmbH
+#projekt2|D|page=1|headline=37 Jobs gefunden|count=29|next=NONE
+32584d6937|Senior Programm-/Projektleiter|4002 Basel|Sympany Versicherungen AG
+32584d6335|Program Manager - Core Components|8712 Stäfa, Switzerland|Sensirion AG
+32584c7a7a|IT Programme Lead for Strategic Initiatives 70-100%|Bern Bern BE Switzerland CHE Bellinzona Ticino TI Switzerland CHE homeoffice Switzerland CHE Lausanne Vaud VD Switzerland CHE Neuchâtel Neuchâtel NE Switzerland CHE|Die Schweizerische Post AG
+32584c7a6c|Lead programma IT per le iniziative strategiche 70-100%|Berna Berna BE Svizzera CHE Bellinzona Ticino TI Svizzera CHE home office Svizzera CHE Losanna Vaud VD Svizzera CHE Neuchâtel Neuchâtel NE Svizzera CHE|Die Schweizerische Post AG
+3258315346|Global Supply Chain Program Manager Electronics - 100%|8408 Winterthur|Kistler Instrumente AG
+3258466e6c|Programm Manager*in Weiterbildung 80%|8048 Altstetten|Miduca AG
+3258436c43|Senior Program Manager - Next Generation Load Cell Platforms|Zürich|Mettler-Toledo (Schweiz) GmbH
+3258423741|Programm/Projekt Manager «Medizinische Innenraumausstattung für Rettungshubschrauber und Linienflugzeuge» (m/w/d)|CH-8117 Fällanden|Bucher Leichtbau AG
+3258384b5a|Program Director|Basel, BS, 4030|Jet Aviation AG
+325838734b|Junior Program Manager - Medtech & Pharma 100% (a)|CH-5607 Hägglingen|Flex Precision Plastics Solutions (Switzerland) AG
+3258394832|Program Director|Bezirk Zuerich|HCL Technologies Switzerland AG
+3258393050|Produktions- und Programmleiter:in|CH-8004 Zürich|Kanzlei Club GmbH
+325835426e|Programme Coordinator - EHA Impact Bridge80%-100%, Zurich, fixed-term|Zurich|ETH Zürich
+3257775533|Lead programme IT Initiatives stratégiques 70-100%|Berne Berne BE Suisse CHE Bellinzone Tessin TI Suisse CHE télétravail Suisse CHE Lausanne Vaud VD Suisse CHE Neuchâtel Neuchâtel NE Suisse CHE|Die Schweizerische Post AG
+3257764544|Programme Manager (m/f) 100%|CH-3715 Adelboden|Internationales Pfadfinderinnenheim
+3257747468|Senior Programme Manager 100%|CH-8002 Zürich|HSBC Private Bank (Suisse) SA
+32576e4d45|Programme Director & Researcher Real Estate Management 60-100%|8021 Zürich|HWZ Hochschule für Wirtschaft Zürich AG
+3257694150|Programm- und Marketingkoordinator/-in 80-100%|Grenchen|Höhere Fachschule für Technik Mittelland AG
+32576b4f69|Job Advertisement: Senior Program Manager, Freedom in Practice|Schaffhausen|Rising Tide GmbH
+32575a3438|Head of Program - Circularity Customer Propositions|Zürich, ZH|On AG
+3257577141|Program Manager, Global Industrial Technology Cooperation Center (GITCC)100%, Zurich, fixed-term|Zurich|ETH Zürich
+3257416e32|Senior Program Manager(m/w/d) - Switzerland|Basel|Infosys Limited
+3257415a6f|Program Lead IT Integration (f/m/d)|Baden Hybrid|Axpo Group
+32567a5432|Business Program Director - Avaloq Harmonization|Zurich|Deutsche Bank (Schweiz) AG
+3256694c36|Senior Programm-/Projektleiter (m/w/d)|Basel|Sympany Versicherungen AG
+3256334d77|Product Owner / Program Manager Messsysteme m/w/d|Luzern|GWF AG
+325371747a|Teamleiter Mechanical Design & Programmleiter MFR-Wägezellen|Zürich|Mettler-Toledo (Schweiz) GmbH
+324e636274|Program Coordinator|Zurich, Zurich, Zurich|EF Education AG
+3239633054|Senior Program Officer working on Ceasefire Mediation|Zürich ETH-Zentrum|ETH Zürich
+#projekt2|W|page=1|headline=8 Jobs in der Websuche gefunden|count=8|next=NONE
+3258463153|Programm/Projekt Manager «Medizinische Innenraumausstattung für Rettungshubschrauber und|Fällanden|Two.jobs GmbH
+3257796971|Project Manager - BSI CRM|Zurich|RM Group AG
+325777676e|Senior Programmleiter Künstliche Intelligenz (KI) (m/w/d)|Bern|Hays (Schweiz) AG
+3257725649|Senior Programmleiter Künstliche Intelligenz (m/w/d)|Baden, Aargau|SThree Switzerland GmbH
+32576e4e78|Senior Programmleiter:in Künstliche Intelligenz (KI)|Bern|Coopers Group AG
+325647706f|Projektleiter (KI-gestützte Testautomatisierung / Agentic AI)|Zürich|RM Group AG
+3250324832|Senior SAP S/4HANA Program Manager (w/m/d)|Innerschweiz|Vangard AG
+324b377155|Programme Manager|Luzern|Summit Recruitment AG
+#END|pages=109|jobs=7654
