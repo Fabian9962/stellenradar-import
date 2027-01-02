@@ -1132,15 +1132,274 @@
 3251536837|Stv. Leitung Muskuloskelettale Rehabilitation oder Oberarzt/Oberärztin mbF für Orthopädie und Traumatologie (a) 80-100%|Ostschweiz|Aposto Personal GmbH
 3250474866|Vice President of Clinical (m/f/d)|Basel Land|Hays (Schweiz) AG
 3250324647|SAP Ariba Supply Chain Specialist|Mittelland AG & SO|Vangard AG
-#scm3|W|page=2|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#einkauf3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#digital2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#strategie3|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
+#scm3|W|page=2|headline=131 Jobs in der Websuche gefunden|count=31|next=NONE
+324f526171|Leiter/in Verpackerei - Kommissionierung (m/w/d)|Solothurn (4500 Solothurn)|das team ag
+324f36666f|Stv. Leiter Realisierung (m/w/d)|Region Zürich|Nellen & Partner AG
+324f375943|SAP Management Consultant / SAP SCM Lead (m/w) 80-100%|Bern, Zürich|Brom Solutions AG
+324e56516d|Teamleiter Logistik / Staplerfahrer 100% (w/m/d)|Niederhasli|Manpower
+324e475938|Stv. Leitung Bar - Sonntag frei|Stadt Zürich|Active Gastro Eng GmbH
+324e453037|Projektleiter Dach & Wand / Stv. Geschäftsführer (m/w /d)|Nidwalden|Persigo AG
+324e31717a|Senior Manager / Stellvertretende Leitung Logistik (100%)|Aarau|Prime International Jobs by von Arx
+324d574d33|Logistikleiter (m/w)|Thayngen|Bellini Personal AG
+324d4e7332|Stv. Leiterin / Leiter Aufwachraum (70-100%) - Region Bern|Bern|SuisseKasse GmbH
+324c536a53|Stv. Leiter Feuerfestmaurerei (alle)100%|Solothurn Stadt und Umgebung|Inside Personaldienstleistungs AG
+3248726e4d|Dipl. Radiologiefachperson / Stv. Leitung Radiologie 90-100%|Region Zürichsee|Aposto Personal GmbH
+3248726e43|Teamleitung 80-100% und Stellvertretende Leitung Pflegedienst|Kanton Zürich|Aposto Personal GmbH
+3246384479|Stv. Leiter Abbundwerk 80-100% (Festanstellung)|Luzern Uri Schwyz Obwalden Nidwalden|DAS PERSONAL.
+3245636267|Stv. Leiter/in Informatik / System Engineer (m/w/d)|Zürich|Permjobs Sadiku
+3239494761|Inhouse Entwickler/in Dynamics D365 FO&SC|Grossraum Zürich, Ostschweiz, St. Gallen, Zürich|Humentum AG
+3236737877|Projektleiter Stahl- & Metallbau / Stv. Geschäftsführer (m/w/d)|Nidwalden|Persigo AG
+3235706636|Stv. Leitung Notfallpflege mit NDS Notfallpflege 90-100% (a)|Kanton Zürich|Aposto Personal GmbH
+3233633467|Teamleiter Logistik (m/w/d)|Nidwalden|Persigo AG
+3233344a41|Teamleiter:in Logistik Kälte 100% (M/W/D)|Schafisheim|das team ag
+31794b6c54|Managing Director, GM, Vice President, Geschäftsführer, Digitalisierung|Region Zürich (AG/SH/ZG/ZH)|Symbionix Management Consulting GmbH
+3170565278|Werkstattleiter Stellvertreter (80-100%) (m/w)|Region Bischofszell|Trio Personalmanagement AG
+316b514335|Leiter:in logistik & technik 80-100%|Stallikon|ACZENTA AG
+316a356849|Stellvertretende/r Leiter/in Energietechnik und Projektleiter/in|Schweiz|Rechsteiner Partners AG
+31586e444c|Dipl. Radiologiefachperson / Stv. Leitung Radiologie 90-100%|Region Zürichsee|Aposto Personal GmbH
+3158576374|Leiterin / Leiter oder Stv. Pflege Intensivstation 80-100%|Region Zürich|Aposto Personal GmbH
+3154534f61|Stv. Leitung Notfallpflege 80% - 100%|Region Zürich|Aposto Personal GmbH
+315234664c|Leiter/in Lieferkette DP Entwicklungsdienstleistungen 80-100%|Region Basel|Aposto Personal GmbH
+3151796755|Leiter Logistik 100% (m/w/d)|Innerschwyz|Aposto Personal GmbH
+3151754c67|Stv. Leitung Radiologie / Dipl. Radiologiefachperson 90-100%|Region Zürich|Aposto Personal GmbH
+314f71344c|Stv. Geschäftsführer/in|Region Zürich|ZÜRCHER Consulting
+314c734f45|Stv. Geschäftsführer|Region Zürich|ZÜRCHER Consulting
+#einkauf3|D|page=1|headline=150 Jobs gefunden|count=83|next=NONE
+3258435064|Teamleiter Logistik (m/w/d)|Unterentfelden|HARDWORKER Schweiz AG
+3257416339|Leiter Logistik und Verpackung Lebensmittelindustrie Bilingue FR DE Region Biel|Biel/Bienne (2502 Biel/Bienne)|das team ag
+3257317572|Leitung Beschaffung / QM 80-100% (A)|Region Sursee|Personal Sigma Sursee AG
+3258435064|Teamleiter Logistik (m/w/d)|Unterentfelden|HARDWORKER Schweiz AG
+3257416339|Leiter Logistik und Verpackung Lebensmittelindustrie Bilingue FR DE Region Biel|Biel/Bienne (2502 Biel/Bienne)|das team ag
+3257317572|Leitung Beschaffung / QM 80-100% (A)|Region Sursee|Personal Sigma Sursee AG
+324f733841|Leiter Verpackung und Logistik Berner Jura Nähe Biel bilingue Französisch Deutsch|Biel/Bienne (2503 Biel/Bienne)|das team ag
+32576d7352|Leiter:in Logistik & Hausdienst|3250 Lyss|Evolon AG
+3258306259|Procurement Manager Packaging / Head of Packaging Engineering|3073 Gümligen|HACO AG
+32584d4341|Strategic Procurement Team Lead - Logistics & Industrial Categories|CH-6340 Baar|Chain IQ Group AG
+32576a5a65|Supply Chain Manager / Leiter AVOR & Einkauf 100%|2540 Grenchen|Mecaplex AG
+3258357168|Assistent/in des Procurement Directors 80%|4242 Laufen|LAUFEN Schweiz AG
+325844574f|Verantwortliche/r Einkauf & Materialplanung|5737 Menziken|Haworth Schweiz AG
+3257595a63|Lead Buyer / Projekteinkäufer Elektronik 80-100 %|6285 Hitzkirch|REFCO Manufacturing Ltd.
+3258386747|Leitung Einkauf|5200 Brugg AG|CHEMIA SERVICE AG
+325842324d|Leiter:in Logistik 100 %|5325 Leibstadt|Kuratle Group
+3257763166|Teamleader Logistique et Distribution 100% pour les régions Fribourg, Neuchâtel, Bienne et Delémont|2555 Brügg|Derendinger AG, Zweigniederlassung Dietlikon
+3257704a77|Teamleiter Transport Regensdorf 100%|8105 Reggensdorf|Debrunner Acifer AG
+3258386958|Head of Procurement 100%|6039 Root D4|HOCHDORF Swiss Nutrition AG
+32575a745a|Teamleiter Transport 100%|8105 Regensdorf|Debrunner Acifer AG
+3257743573|Teamleiter Transport 100%|6014 Luzern|Debrunner Acifer AG
+3258423234|Leiter Einkauf Lebensmittel|4528 Zuchwil|Eggenschwiler Tiefkühlprodukte AG
+32584b796a|Leiter Transportlogistik 100% (m/w/d)|5600 Lenzburg|Messer Schweiz AG
+32584a4162|Strategic Procurement Manger 60-100%|Kastanienbaum (Lucerne, Switzerland)|KUERZI Aviation AG
+32584a4a4e|Teamleiter:in Logistik 80-100%|Arbon Textilstrasse|JUMBO, Division der Coop Genossenschaft
+325849516c|Logistikleiter:in|4500 Solothurn|SMART Recruiting GmbH
+32584b6867|Leiter/in Einkauf Food/Frischprodukte / Fest|8048 Raum Zürich Altstetten|Evergreen Human Resources AG
+3258463165|Leiter Einkauf 100%|Allschwil|Viollier AG
+3258457437|Teamleiter Logistik(a)|Altishofen|Galliker Transport AG
+3258434d6e|Leiter/in Logistik / Mitglied der Geschäftsleitung|CH-3114 Wichtrach|BAUMAT AG
+3258427850|Global Strategic Sourcing Director|Horgen (CHE)|Dow Europe GmbH
+325841695a|Leiter:in Logistik 100 %|Leibstadt|Meier Logistik AG
+3258425768|Teamleitung Logistik 90-100%|CH-8451 Kleinandelfingen|SMTEC AG
+3258414851|Leitung Einkauf (80-100 %)|CH-5200 Brugg AG|CHEMIA BRUGG AG
+3258387135|Leiter*in Einkauf (100%)|CH-8222 Beringen|Brütsch Technology AG
+3258387134|Teamleiter/in Produktmanagement & Einkauf 100 %|CH-8962 Bergdietikon|Paul Forrer AG
+3258324a78|Teamleader Purchasing (m/w)|CH-8180 Bülach|Landert Group AG
+3258324b77|Teamleiter*in Spedition/Logistik (100%)|CH-8355 Aadorf|GRESSEL AG
+32577a4e43|Teamleiter:in Logistik - 100%|6032 Emmen|Emmi Schweiz AG
+3257784859|Logistics Procurement Leader EMEA|Horgen (CHE)|Dow Europe GmbH
+3257796775|Lead Buyer IT & IT-Services 100%|CH-8645 Jona|Geberit AG
+3257765a6c|Head of Logistics|Therwil|SenTec AG
+3257765243|Leiter:in Logistik & Infrastruktur 100%|2540 Grenchen|VEBO Genossenschaft
+3257775130|Leitung Logistik 100%|CH-3715 Adelboden|Mineralquellen Adelboden AG
+3257777874|Lead Buyer|CH-9469 Haag (Rheintal)|medmix Switzerland AG
+3257737669|Teamleiter:in Einkauf 100%|9430 St. Margrethen|Stadler Rail Group
+3257715943|Head of Procurement Excellence (all genders)|Muri bei Bern|MERAXIS AG
+3257715942|Chief Procurement Officer CPO (all genders)|Muri bei Bern|MERAXIS AG
+3257723248|Teamlead Transport Logistics 100%|Pratteln|Schweizer Salinen AG
+32576f5835|Head of Procurement (f/m/d)|Heerbrugg|Leica Geosystems AG
+32576e7662|Leitung Logistik & Versand 100%|CH-4537 Wiedlisbach|Rudolf Krenger AG
+325769416d|Supply Chain Manager / Leiter AVOR & Einkauf 100% (m/w/d)|Grenchen|Glas Trösch AG
+3257686441|Mgr, Logistics|Lucerne|MSD Merck Sharp & Dohme AG
+3257665067|Leiter Logistik / Ersatzteillager 100%|CH-8902 Urdorf|Contena-Ochsner AG
+325763486a|Leiter Logistik & Transport, 100% (a)|CH-6260 Reiden|F. Borner AG
+3257623557|Leitung Beschaffung und Category Management 100%|6023 Rothenburg|Pistor AG
+3257566953|Verantwortliche(r) Einkauf oder Verantwortliche(r) Einkauf und AVOR|CH-4600 Olten|Hightec MC AG
+3257547372|Lead Buyer Electrical & Electronic Components 100%|CH-9400 Rorschach|Regatron AG
+325754567a|Teamleiter:in Logistik 80 - 100 %|Zollikofen|GEWA Stiftung für berufliche Integration
+3257513443|Teamleiter:in Logistik|Oberriet|NeoVac ATA AG
+32574c3273|Stv. Teamleiter*in Logistik 80 - 100%|8005 Zürich|Genossenschaft Migros Zürich
+3257464f33|Leiter:in Einkauf|CH-3714 Frutigen|Wandfluh AG
+325734344d|Stellvertreter:in Leiter Einkauf 80-100 %|CH-6012 Obernau|Herzog-Elmiger AG
+3257316e77|Verantwortliche:r Einkauf (m/w) 80-100 %|8005 Zürich|Enzler Reinigungen AG
+3256796b41|Teamleiter Logistik und Disposition (m/w/d) 100%|CH-4127 Birsfelden|RUBAG, Rollmaterial- & Baumaschinen AG
+3256714854|TEAMLEITUNG LOGISTIK (100 %)|CH-3415 Hasle b. Burgdorf|Phytomed AG
+3256725343|Nachwuchskraft als Abteilungsleiter:in Logistik -100%|CH-6210 Sursee|OTTO'S AG
+3256725342|Stv. Abteilungsleiter:in Logistik -100%|CH-6210 Sursee|OTTO'S AG
+32566e4a5a|Leiter/in Strategische Beschaffung und nachhaltiges Lieferantenmanagement|CH-4922 Bützberg|Girsberger AG
+3256616833|Head of Procurement (m/w/d) 100%|6281 Hochdorf|HOCHDORF Swiss Nutrition AG
+325656324c|Teamleiter:in Logistik / Stv. Abteilungsleiter:in Logistik 100%|9430 St. Margrethen|Stadler Rail Group
+3256465441|Head of Procurement 100% (m/w/d)|CH-8103 Unterengstringen|Wey Group AG
+3256375136|Abteilungsleiter:in Logistik (100%)|Hinwil|BELIMO Automation AG
+3255646167|Leiter Logistik (100%)|Rümlang|Hugo Peters Inneneinrichtungen AG
+3255625257|Teamleiter*in Logistik 80 - 100%|6036 Dierikon|Genossenschaft Migros Luzern, in Dierikon
+325552505a|Leitung Einsatzzentrale & Logistik|CH-8006 Zürich|SOS Ärzte Turicum AG
+3255315577|Teamleiter / In Logistik und Services 100%|CH-8400 Winterthur|Büro Schoch Werkhaus AG
+3253374d76|Trainee Strategischer Einkauf / Lead Buying|Ruswil|SIGA AG
+32526a4874|Chef Logistik|Jegenstorf|Bevölkerungsschutz Grauholz Nord
+3251493941|Teamleader Logistics (w/m/d) 80 - 100%|5610 Wohlen|Digitec Galaxus AG
+324e654c4c|Teamleiter:in Logistik Leergutzentrale -100%|Verteilzentrale Bern-Brünnen|Coop Genossenschaft
+324b687379|Strategische*r Einkäufer*in / Lead Buyer in der Industrie|Ruswil, Schachen LU|SIGA AG
+3170744f75|Teamleiter Lager/Logistik (f/m/d)|CH-4058 Basel|Celonic AG
+#einkauf3|W|page=1|headline=70 Jobs in der Websuche gefunden|count=70|next=NONE
+32584c626f|Leiter Einkauf / Head of Procurement (m/w/d) 80-100 %|Schaffhausen|Manpower
+32584c746c|Leiter Logistik (m/w/d) Ref: BJ942581|4900 Langenthal, Bern|ALMAAS Personal Consulting GmbH
+32584c7469|Leitung Strategischer Einkauf (m/w/d) Ref: BJ942581|4922 Bützberg, Bern|ALMAAS Personal Consulting GmbH
+32584a716b|Logistikleiter:in|Solothurn|swisselect ag
+32584b7735|Logistikleiter 100% (m/w/d)|Fricktal|Universal-Job AG
+32584a7844|Leiter/in Lagerlogistik|8200 Schaffhausen|WIGUMAR AG
+3258486969|Leiter:in Einkauf Ref: BJ942581|3714 Frutigen, Bern|ALMAAS Personal Consulting GmbH
+3258477731|Leiter Logistik 100% (m/w/d)|Leibstadt|Universal-Job AG
+3258477678|Teamleiter Logistik 100% (m/w/d)|Solothurn|Universal-Job AG
+3258463971|Teamleiter Spedition & Logistik (m/w/d) - 100 %|CH-8355 Aadorf|tempoX Personaldienstleistungen AG
+3258464635|Leiter Verkauf/Beschaffung Import (m/w; 100%)|Ostschweiz|SOPAC AG
+3258424d61|Teamleiter Logistik (m/w/d) 100% / Try & Hire|Kleinandelfingen|Manpower
+3258424c78|Teamleiter/in Lager & Logistik 80-100 % (m/w/d)|Pfungen|Manpower
+3258416d61|Teamleiter Logistik (a)|8360 Eschlikon TG|Personal Knobel AG
+3258416559|Head of Packaging & Procurement|Bern|JobTalente GmbH
+3258425a69|Leiter Einkauf 80-100% (m/w/d)|Biberist|CoSB AG
+3258414d57|Abteilungsleiter*in Logistik 100%|Mittelland|Beat Mathys, GATCOM, IT-Equipement
+3258354e72|Teamleiter*in Spedition/Logistik 50-100%|8355 Aadorf|GRESSEL AG
+3258326752|Leiter Einkauf & Warenmanagement (m/w/d)100%|Raum Basel|Steck Human Resources Management GmbH
+3258316234|Teamleiter Logistik (m/w/d) 100%|CH-5325 Leibstadt|staff.ch Basel GmbH, Reinach
+3257754b77|Leiter (a) Einkauf / SCM / Logistik|Basel|persona service AG
+3257736d67|Leitung strategischer Einkauf 100% (m/w/d)|Herzogenbuchsee|Universal-Job AG
+3257703342|Leiter:in Wareneingang|9245 Oberbüren|Swiss Household Services AG
+32576c6c62|Leiter Einkauf 100% (m/w/d)|CH-8586 Erlen|Work4you AG
+32576d4a4c|Head of Purchasing & Warehouse (100%)|4000 Basel|Adecco
+325769366c|Leiter Beschaffung 100%|CH-8586 Erlen|Work4you AG
+32576a7674|Leiter Lager & Logistik (m/w/d)|Zürich|Universal-Job AG
+32576b4178|Chef d'équipe logisitque (m/w)|Region Bern|exedra ag
+3257685358|(Exklusiv) Leiter/in Einkauf Food/Frischprodukte (Mitglied GL, 100%) 100%|Raum Zürich Altstetten|Evergreen Human Resources AG
+3257655466|Director Purchasing & Logistics|4051 Basel|Adecco
+3257653543|Gestionnaire Logistique & Approvisionnement (F/H)|Région de Bienne|JOB WATCH SA
+3257613652|Teamleiter Transport (w/m) 100%|8105 Regensdorf|Debrunner Koenig AG
+32575a7241|Leiter Beschaffung m/w/d 100%|4053 Basel|Adecco
+3257596775|Operativer Leiter Warenaufbereitung & Logistik 100% (m/w/d)|Dällikon|FoodTechScout AG
+32575a4579|Teamleiter/in Lager & Logistik 100%|CH-9403 Goldach|Trio Personalconsulting GmbH
+3257575174|Sanitärinstallateur (a) als Logistikverantwortlicher 100 % - Lager & Disposition|CH-9542 Münchwilen|Work4you AG
+3257576c31|Leitung Beschaffung & Category Management|Schweiz|EMA Partners Switzerland AG
+3257534c6a|Leitung Logistik 100% (a)|Stäfa (ZH)|Consult & Pepper AG
+3257495971|Logistiker/in Leiter Lager & Logistik 80 - 100%|CH-8422 Pfungen|Stellentreff Winterthur AG
+3257497879|Logistiker/in Leiter Lager & Logistik 80 - 100%|CH-8422 Pfungen|Fachkraft.ch GmbH
+3257457949|Leiter:in Logistik 100%|Jurasüdfuss|swisselect ag
+3256793878|Leiter Logistik|Langenthal|XOWA Personal GmbH
+32567a5738|Teamleiter Logistik (a)|Region Zentralschweiz|Personal Sigma Altdorf & Stans AG
+325674386e|Leiter/in Beschaffung & Produktion|3173 Oberwangen b. Bern|Xeloba GmbH
+32566d3759|Leiter Logistik (w/m)100%|Ostschweiz / Zürich / Deutschschweiz|asso jobs gmbh
+32566d3751|Leiter Einkauf (w/m)100%|Ostschweiz / Zürich / Deutschschweiz|asso jobs gmbh
+3256697363|Leiter:in Logistik 100%|9400 Rorschach|HPV Rorschach
+3256656f4a|Teamleiter Einkauf & Prozessoptimierung 100 % (m/w/d)|9470 Buchs (SG)|HP Job GmbH
+32565a7752|Logistikleiter/in|8302 Kloten|Vistoria Group
+3256586447|Responsable logistique et emballage industrie alimentaire bilingue FR DE région Bienne|Biel/Bienne (2502 Biel/Bienne)|das team ag
+3256533853|Einkaufsleiter 100%|CH-8500 Frauenfeld|Anker Swiss Zürich AG
+3256334c65|Leiter Produktion & Logistik (m/w/d) 100 %|8197 Rafz, Zurich|Flexsis SA
+3255324163|Leiter Beschaffung (m/w)|8586 Erlen|Lista AG
+325442694d|Teamleiter Produktionsplanung und Einkauf (m/w/d) 100%|Zürich|Manpower
+3253616641|Leiter Logistik (m/w/d)|Biel|Manpower
+32534f784b|Teamleiter/in Lager & Logistik 100%|Raum Arbon|Trio Personalmanagement AG
+32526f5965|Teamleiter/in Logistik|Region: Langenthal|Barock Job AG
+325155444c|Leiter/in Einkauf / Head of Procurement|Region: Biel|Barock Job AG
+324f526171|Leiter/in Verpackerei - Kommissionierung (m/w/d)|Solothurn (4500 Solothurn)|das team ag
+324e56516d|Teamleiter Logistik / Staplerfahrer 100% (w/m/d)|Niederhasli|Manpower
+324d574d33|Logistikleiter (m/w)|Thayngen|Bellini Personal AG
+3244495144|Ihre Spontanbewerbung für eine Fach-/Personalführung (a)|Ganze Schweiz|Procurement Partner AG
+3233633467|Teamleiter Logistik (m/w/d)|Nidwalden|Persigo AG
+3233344a41|Teamleiter:in Logistik Kälte 100% (M/W/D)|Schafisheim|das team ag
+32324e524a|Leiter Einkauf (m/w) 100%|Ostschweiz|Myjob GmbH
+31766b5933|Leiter Einkauf w/m/d|Ostschweiz|ABENA Personalmanagement Anstalt
+316b514335|Leiter:in logistik & technik 80-100%|Stallikon|ACZENTA AG
+3151796755|Leiter Logistik 100% (m/w/d)|Innerschwyz|Aposto Personal GmbH
+3151796757|Leiter Verkaufsinnendienst und Einkauf 100% (m/w) Medizinprodukte & Kunststoff|Ostschweiz|Aposto Personal GmbH
+3151796731|Leiter/in Operativer Einkauf 100%|Kanton Luzern|Aposto Personal GmbH
+#digital2|D|page=1|headline=34 Jobs gefunden|count=26|next=NONE
+3257613753|Head of IT & Digital Solutions 90-100%|CH-8304 Wallisellen|SVTI Schweizerischer Verein für technische Inspektionen
+3257613753|Head of IT & Digital Solutions 90-100%|CH-8304 Wallisellen|SVTI Schweizerischer Verein für technische Inspektionen
+3257686f49|Head of Product Management Digital Workplace|8050 Zürich|skybris gmbh
+3258447531|Director Strategy & Transformation (100% / Hybrid)|CH-4242 Laufen|Ricola AG
+3258414d61|Head of Digital Platform Engineering|Zürich|AGILITA AG
+3258384d38|Head of Internal Logistics 100%|CH-8340 Hinwil|Audi Motorsport AG
+3258357650|Leiter IT & CDO (M/W/D) 100%|8052 Zürich|CSL Immobilien AG
+3258315a4a|Leiter:in E-Business & Loyalty Plattformen -100%|Thiersteinerallee 12, 4053 Basel|Coop Genossenschaft
+3257707568|Chief Information Security Officer (CISO) und Leiter:in interne Projekte (w/m/d)|CH-3007 Bern|GARAIO REM AG
+32576e7439|Head of RIS GTM Digital Transformation|Rotkreuz, Zug|F. Hoffmann-La Roche AG
+32576f6d76|Head of Finance Digital AI & Innovation - Group Finance|Basel, Basel-City|F. Hoffmann-La Roche AG
+32576c6a66|Head of Data Science & ML Engineering|Basel, Basel-City|F. Hoffmann-La Roche AG
+3257683075|Global IM&S Procurement Digital Lead, Electrification|Zurich, Zürich|ABB Schweiz AG
+3257625462|Leiter E-Commerce & Digital Marketing 80%-100% (m/w)|Seewen / SZ|SCHULER 1694 AG
+3257594f61|Head of Data Governance (w/m/d) Teilzeit/Vollzeit 80-100%|4002 Basel|Helvetia Schweizerische Lebensversicherungsgesellschaft AG
+3257516274|Digital Biomarker Science & Technology Neuroscience Lead|Basel, Basel-City|Roche Diagnostics International AG
+325751576d|Digital Biomarker Science & Technology Neuroscience Lead|Basel, Basel-City|F. Hoffmann-La Roche AG
+32574d7368|Head of Platform & Data (m/w/d) 100%|8050 Oerlikon|movemi AG
+3257464a74|(Senior) Produktmanager:in Digital Workplace 80-100%|CH-3006 Bern|Schweizerische Radio- und Fernsehgesellschaft
+3257464a75|(Senior) Product Manager Digital Workplace (f/m/d) 80-100%|CH-3006 Bern|Schweizerische Radio- und Fernsehgesellschaft
+3257464a70|(Senior) Product Manager Digital Workplace 80-100%|CH-3006 Bern|Schweizerische Radio- und Fernsehgesellschaft
+3256584b7a|Lead Digital Solutions (80-100%)|Zürich, Hybrid|BlueGlass Interactive AG
+3256583675|Lead Digital Solutions (m/w/d)80-100%|Zürich|Farner Consulting AG
+3255624f39|Leitung E-Commerce, Marketing & Dienstleistungen|Langenthal (CH)|Nishcom AG
+324d703036|Leiter Digital Signage|CH-6340 Baar|signactive GmbH
+3239545a43|Head Digital Banking Consulting Service / 80% - 100% / Zürich (hybrid)|CH-6300 Zug|Pragmatica AG
+#digital2|W|page=1|headline=9 Jobs in der Websuche gefunden|count=9|next=NONE
+3258316671|Head of Digital Marketing & Growth (a)|Zug|LHH Recruitment Solutions
+32576f5637|Head of Data Science & ML Engineering (m/w) 100%|Basel-Stadt|myitjob GmbH
+3257686474|Head of Product Management Digital Workplace 80-100%|Region Zürich|skybris gmbh
+3257684d73|Head of Digital Portfolio & Value Management Group Finance (m/w) 100%|Basel-Stadt|myitjob GmbH
+32575a3339|Leiter E-Commerce & Digital Marketing (m/w) 80-100%|Schwyz|myitjob GmbH
+3257326865|Lead Data Scientist (m/w) 100%|Schaffhausen|myitjob GmbH
+3257323444|Verantwortlicher Interne Buchhaltung 60-100% (a)|8001 Zürich|Art of Work Personalberatung AG
+3255344971|Lead Scientist, Visual Inspection Reference Standard Manufacturing|Basel|Clear Solutions Laboratories AG
+32526d4844|Lead Data Scientist (m/f)|Sankt Gallen|myitjob GmbH
+#strategie3|D|page=1|headline=47 Jobs gefunden|count=40|next=NONE
+32584e5069|Leiter Prozess- und Verfahrenstechnik (m/w) (100%)|Sissach|yellowshark AG
+3257543855|Leiter:in Administration und Prozesse für die Klinik für Plastische Chirurgie und Handchirurgie 80-100%|CH-8006 Zürich|Universitätsspital Zürich
+32584e5069|Leiter Prozess- und Verfahrenstechnik (m/w) (100%)|Sissach|yellowshark AG
+3257543855|Leiter:in Administration und Prozesse für die Klinik für Plastische Chirurgie und Handchirurgie 80-100%|CH-8006 Zürich|Universitätsspital Zürich
+3257764e61|Leiter*in Abteilung Assets + Prozesse ARA|8064 Zürich|Stadt Zürich, Entsorgung & Recycling Zürich, Abfall
+32584a7565|Director Business Development Europe, 80 - 100%|4416 Bubendorf|Bachem AG
+325735507a|Sales & Business Development Executive|4437 Waldenburg|SATHOM SARL
+325849596e|Leitung Unternehmensprojekte & Prozessmanagement|6023 Rothenburg|Auto AG Rothenburg
+3258334270|Sales & Business Development Executive (m/f/d)|Waldenburg|SATHOM SARL
+32584b6570|Business Development Director|ZURICH, 8152|UPS United Parcel Service (Schweiz) AG
+32584a6e34|Director Business Development Europe (a), 100%|CH-4416 Bubendorf|Bachem AG
+3258337159|Director Innovation & Business Development (m/w)|Bern|bfs consulting GmbH
+3257677058|Director Innovation & Business Development|3005 Bern|bfs consulting GmbH
+3258434d77|Process Tools Adoption Lead (Program Manager)|Zurich, Zurich|Hitachi Energy AG
+3258447531|Director Strategy & Transformation (100% / Hybrid)|CH-4242 Laufen|Ricola AG
+325844356f|Leitung Unternehmensprojekte & Prozessmanagement (a) 100%|Rothenburg|Auto AG Management
+3258415643|Business Development Executive Software (m/w/d)|Rotkreuz|TD SYNNEX Switzerland GmbH
+3258383232|Leiter:in Technik & Business Development Residential|Zuchwil|Helion Energy AG
+3258325676|Head of Process Engineering & Production Planning (m/w/d) 80-100%|CH-5630 Muri|Robatech AG
+325835786c|Head, Data Asset and Global Biobank Strategy|Basel, Basel-City|F. Hoffmann-La Roche AG
+3258314a67|Strategy Director (100% - f/m/x)|Zürich|Ogilvy AG
+3257766c39|Leiter*in Abteilung Assets + Prozesse ARA|CH-8001 Zürich|Stadt Zürich
+3257776a44|Senior Director, Global Development Business Platforms|Allschwil|Johnson & Johnson AG
+3257767078|Business Development Lead|CH-8005 Zürich|reviewr.ai AG
+3257774371|Leiter/-in Private Banking & Business Development Zürich|Zürich|Tareno AG
+3257623262|Head of Process, Data, Reporting & Analytics Governance|Basel, Basel-City|F. Hoffmann-La Roche AG
+32574e4242|Leiter/in Prozessmanagement (m/w/d) 70-100%|CH-9000 St. Gallen|St.Galler Stadtwerke
+32574a7076|Leiter/in Projekte & Prozesse Facility Management 80-100%|CH-2502 Biel/Bienne|Spitalzentrum Biel AG
+3257477477|Salesforce Business Developement Director|CHE-Office-Zurich-Giessereistrasse 18 Frankfurt|Dentsu International Switzerland AG
+3257454d49|Leiter:in Expansion Apotheken (a) 80 - 100%|Winterthur|Medbase AG
+3257414857|Leiter:in Prozess & Automation Logistik -100%|CH-6210 Sursee|OTTO'S AG
+3256653047|Leitung Qualitätsmanagement & Prozesse (m/w) 80 - 100%|4051 Basel|Vista Klinik AG
+3256425449|Lead Expansion & Lease Switzerland|Muttenz, Baselland|Valora Schweiz AG
+3255664841|Process Technology & Innovation Lead Synthetic Molecules|Switzerland|Takeda Pharmaceuticals International AG
+3255664832|Process Technology & Innovation Lead DS Downstream|Switzerland|Takeda Pharmaceuticals International AG
+3255456e34|Leiter/in Business Development & Product Management 80 - 100% (a)|CH-8005 Zürich|Digicomp Academy AG
+3255446d6f|Head of Business Development|Dübendorf / Zurich|Lepto AG
+3254754a66|Head of Business Development & Growth, Mitglied der Geschäftsleitung (w/m/d) 80-100%|Herisau / Winterthur / remote|clavis IT ag
+325173316d|Prozessleiter Sprühtrocknung (w/m/d) 100 %|8583 Sulgen|HOCHDORF Swiss Nutrition AG
+3176515751|Head Business Development Digital Finance / 80-100% / Zürich (hybrid)|CH-6300 Zug|Pragmatica AG
 #strategie3|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #service2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #service2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #projekt2|D|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
 #projekt2|W|page=1|BLOCKED|nicht gelesen: Browser-Limit pro Start
-#END|pages=109|jobs=7269
+#END|pages=109|jobs=7528

@@ -1,4 +1,4 @@
-#RUN|2027-01-02|05:10
+#RUN|2027-01-02|05:29
 #scm1|D|page=1|headline=20 Jobs gefunden|count=10|next=NONE
 32576a6b52|Head of Supply Chain Switzerland & Estonia 100%|4147 Aesch|Acino Pharma AG
 325746424e|Senior Manager / Director - Technology Consulting - Supply Chain Planning|8005 Zürich|Ernst & Young AG
